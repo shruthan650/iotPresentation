@@ -1,0 +1,1371 @@
+{
+  "label": "SHP_Sunny_Detail",
+  "total_tris": 198240,
+  "objects": [
+    {
+      "name": "SHP_Sunny_Hull",
+      "tris": 17848
+    },
+    {
+      "name": "SHP_Sunny_Deck",
+      "tris": 236
+    },
+    {
+      "name": "SHP_Sunny_RailRoll",
+      "tris": 13800
+    },
+    {
+      "name": "SHP_Sunny_LowerBand_Port",
+      "tris": 4124
+    },
+    {
+      "name": "SHP_Sunny_Scroll_Port_Bow",
+      "tris": 3596
+    },
+    {
+      "name": "SHP_Sunny_Scroll_Port_Mid",
+      "tris": 3596
+    },
+    {
+      "name": "SHP_Sunny_LowerBand_Stbd",
+      "tris": 4124
+    },
+    {
+      "name": "SHP_Sunny_Scroll_Stbd_Bow",
+      "tris": 3596
+    },
+    {
+      "name": "SHP_Sunny_Scroll_Stbd_Mid",
+      "tris": 3596
+    },
+    {
+      "name": "SHP_Sunny_Studs_000",
+      "tris": 360
+    },
+    {
+      "name": "SHP_Sunny_Studs_001",
+      "tris": 360
+    },
+    {
+      "name": "SHP_Sunny_Studs_002",
+      "tris": 360
+    },
+    {
+      "name": "SHP_Sunny_Studs_003",
+      "tris": 360
+    },
+    {
+      "name": "SHP_Sunny_Studs_004",
+      "tris": 360
+    },
+    {
+      "name": "SHP_Sunny_Studs_005",
+      "tris": 360
+    },
+    {
+      "name": "SHP_Sunny_Studs_006",
+      "tris": 360
+    },
+    {
+      "name": "SHP_Sunny_Studs_007",
+      "tris": 360
+    },
+    {
+      "name": "SHP_Sunny_Studs_008",
+      "tris": 360
+    },
+    {
+      "name": "SHP_Sunny_Studs_009",
+      "tris": 360
+    },
+    {
+      "name": "SHP_Sunny_Studs_010",
+      "tris": 360
+    },
+    {
+      "name": "SHP_Sunny_Studs_011",
+      "tris": 360
+    },
+    {
+      "name": "SHP_Sunny_Studs_012",
+      "tris": 360
+    },
+    {
+      "name": "SHP_Sunny_Studs_013",
+      "tris": 360
+    },
+    {
+      "name": "SHP_Sunny_Studs_014",
+      "tris": 360
+    },
+    {
+      "name": "SHP_Sunny_Studs_015",
+      "tris": 360
+    },
+    {
+      "name": "SHP_Sunny_Studs_016",
+      "tris": 360
+    },
+    {
+      "name": "SHP_Sunny_Studs_017",
+      "tris": 360
+    },
+    {
+      "name": "SHP_Sunny_Studs_018",
+      "tris": 360
+    },
+    {
+      "name": "SHP_Sunny_Studs_019",
+      "tris": 360
+    },
+    {
+      "name": "SHP_Sunny_FigPlate",
+      "tris": 512
+    },
+    {
+      "name": "SHP_Sunny_FigRim",
+      "tris": 3072
+    },
+    {
+      "name": "SHP_Sunny_FigRivets_000",
+      "tris": 224
+    },
+    {
+      "name": "SHP_Sunny_FigRivets_001",
+      "tris": 224
+    },
+    {
+      "name": "SHP_Sunny_FigRivets_002",
+      "tris": 224
+    },
+    {
+      "name": "SHP_Sunny_FigRivets_003",
+      "tris": 224
+    },
+    {
+      "name": "SHP_Sunny_FigRivets_004",
+      "tris": 224
+    },
+    {
+      "name": "SHP_Sunny_FigRivets_005",
+      "tris": 224
+    },
+    {
+      "name": "SHP_Sunny_FigRivets_006",
+      "tris": 224
+    },
+    {
+      "name": "SHP_Sunny_FigRivets_007",
+      "tris": 224
+    },
+    {
+      "name": "SHP_Sunny_FigRivets_008",
+      "tris": 224
+    },
+    {
+      "name": "SHP_Sunny_FigRivets_009",
+      "tris": 224
+    },
+    {
+      "name": "SHP_Sunny_FigRivets_010",
+      "tris": 224
+    },
+    {
+      "name": "SHP_Sunny_FigRivets_011",
+      "tris": 224
+    },
+    {
+      "name": "SHP_Sunny_FigRivets_012",
+      "tris": 224
+    },
+    {
+      "name": "SHP_Sunny_FigRivets_013",
+      "tris": 224
+    },
+    {
+      "name": "SHP_Sunny_FigRivets_014",
+      "tris": 224
+    },
+    {
+      "name": "SHP_Sunny_FigRivets_015",
+      "tris": 224
+    },
+    {
+      "name": "SHP_Sunny_FigBone_0",
+      "tris": 7000
+    },
+    {
+      "name": "SHP_Sunny_FigBone_1",
+      "tris": 7000
+    },
+    {
+      "name": "SHP_Sunny_FigManeBase",
+      "tris": 288
+    },
+    {
+      "name": "SHP_Sunny_FigMane_00",
+      "tris": 1544
+    },
+    {
+      "name": "SHP_Sunny_FigMane_01",
+      "tris": 1544
+    },
+    {
+      "name": "SHP_Sunny_FigMane_02",
+      "tris": 1544
+    },
+    {
+      "name": "SHP_Sunny_FigMane_03",
+      "tris": 1544
+    },
+    {
+      "name": "SHP_Sunny_FigMane_04",
+      "tris": 1544
+    },
+    {
+      "name": "SHP_Sunny_FigMane_05",
+      "tris": 1544
+    },
+    {
+      "name": "SHP_Sunny_FigMane_06",
+      "tris": 1544
+    },
+    {
+      "name": "SHP_Sunny_FigMane_07",
+      "tris": 1544
+    },
+    {
+      "name": "SHP_Sunny_FigMane_08",
+      "tris": 1544
+    },
+    {
+      "name": "SHP_Sunny_FigMane_09",
+      "tris": 1544
+    },
+    {
+      "name": "SHP_Sunny_FigFace",
+      "tris": 14000
+    },
+    {
+      "name": "SHP_Sunny_FigMuzzle",
+      "tris": 9000
+    },
+    {
+      "name": "SHP_Sunny_FigNose",
+      "tris": 2500
+    },
+    {
+      "name": "SHP_Sunny_FigMouth",
+      "tris": 572
+    },
+    {
+      "name": "SHP_Sunny_FigEye_L",
+      "tris": 2500
+    },
+    {
+      "name": "SHP_Sunny_FigPupil_L",
+      "tris": 1500
+    },
+    {
+      "name": "SHP_Sunny_FigGlint_L",
+      "tris": 120
+    },
+    {
+      "name": "SHP_Sunny_FigEye_R",
+      "tris": 2500
+    },
+    {
+      "name": "SHP_Sunny_FigPupil_R",
+      "tris": 1500
+    },
+    {
+      "name": "SHP_Sunny_FigGlint_R",
+      "tris": 120
+    },
+    {
+      "name": "SHP_Sunny_MainMast",
+      "tris": 480
+    },
+    {
+      "name": "SHP_Sunny_MastBand_0",
+      "tris": 512
+    },
+    {
+      "name": "SHP_Sunny_MastBand_1",
+      "tris": 512
+    },
+    {
+      "name": "SHP_Sunny_MastBand_2",
+      "tris": 512
+    },
+    {
+      "name": "SHP_Sunny_MastBand_3",
+      "tris": 512
+    },
+    {
+      "name": "SHP_Sunny_MastBand_4",
+      "tris": 512
+    },
+    {
+      "name": "SHP_Sunny_MastBand_5",
+      "tris": 512
+    },
+    {
+      "name": "SHP_Sunny_MainYard",
+      "tris": 320
+    },
+    {
+      "name": "SHP_Sunny_MainYardB",
+      "tris": 320
+    },
+    {
+      "name": "SHP_Sunny_MainSail",
+      "tris": 3840
+    },
+    {
+      "name": "SHP_Sunny_SailLoops_000",
+      "tris": 192
+    },
+    {
+      "name": "SHP_Sunny_SailLoops_001",
+      "tris": 192
+    },
+    {
+      "name": "SHP_Sunny_SailLoops_002",
+      "tris": 192
+    },
+    {
+      "name": "SHP_Sunny_SailLoops_003",
+      "tris": 192
+    },
+    {
+      "name": "SHP_Sunny_SailLoops_004",
+      "tris": 192
+    },
+    {
+      "name": "SHP_Sunny_SailLoops_005",
+      "tris": 192
+    },
+    {
+      "name": "SHP_Sunny_SailLoops_006",
+      "tris": 192
+    },
+    {
+      "name": "SHP_Sunny_SailLoops_007",
+      "tris": 192
+    },
+    {
+      "name": "SHP_Sunny_SailLoops_008",
+      "tris": 192
+    },
+    {
+      "name": "SHP_Sunny_SailLoops_009",
+      "tris": 192
+    },
+    {
+      "name": "SHP_Sunny_SailLoops_010",
+      "tris": 192
+    },
+    {
+      "name": "SHP_Sunny_SailLoops_011",
+      "tris": 192
+    },
+    {
+      "name": "SHP_Sunny_SailLoops_012",
+      "tris": 192
+    },
+    {
+      "name": "SHP_Sunny_SailLoops_013",
+      "tris": 192
+    },
+    {
+      "name": "SHP_Sunny_SailLoops_014",
+      "tris": 192
+    },
+    {
+      "name": "SHP_Sunny_SailLoops_015",
+      "tris": 192
+    },
+    {
+      "name": "SHP_Sunny_SailLoops_016",
+      "tris": 192
+    },
+    {
+      "name": "SHP_Sunny_SailLoops_017",
+      "tris": 192
+    },
+    {
+      "name": "SHP_Sunny_SailLoops_018",
+      "tris": 192
+    },
+    {
+      "name": "SHP_Sunny_SailLoops_019",
+      "tris": 192
+    },
+    {
+      "name": "SHP_Sunny_SailLoops_020",
+      "tris": 192
+    },
+    {
+      "name": "SHP_Sunny_SailLoops_021",
+      "tris": 192
+    },
+    {
+      "name": "SHP_Sunny_SailLoops_022",
+      "tris": 192
+    },
+    {
+      "name": "SHP_Sunny_SailLoops_023",
+      "tris": 192
+    },
+    {
+      "name": "SHP_Sunny_SailLoops_024",
+      "tris": 192
+    },
+    {
+      "name": "SHP_Sunny_SailLoops_025",
+      "tris": 192
+    },
+    {
+      "name": "SHP_Sunny_CrowsNest",
+      "tris": 798
+    },
+    {
+      "name": "SHP_Sunny_NestFinial",
+      "tris": 224
+    },
+    {
+      "name": "SHP_Sunny_NestMullions_000",
+      "tris": 12
+    },
+    {
+      "name": "SHP_Sunny_NestMullions_001",
+      "tris": 12
+    },
+    {
+      "name": "SHP_Sunny_NestMullions_002",
+      "tris": 12
+    },
+    {
+      "name": "SHP_Sunny_NestMullions_003",
+      "tris": 12
+    },
+    {
+      "name": "SHP_Sunny_NestMullions_004",
+      "tris": 12
+    },
+    {
+      "name": "SHP_Sunny_NestMullions_005",
+      "tris": 12
+    },
+    {
+      "name": "SHP_Sunny_NestMullions_006",
+      "tris": 12
+    },
+    {
+      "name": "SHP_Sunny_NestMullions_007",
+      "tris": 12
+    },
+    {
+      "name": "SHP_Sunny_NestMullions_008",
+      "tris": 12
+    },
+    {
+      "name": "SHP_Sunny_NestMullions_009",
+      "tris": 12
+    },
+    {
+      "name": "SHP_Sunny_NestMullions_010",
+      "tris": 12
+    },
+    {
+      "name": "SHP_Sunny_NestMullions_011",
+      "tris": 12
+    },
+    {
+      "name": "SHP_Sunny_FlagPole",
+      "tris": 200
+    },
+    {
+      "name": "SHP_Sunny_Flag",
+      "tris": 768
+    },
+    {
+      "name": "SHP_Sunny_MizzenMast",
+      "tris": 320
+    },
+    {
+      "name": "SHP_Sunny_MizzenYard",
+      "tris": 240
+    },
+    {
+      "name": "SHP_Sunny_MizzenSail",
+      "tris": 1344
+    },
+    {
+      "name": "SHP_Sunny_ForeStay",
+      "tris": 92
+    },
+    {
+      "name": "SHP_Sunny_BackStay",
+      "tris": 92
+    },
+    {
+      "name": "SHP_Sunny_Shroud_P0",
+      "tris": 44
+    },
+    {
+      "name": "SHP_Sunny_Shroud_P1",
+      "tris": 44
+    },
+    {
+      "name": "SHP_Sunny_Shroud_P2",
+      "tris": 44
+    },
+    {
+      "name": "SHP_Sunny_Ratlines_P",
+      "tris": 704
+    },
+    {
+      "name": "SHP_Sunny_Sheet_P",
+      "tris": 44
+    },
+    {
+      "name": "SHP_Sunny_Shroud_S0",
+      "tris": 44
+    },
+    {
+      "name": "SHP_Sunny_Shroud_S1",
+      "tris": 44
+    },
+    {
+      "name": "SHP_Sunny_Shroud_S2",
+      "tris": 44
+    },
+    {
+      "name": "SHP_Sunny_Ratlines_S",
+      "tris": 704
+    },
+    {
+      "name": "SHP_Sunny_Sheet_S",
+      "tris": 44
+    },
+    {
+      "name": "SHP_Sunny_Deckhouse",
+      "tris": 188
+    },
+    {
+      "name": "SHP_Sunny_DeckhouseCap",
+      "tris": 108
+    },
+    {
+      "name": "SHP_Sunny_HouseWin0Glass",
+      "tris": 13
+    },
+    {
+      "name": "SHP_Sunny_HouseWin0Frame",
+      "tris": 356
+    },
+    {
+      "name": "SHP_Sunny_HouseWin1Glass",
+      "tris": 13
+    },
+    {
+      "name": "SHP_Sunny_HouseWin1Frame",
+      "tris": 356
+    },
+    {
+      "name": "SHP_Sunny_HouseWin2Glass",
+      "tris": 13
+    },
+    {
+      "name": "SHP_Sunny_HouseWin2Frame",
+      "tris": 356
+    },
+    {
+      "name": "SHP_Sunny_HouseWin3Glass",
+      "tris": 13
+    },
+    {
+      "name": "SHP_Sunny_HouseWin3Frame",
+      "tris": 356
+    },
+    {
+      "name": "SHP_Sunny_HouseDoorGlass",
+      "tris": 13
+    },
+    {
+      "name": "SHP_Sunny_HouseDoorFrame",
+      "tris": 356
+    },
+    {
+      "name": "SHP_Sunny_RoofBalusters_000",
+      "tris": 36
+    },
+    {
+      "name": "SHP_Sunny_RoofBalusters_001",
+      "tris": 36
+    },
+    {
+      "name": "SHP_Sunny_RoofBalusters_002",
+      "tris": 36
+    },
+    {
+      "name": "SHP_Sunny_RoofBalusters_003",
+      "tris": 36
+    },
+    {
+      "name": "SHP_Sunny_RoofBalusters_004",
+      "tris": 36
+    },
+    {
+      "name": "SHP_Sunny_RoofBalusters_005",
+      "tris": 36
+    },
+    {
+      "name": "SHP_Sunny_RoofBalusters_006",
+      "tris": 36
+    },
+    {
+      "name": "SHP_Sunny_RoofBalusters_007",
+      "tris": 36
+    },
+    {
+      "name": "SHP_Sunny_RoofBalusters_008",
+      "tris": 36
+    },
+    {
+      "name": "SHP_Sunny_RoofBalusters_009",
+      "tris": 36
+    },
+    {
+      "name": "SHP_Sunny_RoofBalusters_010",
+      "tris": 36
+    },
+    {
+      "name": "SHP_Sunny_RoofBalusters_011",
+      "tris": 36
+    },
+    {
+      "name": "SHP_Sunny_RoofBalusters_012",
+      "tris": 36
+    },
+    {
+      "name": "SHP_Sunny_RoofBalusters_013",
+      "tris": 36
+    },
+    {
+      "name": "SHP_Sunny_RoofBalusters_014",
+      "tris": 36
+    },
+    {
+      "name": "SHP_Sunny_RoofBalusters_015",
+      "tris": 36
+    },
+    {
+      "name": "SHP_Sunny_RoofBalusters_016",
+      "tris": 36
+    },
+    {
+      "name": "SHP_Sunny_RoofBalusters_017",
+      "tris": 36
+    },
+    {
+      "name": "SHP_Sunny_RoofBalusters_018",
+      "tris": 36
+    },
+    {
+      "name": "SHP_Sunny_RoofBalusters_019",
+      "tris": 36
+    },
+    {
+      "name": "SHP_Sunny_RoofBalusters_020",
+      "tris": 36
+    },
+    {
+      "name": "SHP_Sunny_RoofBalusters_021",
+      "tris": 36
+    },
+    {
+      "name": "SHP_Sunny_RoofBalusters_022",
+      "tris": 36
+    },
+    {
+      "name": "SHP_Sunny_RoofBalusters_023",
+      "tris": 36
+    },
+    {
+      "name": "SHP_Sunny_RoofBalusters_024",
+      "tris": 36
+    },
+    {
+      "name": "SHP_Sunny_RoofBalusters_025",
+      "tris": 36
+    },
+    {
+      "name": "SHP_Sunny_RoofBalusters_026",
+      "tris": 36
+    },
+    {
+      "name": "SHP_Sunny_RoofBalusters_027",
+      "tris": 36
+    },
+    {
+      "name": "SHP_Sunny_RoofBalusters_028",
+      "tris": 36
+    },
+    {
+      "name": "SHP_Sunny_RoofBalusters_029",
+      "tris": 36
+    },
+    {
+      "name": "SHP_Sunny_RoofBalusters_030",
+      "tris": 36
+    },
+    {
+      "name": "SHP_Sunny_RoofBalusters_031",
+      "tris": 36
+    },
+    {
+      "name": "SHP_Sunny_RoofBalusters_032",
+      "tris": 36
+    },
+    {
+      "name": "SHP_Sunny_RoofBalusters_033",
+      "tris": 36
+    },
+    {
+      "name": "SHP_Sunny_RoofBalusters_034",
+      "tris": 36
+    },
+    {
+      "name": "SHP_Sunny_RoofBalusters_035",
+      "tris": 36
+    },
+    {
+      "name": "SHP_Sunny_RoofBalusters_036",
+      "tris": 36
+    },
+    {
+      "name": "SHP_Sunny_RoofBalusters_037",
+      "tris": 36
+    },
+    {
+      "name": "SHP_Sunny_RoofBalusters_038",
+      "tris": 36
+    },
+    {
+      "name": "SHP_Sunny_RoofBalusters_039",
+      "tris": 36
+    },
+    {
+      "name": "SHP_Sunny_RoofBalusters_040",
+      "tris": 36
+    },
+    {
+      "name": "SHP_Sunny_RoofBalusters_041",
+      "tris": 36
+    },
+    {
+      "name": "SHP_Sunny_RoofBalusters_042",
+      "tris": 36
+    },
+    {
+      "name": "SHP_Sunny_RoofBalusters_043",
+      "tris": 36
+    },
+    {
+      "name": "SHP_Sunny_RoofBalusters_044",
+      "tris": 36
+    },
+    {
+      "name": "SHP_Sunny_RoofBalusters_045",
+      "tris": 36
+    },
+    {
+      "name": "SHP_Sunny_RoofBalusters_046",
+      "tris": 36
+    },
+    {
+      "name": "SHP_Sunny_RoofBalusters_047",
+      "tris": 36
+    },
+    {
+      "name": "SHP_Sunny_RoofRail",
+      "tris": 92
+    },
+    {
+      "name": "SHP_Sunny_Stairs_000",
+      "tris": 12
+    },
+    {
+      "name": "SHP_Sunny_Stairs_001",
+      "tris": 12
+    },
+    {
+      "name": "SHP_Sunny_Stairs_002",
+      "tris": 12
+    },
+    {
+      "name": "SHP_Sunny_Stairs_003",
+      "tris": 12
+    },
+    {
+      "name": "SHP_Sunny_Stairs_004",
+      "tris": 12
+    },
+    {
+      "name": "SHP_Sunny_Stairs_005",
+      "tris": 12
+    },
+    {
+      "name": "SHP_Sunny_Stairs_006",
+      "tris": 12
+    },
+    {
+      "name": "SHP_Sunny_Stairs_007",
+      "tris": 12
+    },
+    {
+      "name": "SHP_Sunny_Stairs_008",
+      "tris": 12
+    },
+    {
+      "name": "SHP_Sunny_Stairs_009",
+      "tris": 12
+    },
+    {
+      "name": "SHP_Sunny_Stairs_010",
+      "tris": 12
+    },
+    {
+      "name": "SHP_Sunny_Stairs_011",
+      "tris": 12
+    },
+    {
+      "name": "SHP_Sunny_Stairs_012",
+      "tris": 12
+    },
+    {
+      "name": "SHP_Sunny_Stairs_013",
+      "tris": 12
+    },
+    {
+      "name": "SHP_Sunny_Stairs_014",
+      "tris": 12
+    },
+    {
+      "name": "SHP_Sunny_Stairs_015",
+      "tris": 12
+    },
+    {
+      "name": "SHP_Sunny_Turret",
+      "tris": 284
+    },
+    {
+      "name": "SHP_Sunny_TurretDome",
+      "tris": 1342
+    },
+    {
+      "name": "SHP_Sunny_TurretTrim_0",
+      "tris": 1280
+    },
+    {
+      "name": "SHP_Sunny_TurretTrim_1",
+      "tris": 1280
+    },
+    {
+      "name": "SHP_Sunny_TurretSpire",
+      "tris": 60
+    },
+    {
+      "name": "SHP_Sunny_TurretFinial",
+      "tris": 224
+    },
+    {
+      "name": "SHP_Sunny_TurretWin_0",
+      "tris": 92
+    },
+    {
+      "name": "SHP_Sunny_TurretWinFrame_0",
+      "tris": 384
+    },
+    {
+      "name": "SHP_Sunny_TurretWin_1",
+      "tris": 92
+    },
+    {
+      "name": "SHP_Sunny_TurretWinFrame_1",
+      "tris": 384
+    },
+    {
+      "name": "SHP_Sunny_TurretWin_2",
+      "tris": 92
+    },
+    {
+      "name": "SHP_Sunny_TurretWinFrame_2",
+      "tris": 384
+    },
+    {
+      "name": "SHP_Sunny_TurretWin_3",
+      "tris": 92
+    },
+    {
+      "name": "SHP_Sunny_TurretWinFrame_3",
+      "tris": 384
+    },
+    {
+      "name": "SHP_Sunny_TurretWin_4",
+      "tris": 92
+    },
+    {
+      "name": "SHP_Sunny_TurretWinFrame_4",
+      "tris": 384
+    },
+    {
+      "name": "SHP_Sunny_TurretWin_5",
+      "tris": 92
+    },
+    {
+      "name": "SHP_Sunny_TurretWinFrame_5",
+      "tris": 384
+    },
+    {
+      "name": "SHP_Sunny_SternWin0Glass",
+      "tris": 13
+    },
+    {
+      "name": "SHP_Sunny_SternWin0Frame",
+      "tris": 356
+    },
+    {
+      "name": "SHP_Sunny_SternWin1Glass",
+      "tris": 13
+    },
+    {
+      "name": "SHP_Sunny_SternWin1Frame",
+      "tris": 356
+    },
+    {
+      "name": "SHP_Sunny_SternWin2Glass",
+      "tris": 13
+    },
+    {
+      "name": "SHP_Sunny_SternWin2Frame",
+      "tris": 356
+    },
+    {
+      "name": "SHP_Sunny_HatchRing_P",
+      "tris": 1792
+    },
+    {
+      "name": "SHP_Sunny_HatchDoor_P",
+      "tris": 192
+    },
+    {
+      "name": "SHP_Sunny_HatchSlot_P",
+      "tris": 188
+    },
+    {
+      "name": "SHP_Sunny_HatchBolts_P_000",
+      "tris": 120
+    },
+    {
+      "name": "SHP_Sunny_HatchBolts_P_001",
+      "tris": 120
+    },
+    {
+      "name": "SHP_Sunny_HatchBolts_P_002",
+      "tris": 120
+    },
+    {
+      "name": "SHP_Sunny_HatchBolts_P_003",
+      "tris": 120
+    },
+    {
+      "name": "SHP_Sunny_HatchBolts_P_004",
+      "tris": 120
+    },
+    {
+      "name": "SHP_Sunny_HatchBolts_P_005",
+      "tris": 120
+    },
+    {
+      "name": "SHP_Sunny_HatchBolts_P_006",
+      "tris": 120
+    },
+    {
+      "name": "SHP_Sunny_HatchBolts_P_007",
+      "tris": 120
+    },
+    {
+      "name": "SHP_Sunny_HatchBolts_P_008",
+      "tris": 120
+    },
+    {
+      "name": "SHP_Sunny_HatchBolts_P_009",
+      "tris": 120
+    },
+    {
+      "name": "SHP_Sunny_Emblem_P",
+      "tris": 476
+    },
+    {
+      "name": "SHP_Sunny_EmblemClaw_P0",
+      "tris": 12
+    },
+    {
+      "name": "SHP_Sunny_EmblemClaw_P1",
+      "tris": 12
+    },
+    {
+      "name": "SHP_Sunny_EmblemClaw_P2",
+      "tris": 12
+    },
+    {
+      "name": "SHP_Sunny_HatchRing_S",
+      "tris": 1792
+    },
+    {
+      "name": "SHP_Sunny_HatchDoor_S",
+      "tris": 192
+    },
+    {
+      "name": "SHP_Sunny_HatchSlot_S",
+      "tris": 188
+    },
+    {
+      "name": "SHP_Sunny_HatchBolts_S_000",
+      "tris": 120
+    },
+    {
+      "name": "SHP_Sunny_HatchBolts_S_001",
+      "tris": 120
+    },
+    {
+      "name": "SHP_Sunny_HatchBolts_S_002",
+      "tris": 120
+    },
+    {
+      "name": "SHP_Sunny_HatchBolts_S_003",
+      "tris": 120
+    },
+    {
+      "name": "SHP_Sunny_HatchBolts_S_004",
+      "tris": 120
+    },
+    {
+      "name": "SHP_Sunny_HatchBolts_S_005",
+      "tris": 120
+    },
+    {
+      "name": "SHP_Sunny_HatchBolts_S_006",
+      "tris": 120
+    },
+    {
+      "name": "SHP_Sunny_HatchBolts_S_007",
+      "tris": 120
+    },
+    {
+      "name": "SHP_Sunny_HatchBolts_S_008",
+      "tris": 120
+    },
+    {
+      "name": "SHP_Sunny_HatchBolts_S_009",
+      "tris": 120
+    },
+    {
+      "name": "SHP_Sunny_Emblem_S",
+      "tris": 476
+    },
+    {
+      "name": "SHP_Sunny_EmblemClaw_S0",
+      "tris": 12
+    },
+    {
+      "name": "SHP_Sunny_EmblemClaw_S1",
+      "tris": 12
+    },
+    {
+      "name": "SHP_Sunny_EmblemClaw_S2",
+      "tris": 12
+    },
+    {
+      "name": "SHP_Sunny_Barrel_0",
+      "tris": 200
+    },
+    {
+      "name": "SHP_Sunny_BarrelHoop_00",
+      "tris": 288
+    },
+    {
+      "name": "SHP_Sunny_BarrelHoop_01",
+      "tris": 288
+    },
+    {
+      "name": "SHP_Sunny_Barrel_1",
+      "tris": 200
+    },
+    {
+      "name": "SHP_Sunny_BarrelHoop_10",
+      "tris": 288
+    },
+    {
+      "name": "SHP_Sunny_BarrelHoop_11",
+      "tris": 288
+    },
+    {
+      "name": "SHP_Sunny_Barrel_2",
+      "tris": 200
+    },
+    {
+      "name": "SHP_Sunny_BarrelHoop_20",
+      "tris": 288
+    },
+    {
+      "name": "SHP_Sunny_BarrelHoop_21",
+      "tris": 288
+    },
+    {
+      "name": "SHP_Sunny_Planter_0",
+      "tris": 108
+    },
+    {
+      "name": "SHP_Sunny_PlanterSoil_0",
+      "tris": 92
+    },
+    {
+      "name": "SHP_Sunny_TangerineTrunk_0",
+      "tris": 140
+    },
+    {
+      "name": "SHP_Sunny_TangerineBranch_00",
+      "tris": 92
+    },
+    {
+      "name": "SHP_Sunny_TangerineBranch_01",
+      "tris": 92
+    },
+    {
+      "name": "SHP_Sunny_TangerineCanopy_0",
+      "tris": 5000
+    },
+    {
+      "name": "SHP_Sunny_Planter_1",
+      "tris": 108
+    },
+    {
+      "name": "SHP_Sunny_PlanterSoil_1",
+      "tris": 92
+    },
+    {
+      "name": "SHP_Sunny_TangerineTrunk_1",
+      "tris": 140
+    },
+    {
+      "name": "SHP_Sunny_TangerineBranch_10",
+      "tris": 92
+    },
+    {
+      "name": "SHP_Sunny_TangerineBranch_11",
+      "tris": 92
+    },
+    {
+      "name": "SHP_Sunny_TangerineCanopy_1",
+      "tris": 5000
+    },
+    {
+      "name": "SHP_Sunny_Planter_2",
+      "tris": 108
+    },
+    {
+      "name": "SHP_Sunny_PlanterSoil_2",
+      "tris": 92
+    },
+    {
+      "name": "SHP_Sunny_TangerineTrunk_2",
+      "tris": 140
+    },
+    {
+      "name": "SHP_Sunny_TangerineBranch_20",
+      "tris": 92
+    },
+    {
+      "name": "SHP_Sunny_TangerineBranch_21",
+      "tris": 92
+    },
+    {
+      "name": "SHP_Sunny_TangerineCanopy_2",
+      "tris": 5000
+    },
+    {
+      "name": "SHP_Sunny_Tangerines_000",
+      "tris": 168
+    },
+    {
+      "name": "SHP_Sunny_Tangerines_001",
+      "tris": 168
+    },
+    {
+      "name": "SHP_Sunny_Tangerines_002",
+      "tris": 168
+    },
+    {
+      "name": "SHP_Sunny_Tangerines_003",
+      "tris": 168
+    },
+    {
+      "name": "SHP_Sunny_Tangerines_004",
+      "tris": 168
+    },
+    {
+      "name": "SHP_Sunny_Tangerines_005",
+      "tris": 168
+    },
+    {
+      "name": "SHP_Sunny_Tangerines_006",
+      "tris": 168
+    },
+    {
+      "name": "SHP_Sunny_Tangerines_007",
+      "tris": 168
+    },
+    {
+      "name": "SHP_Sunny_Tangerines_008",
+      "tris": 168
+    },
+    {
+      "name": "SHP_Sunny_Tangerines_009",
+      "tris": 168
+    },
+    {
+      "name": "SHP_Sunny_Tangerines_010",
+      "tris": 168
+    },
+    {
+      "name": "SHP_Sunny_Tangerines_011",
+      "tris": 168
+    },
+    {
+      "name": "SHP_Sunny_Tangerines_012",
+      "tris": 168
+    },
+    {
+      "name": "SHP_Sunny_Tangerines_013",
+      "tris": 168
+    },
+    {
+      "name": "SHP_Sunny_Tangerines_014",
+      "tris": 168
+    },
+    {
+      "name": "SHP_Sunny_Tangerines_015",
+      "tris": 168
+    },
+    {
+      "name": "SHP_Sunny_Tangerines_016",
+      "tris": 168
+    },
+    {
+      "name": "SHP_Sunny_Tangerines_017",
+      "tris": 168
+    },
+    {
+      "name": "SHP_Sunny_Tangerines_018",
+      "tris": 168
+    },
+    {
+      "name": "SHP_Sunny_Tangerines_019",
+      "tris": 168
+    },
+    {
+      "name": "SHP_Sunny_Tangerines_020",
+      "tris": 168
+    },
+    {
+      "name": "SHP_Sunny_Tangerines_021",
+      "tris": 168
+    },
+    {
+      "name": "SHP_Sunny_Tangerines_022",
+      "tris": 168
+    },
+    {
+      "name": "SHP_Sunny_Tangerines_023",
+      "tris": 168
+    },
+    {
+      "name": "SHP_Sunny_Tangerines_024",
+      "tris": 168
+    },
+    {
+      "name": "SHP_Sunny_Tangerines_025",
+      "tris": 168
+    },
+    {
+      "name": "SHP_Sunny_Tangerines_026",
+      "tris": 168
+    },
+    {
+      "name": "SHP_Sunny_Tangerines_027",
+      "tris": 168
+    },
+    {
+      "name": "SHP_Sunny_Tangerines_028",
+      "tris": 168
+    },
+    {
+      "name": "SHP_Sunny_Tangerines_029",
+      "tris": 168
+    },
+    {
+      "name": "SHP_Sunny_Tangerines_030",
+      "tris": 168
+    },
+    {
+      "name": "SHP_Sunny_Tangerines_031",
+      "tris": 168
+    },
+    {
+      "name": "SHP_Sunny_Tangerines_032",
+      "tris": 168
+    },
+    {
+      "name": "SHP_Sunny_Tangerines_033",
+      "tris": 168
+    },
+    {
+      "name": "SHP_Sunny_Tangerines_034",
+      "tris": 168
+    },
+    {
+      "name": "SHP_Sunny_Tangerines_035",
+      "tris": 168
+    },
+    {
+      "name": "SHP_Sunny_Tangerines_036",
+      "tris": 168
+    },
+    {
+      "name": "SHP_Sunny_Tangerines_037",
+      "tris": 168
+    },
+    {
+      "name": "SHP_Sunny_Tangerines_038",
+      "tris": 168
+    },
+    {
+      "name": "SHP_Sunny_Tangerines_039",
+      "tris": 168
+    },
+    {
+      "name": "SHP_Sunny_Tangerines_040",
+      "tris": 168
+    },
+    {
+      "name": "SHP_Sunny_Tangerines_041",
+      "tris": 168
+    }
+  ],
+  "problems": []
+}

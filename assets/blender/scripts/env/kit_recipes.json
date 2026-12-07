@@ -1,0 +1,44 @@
+{
+  "$comment": [
+    "Stylized PBR texture kit recipes (plan §0 'Stylized PBR'). Built by env/make_texture_kit.py.",
+    "Photo sources contribute DETAIL (luminance, normals, roughness). Colour comes from 'ramp':",
+    "a gradient map over normalized luminance (sRGB hex stops) -> anime colour blocking with real surface detail.",
+    "detail: 0..1 how much of the ramp the luminance spans (lower = flatter, more painted).",
+    "blur: wrap-around box blur radius (px @2K) on luminance before the ramp (removes photo grain).",
+    "keep_color: 0..1 blend toward the saturation-boosted photo colour (for moss/grass where hue varies).",
+    "normal: normal-map strength. rough: [min,max] remap of photo roughness. ao: exponent on photo AO.",
+    "All operations are per-pixel or wrap-around, so tileable sources stay tileable."
+  ],
+  "size": 2048,
+  "kits": {
+    "Wood_Hull":     { "src": "weathered_brown_planks", "ramp": [[0, "#2e1a0e"], [0.45, "#6b3f20"], [0.8, "#9a6334"], [1, "#c48a52"]], "detail": 0.75, "blur": 2, "normal": 0.9, "rough": [0.55, 0.85], "ao": 1.0 },
+    "Wood_Mast":     { "src": "rough_wood",             "ramp": [[0, "#3a2414"], [0.5, "#7d5232"], [1, "#b88957"]], "detail": 0.7, "blur": 2, "normal": 0.8, "rough": [0.6, 0.85], "ao": 1.0 },
+    "Wood_Trim":     { "src": "fine_grained_wood",      "ramp": [[0, "#4a2a14"], [0.5, "#8a5a30"], [1, "#c7925a"]], "detail": 0.6, "blur": 1, "normal": 0.6, "rough": [0.45, 0.7], "ao": 1.0 },
+    "Canvas":        { "src": "rough_linen",            "ramp": [[0, "#cdbd9c"], [0.6, "#eadfc6"], [1, "#f8f1e0"]], "detail": 0.55, "blur": 1, "normal": 0.7, "rough": [0.75, 0.92], "ao": 0.6 },
+    "Rock_Limestone":{ "src": "cliff_side",             "ramp": [[0, "#8f8a80"], [0.5, "#cfc8b8"], [1, "#efe9dc"]], "detail": 0.7, "blur": 3, "normal": 1.0, "rough": [0.7, 0.95], "ao": 1.2 },
+    "Rock_Strata":   { "src": "cliff_side",             "ramp": [[0, "#4a2418"], [0.35, "#8c4a2a"], [0.7, "#c27c45"], [1, "#e3b27a"]], "detail": 0.85, "blur": 2, "normal": 1.0, "rough": [0.7, 0.95], "ao": 1.2 },
+    "Rock_Mossy":    { "src": "mossy_rock",             "ramp": [[0, "#2f3a2a"], [0.5, "#6f7d55"], [1, "#b6bf8e"]], "detail": 0.8, "blur": 2, "keep_color": 0.45, "sat": 1.35, "normal": 1.0, "rough": [0.7, 0.95], "ao": 1.2 },
+    "Sand":          { "src": "coast_sand_01",          "ramp": [[0, "#b99a6a"], [0.5, "#e2c99a"], [1, "#f6e8c6"]], "detail": 0.5, "blur": 2, "normal": 0.6, "rough": [0.8, 0.95], "ao": 0.8 },
+    "Grass":         { "src": "leafy_grass",            "ramp": [[0, "#2f5a1e"], [0.5, "#5c9a2e"], [1, "#9fd05a"]], "detail": 0.75, "blur": 2, "keep_color": 0.35, "sat": 1.4, "normal": 0.8, "rough": [0.7, 0.9], "ao": 1.0 },
+    "Plaster":       { "src": "painted_plaster_wall",   "ramp": [[0, "#b9c3cc"], [0.5, "#e3e8ec"], [1, "#fbfcfd"]], "detail": 0.5, "blur": 3, "normal": 0.6, "rough": [0.75, 0.9], "ao": 0.8 },
+    "Bark":          { "src": "bark_willow",            "ramp": [[0, "#2a1a10"], [0.5, "#5e3f27"], [1, "#9a7552"]], "detail": 0.85, "blur": 1, "normal": 1.0, "rough": [0.7, 0.95], "ao": 1.2 }
+  },
+  "paint_chip": {
+    "src": "wood_peeling_paint_weathered",
+    "$comment": "MASK.R = paint coverage (1 painted, 0 exposed wood). Paint colour is chosen per material in Blender; coverage threshold controls wear.",
+    "normal": 0.8, "paint_rough": 0.42, "wood_rough": 0.8
+  },
+  "procedural": {
+    "Rope":  { "twist_per_tile": 4, "strands": 3, "normal": 1.0, "ramp": [[0, "#6b5233"], [0.6, "#b0915f"], [1, "#d9bf8c"]], "rough": [0.7, 0.9] },
+    "Water": { "octaves": [[3, 0.5], [5, 0.35], [9, 0.22], [17, 0.12], [31, 0.06]], "normal": 1.0 },
+    "Foam":  { "octaves": [[4, 0.6], [9, 0.3], [21, 0.15], [43, 0.08]], "threshold": 0.52 },
+    "Paper": { "ramp": [[0, "#b8955c"], [0.5, "#dcc393"], [1, "#efe0bb"]], "fiber": 0.35, "stains": 0.5, "normal": 0.35, "rough": [0.75, 0.92] },
+    "Masonry": {
+      "$comment": "Ancient ashlar ruins (Skypiea reference): pale cream blocks in irregular courses, hand-cut wobbly joints, chipped arrises, rain streaks, moss in the joints. Detail grain from cliff_side. Tile = 'courses' rows; map V = world Z so courses stay horizontal.",
+      "detail_src": "cliff_side", "seed": 5, "courses": 7, "blocks": [3, 5], "joint": 0.0042, "bevel": 0.011, "warp": 0.012,
+      "tone": 0.11, "streaks": 0.2, "moss": 0.32,
+      "ramp": [[0, "#6c675a"], [0.28, "#a29880"], [0.58, "#d8ceb4"], [0.82, "#efe7d2"], [1, "#fbf6e9"]],
+      "moss_color": "#7f9a58", "normal": 0.55, "rough": [0.72, 0.95]
+    }
+  }
+}

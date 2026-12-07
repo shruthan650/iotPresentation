@@ -1,0 +1,169 @@
+"""
+Build per-island lighting presets (Stage 1, plan §4 'Lighting').
+
+    blender -b --factory-startup -P make_lighting_presets.py
+
+For each HDRI preset:
+  * locate the sun (brightest blurred region) -> direction + colour
+  * write a SUN-CLAMPED copy of the HDRI (sky only) so the explicit sun light isn't double-counted
+Writes:
+  assets/textures/source/hdri/processed/<slug>_nosun_{1k,2k}.hdr
+  assets/exports/web/environment/hdri/<slug>_nosun_1k.hdr   (runtime copy)
+  assets/data/lighting_presets.json                          (consumed by Blender + Three.js)
+
+Direction conventions stored per preset:
+  sun_dir_blender : unit vector TOWARD the sun, Blender Z-up
+  sun_dir_three   : same vector in glTF/Three.js Y-up  (x, z, -y)
+Three.js must rotate the equirect env by PI around Y (scene.environmentRotation.y = Math.PI)
+to match Blender's equirect orientation.
+"""
+import os
+import sys
+import json
+import math
+import shutil
+import numpy as np
+import bpy
+
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "lib"))
+import rp_common as rp  # noqa: E402
+
+HDRI_SRC = os.path.join(rp.TEX_SOURCE_DIR, "hdri")
+HDRI_OUT = os.path.join(HDRI_SRC, "processed")
+WEB_HDRI = os.path.join(rp.EXPORT_WEB_DIR, "environment", "hdri")
+os.makedirs(HDRI_OUT, exist_ok=True)
+os.makedirs(WEB_HDRI, exist_ok=True)
+
+# Art direction per preset. Colours sRGB hex. Intensities tuned against lookdev renders.
+PRESETS = {
+    "day": {  # Marineford — clean bright anime midday
+        "islands": ["marineford"], "hdri": "kloofendal_48d_partly_cloudy_puresky",
+        "env_strength": 1.0, "sun_strength_blender": 4.0, "sun_intensity_three": 3.2, "exposure": 1.0,
+        "sun_tint": "#fff4e0", "fog": {"color": "#b9d6f0", "density": 0.00025},
+        "sky": {"zenith": "#1f6fd1", "horizon": "#bfe2ff", "ground": "#6a8fb0"},
+        "ocean": {"deep": "#0a4f8f", "shallow": "#1aa3d4", "foam": "#ffffff"},
+    },
+    "haze": {  # Skypiea — high-key pastel haze
+        "islands": ["skypiea"], "hdri": "kloofendal_43d_clear_puresky",
+        "env_strength": 1.25, "sun_strength_blender": 3.2, "sun_intensity_three": 2.6, "exposure": 1.1,
+        "sun_tint": "#fff8ec", "fog": {"color": "#e6eef8", "density": 0.00035},
+        "sky": {"zenith": "#5f9fe0", "horizon": "#f2f6ff", "ground": "#dfe8f3"},
+        "ocean": {"deep": "#2a6fae", "shallow": "#62c2e6", "foam": "#ffffff"},
+    },
+    "painterly": {  # Wano — saturated warm daylight
+        "islands": ["wano"], "hdri": "kloofendal_48d_partly_cloudy_puresky",
+        "env_strength": 1.0, "sun_strength_blender": 4.5, "sun_intensity_three": 3.5, "exposure": 1.0,
+        "sun_tint": "#ffe9c8", "fog": {"color": "#a8cff2", "density": 0.0003},
+        "sky": {"zenith": "#1660d8", "horizon": "#a9dcff", "ground": "#5d86ad"},
+        "ocean": {"deep": "#08498c", "shallow": "#1593cf", "foam": "#ffffff"},
+    },
+    "twilight": {  # Elbaf — dusk with moons
+        "islands": ["elbaf"], "hdri": "qwantani_dusk_2_puresky",
+        "env_strength": 0.65, "sun_strength_blender": 5.5, "sun_intensity_three": 4.4, "exposure": 1.25,
+        "sun_tint": "#ff8a4c", "fog": {"color": "#8d86b8", "density": 0.0005},
+        "sky": {"zenith": "#273a7a", "horizon": "#f0a37c", "ground": "#3b3557"},
+        "ocean": {"deep": "#14285a", "shallow": "#3a5f9a", "foam": "#f3e6ff"},
+    },
+    "underwater": {  # Fishman — no HDRI sun; day sky dimmed + blue fog, sun = surface light shaft
+        "islands": ["fishman"], "hdri": "kloofendal_48d_partly_cloudy_puresky",
+        "env_strength": 0.35, "sun_strength_blender": 2.0, "sun_intensity_three": 1.6, "exposure": 1.2,
+        "sun_tint": "#9fe3ff", "fog": {"color": "#0d4f86", "density": 0.012},
+        "sky": {"zenith": "#0a3a6a", "horizon": "#1a6aa8", "ground": "#04182e"},
+        "ocean": {"deep": "#06294d", "shallow": "#1a6aa8", "foam": "#d8f6ff"},
+        "override_sun_dir_blender": [0.15, -0.1, 0.98],
+    },
+}
+
+
+def load_hdr(path):
+    img = bpy.data.images.load(path, check_existing=False)
+    w, h = img.size
+    buf = np.empty(w * h * 4, np.float32)
+    img.pixels.foreach_get(buf)
+    return img, buf.reshape(h, w, 4)
+
+
+def lum(a):
+    return a[..., 0] * 0.2126 + a[..., 1] * 0.7152 + a[..., 2] * 0.0722
+
+
+def uv_to_dir_blender(u, v):
+    """Blender equirect: u=atan2(d.y,-d.x)/2pi+0.5, v=asin(d.z)/pi+0.5 (rows bottom-up)."""
+    phi = (u - 0.5) * 2 * math.pi
+    theta = (v - 0.5) * math.pi
+    return [-math.cos(theta) * math.cos(phi), math.cos(theta) * math.sin(phi), math.sin(theta)]
+
+
+def hex_rgb(h):
+    h = h.lstrip("#")
+    return np.array([int(h[i:i + 2], 16) / 255 for i in (0, 2, 4)])
+
+
+def rgb_hex(c):
+    c = np.clip(c, 0, 1)
+    return "#" + "".join(f"{int(round(x * 255)):02x}" for x in c)
+
+
+sun_cache = {}
+# Tone mapping: Khronos PBR Neutral in BOTH renderers (Blender view transform / THREE.NeutralToneMapping).
+# AgX was tried first and desaturated the anime palette (pale skies, milky sea).
+out = {"$comment": "Generated by assets/blender/scripts/env/make_lighting_presets.py — edit PRESETS there.",
+       "three_env_rotation_y": math.pi, "tone_mapping": {"blender": "Khronos PBR Neutral", "three": "NeutralToneMapping"},
+       "presets": {}}
+
+for name, p in PRESETS.items():
+    slug = p["hdri"]
+    if slug not in sun_cache:
+        # detect sun on 1k, clamp both 1k and 2k
+        img1, a1 = load_hdr(os.path.join(HDRI_SRC, f"{slug}_1k.hdr"))
+        L = lum(a1)
+        y, x = np.unravel_index(np.argmax(L), L.shape)
+        h, w = L.shape
+        u, v = (x + 0.5) / w, (y + 0.5) / h
+        sun_dir = uv_to_dir_blender(u, v)
+        # sun colour: mean of pixels above 50% of peak, normalised
+        hot = L > L.max() * 0.5
+        sc = a1[..., :3][hot].mean(0)
+        sun_col = sc / sc.max()
+        # clamp threshold: high percentile of the sky (excludes the solar disc + immediate glare)
+        thr = float(np.percentile(L, 99.6))
+        bpy.data.images.remove(img1)
+        for res in ("1k", "2k"):
+            img, a = load_hdr(os.path.join(HDRI_SRC, f"{slug}_{res}.hdr"))
+            La = lum(a)[..., None]
+            scale = np.where(La > thr, thr / np.maximum(La, 1e-6), 1.0)
+            a[..., :3] *= scale
+            o = bpy.data.images.new(f"{slug}_nosun_{res}", img.size[0], img.size[1], alpha=False, float_buffer=True)
+            o.pixels.foreach_set(a.ravel())
+            path = os.path.join(HDRI_OUT, f"{slug}_nosun_{res}.hdr")
+            o.filepath_raw = path
+            o.file_format = "HDR"
+            o.save()
+            bpy.data.images.remove(o); bpy.data.images.remove(img)
+        shutil.copy2(os.path.join(HDRI_OUT, f"{slug}_nosun_1k.hdr"), os.path.join(WEB_HDRI, f"{slug}_nosun_1k.hdr"))
+        sun_cache[slug] = {"dir": sun_dir, "color": sun_col, "peak": float(L.max()), "clamp": thr,
+                           "elevation_deg": math.degrees(math.asin(sun_dir[2])),
+                           "azimuth_deg": math.degrees(math.atan2(sun_dir[1], sun_dir[0]))}
+        rp.log(f"{slug}: sun el {sun_cache[slug]['elevation_deg']:.1f} az {sun_cache[slug]['azimuth_deg']:.1f} "
+               f"peak {L.max():.0f} clamp {thr:.2f} colour {rgb_hex(sun_col)}")
+
+    s = sun_cache[slug]
+    d = p.get("override_sun_dir_blender") or s["dir"]
+    d = list(np.array(d) / np.linalg.norm(d))
+    tint = hex_rgb(p["sun_tint"]) * 0.6 + s["color"] * 0.4  # art tint blended with measured colour
+    preset = {k: v for k, v in p.items() if k not in ("override_sun_dir_blender",)}
+    preset.update({
+        "hdri_file": f"{slug}_nosun_1k.hdr",
+        "hdri_file_2k": f"{slug}_nosun_2k.hdr",
+        "sun_dir_blender": [round(x, 5) for x in d],
+        "sun_dir_three": [round(d[0], 5), round(d[2], 5), round(-d[1], 5)],
+        "sun_color": rgb_hex(tint / tint.max()),
+        "sun_measured": {"elevation_deg": round(s["elevation_deg"], 2), "azimuth_deg": round(s["azimuth_deg"], 2),
+                         "color": rgb_hex(s["color"])},
+    })
+    out["presets"][name] = preset
+
+path = os.path.join(rp.DATA_DIR, "lighting_presets.json")
+with open(path, "w") as f:
+    json.dump(out, f, indent=2)
+rp.log(f"wrote {path} ({len(out['presets'])} presets)")

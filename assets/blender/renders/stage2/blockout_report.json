@@ -1,0 +1,457 @@
+{
+  "label": "SHP_Sunny_Blockout",
+  "total_tris": 28469,
+  "objects": [
+    {
+      "name": "SHP_Sunny_Hull_Blockout",
+      "tris": 3744
+    },
+    {
+      "name": "SHP_Sunny_Deck_Blockout",
+      "tris": 94
+    },
+    {
+      "name": "SHP_Sunny_RailBand_Port_Blockout",
+      "tris": 956
+    },
+    {
+      "name": "SHP_Sunny_LowerBand_Port_Blockout",
+      "tris": 896
+    },
+    {
+      "name": "SHP_Sunny_Scroll_Port_Bow_Blockout",
+      "tris": 796
+    },
+    {
+      "name": "SHP_Sunny_Scroll_Port_Mid_Blockout",
+      "tris": 796
+    },
+    {
+      "name": "SHP_Sunny_Stud_Port_00_Blockout",
+      "tris": 168
+    },
+    {
+      "name": "SHP_Sunny_Stud_Port_01_Blockout",
+      "tris": 168
+    },
+    {
+      "name": "SHP_Sunny_Stud_Port_02_Blockout",
+      "tris": 168
+    },
+    {
+      "name": "SHP_Sunny_Stud_Port_03_Blockout",
+      "tris": 168
+    },
+    {
+      "name": "SHP_Sunny_Stud_Port_04_Blockout",
+      "tris": 168
+    },
+    {
+      "name": "SHP_Sunny_Stud_Port_05_Blockout",
+      "tris": 168
+    },
+    {
+      "name": "SHP_Sunny_Stud_Port_06_Blockout",
+      "tris": 168
+    },
+    {
+      "name": "SHP_Sunny_Stud_Port_07_Blockout",
+      "tris": 168
+    },
+    {
+      "name": "SHP_Sunny_Stud_Port_08_Blockout",
+      "tris": 168
+    },
+    {
+      "name": "SHP_Sunny_RailBand_Stbd_Blockout",
+      "tris": 956
+    },
+    {
+      "name": "SHP_Sunny_LowerBand_Stbd_Blockout",
+      "tris": 896
+    },
+    {
+      "name": "SHP_Sunny_Scroll_Stbd_Bow_Blockout",
+      "tris": 796
+    },
+    {
+      "name": "SHP_Sunny_Scroll_Stbd_Mid_Blockout",
+      "tris": 796
+    },
+    {
+      "name": "SHP_Sunny_Stud_Stbd_00_Blockout",
+      "tris": 168
+    },
+    {
+      "name": "SHP_Sunny_Stud_Stbd_01_Blockout",
+      "tris": 168
+    },
+    {
+      "name": "SHP_Sunny_Stud_Stbd_02_Blockout",
+      "tris": 168
+    },
+    {
+      "name": "SHP_Sunny_Stud_Stbd_03_Blockout",
+      "tris": 168
+    },
+    {
+      "name": "SHP_Sunny_Stud_Stbd_04_Blockout",
+      "tris": 168
+    },
+    {
+      "name": "SHP_Sunny_Stud_Stbd_05_Blockout",
+      "tris": 168
+    },
+    {
+      "name": "SHP_Sunny_Stud_Stbd_06_Blockout",
+      "tris": 168
+    },
+    {
+      "name": "SHP_Sunny_Stud_Stbd_07_Blockout",
+      "tris": 168
+    },
+    {
+      "name": "SHP_Sunny_Stud_Stbd_08_Blockout",
+      "tris": 168
+    },
+    {
+      "name": "SHP_Sunny_FigPlate_Blockout",
+      "tris": 188
+    },
+    {
+      "name": "SHP_Sunny_FigRim_Blockout",
+      "tris": 1536
+    },
+    {
+      "name": "SHP_Sunny_FigBone_0_Blockout",
+      "tris": 76
+    },
+    {
+      "name": "SHP_Sunny_FigKnob_0_0_0_Blockout",
+      "tris": 288
+    },
+    {
+      "name": "SHP_Sunny_FigKnob_0_0_1_Blockout",
+      "tris": 288
+    },
+    {
+      "name": "SHP_Sunny_FigKnob_0_2_0_Blockout",
+      "tris": 288
+    },
+    {
+      "name": "SHP_Sunny_FigKnob_0_2_1_Blockout",
+      "tris": 288
+    },
+    {
+      "name": "SHP_Sunny_FigBone_1_Blockout",
+      "tris": 76
+    },
+    {
+      "name": "SHP_Sunny_FigKnob_1_0_0_Blockout",
+      "tris": 288
+    },
+    {
+      "name": "SHP_Sunny_FigKnob_1_0_1_Blockout",
+      "tris": 288
+    },
+    {
+      "name": "SHP_Sunny_FigKnob_1_2_0_Blockout",
+      "tris": 288
+    },
+    {
+      "name": "SHP_Sunny_FigKnob_1_2_1_Blockout",
+      "tris": 288
+    },
+    {
+      "name": "SHP_Sunny_FigMane_0_00_Blockout",
+      "tris": 56
+    },
+    {
+      "name": "SHP_Sunny_FigMane_0_01_Blockout",
+      "tris": 56
+    },
+    {
+      "name": "SHP_Sunny_FigMane_0_02_Blockout",
+      "tris": 56
+    },
+    {
+      "name": "SHP_Sunny_FigMane_0_03_Blockout",
+      "tris": 56
+    },
+    {
+      "name": "SHP_Sunny_FigMane_0_04_Blockout",
+      "tris": 56
+    },
+    {
+      "name": "SHP_Sunny_FigMane_0_05_Blockout",
+      "tris": 56
+    },
+    {
+      "name": "SHP_Sunny_FigMane_0_06_Blockout",
+      "tris": 56
+    },
+    {
+      "name": "SHP_Sunny_FigMane_0_07_Blockout",
+      "tris": 56
+    },
+    {
+      "name": "SHP_Sunny_FigMane_0_08_Blockout",
+      "tris": 56
+    },
+    {
+      "name": "SHP_Sunny_FigMane_0_09_Blockout",
+      "tris": 56
+    },
+    {
+      "name": "SHP_Sunny_FigMane_1_00_Blockout",
+      "tris": 56
+    },
+    {
+      "name": "SHP_Sunny_FigMane_1_01_Blockout",
+      "tris": 56
+    },
+    {
+      "name": "SHP_Sunny_FigMane_1_02_Blockout",
+      "tris": 56
+    },
+    {
+      "name": "SHP_Sunny_FigMane_1_03_Blockout",
+      "tris": 56
+    },
+    {
+      "name": "SHP_Sunny_FigMane_1_04_Blockout",
+      "tris": 56
+    },
+    {
+      "name": "SHP_Sunny_FigMane_1_05_Blockout",
+      "tris": 56
+    },
+    {
+      "name": "SHP_Sunny_FigMane_1_06_Blockout",
+      "tris": 56
+    },
+    {
+      "name": "SHP_Sunny_FigMane_1_07_Blockout",
+      "tris": 56
+    },
+    {
+      "name": "SHP_Sunny_FigMane_1_08_Blockout",
+      "tris": 56
+    },
+    {
+      "name": "SHP_Sunny_FigMane_1_09_Blockout",
+      "tris": 56
+    },
+    {
+      "name": "SHP_Sunny_FigFace_Blockout",
+      "tris": 960
+    },
+    {
+      "name": "SHP_Sunny_FigMuzzle_Blockout",
+      "tris": 528
+    },
+    {
+      "name": "SHP_Sunny_FigNose_Blockout",
+      "tris": 224
+    },
+    {
+      "name": "SHP_Sunny_FigEye_L_Blockout",
+      "tris": 224
+    },
+    {
+      "name": "SHP_Sunny_FigPupil_L_Blockout",
+      "tris": 120
+    },
+    {
+      "name": "SHP_Sunny_FigEye_R_Blockout",
+      "tris": 224
+    },
+    {
+      "name": "SHP_Sunny_FigPupil_R_Blockout",
+      "tris": 120
+    },
+    {
+      "name": "SHP_Sunny_MainMast_Blockout",
+      "tris": 60
+    },
+    {
+      "name": "SHP_Sunny_MainYard_Blockout",
+      "tris": 44
+    },
+    {
+      "name": "SHP_Sunny_MainSail_Blockout",
+      "tris": 448
+    },
+    {
+      "name": "SHP_Sunny_CrowsNest_Blockout",
+      "tris": 124
+    },
+    {
+      "name": "SHP_Sunny_CrowsNestTrim_Blockout",
+      "tris": 1152
+    },
+    {
+      "name": "SHP_Sunny_CrowsNestRoof_Blockout",
+      "tris": 124
+    },
+    {
+      "name": "SHP_Sunny_FlagPole_Blockout",
+      "tris": 28
+    },
+    {
+      "name": "SHP_Sunny_Flag_Blockout",
+      "tris": 448
+    },
+    {
+      "name": "SHP_Sunny_MizzenMast_Blockout",
+      "tris": 44
+    },
+    {
+      "name": "SHP_Sunny_MizzenYard_Blockout",
+      "tris": 36
+    },
+    {
+      "name": "SHP_Sunny_MizzenSail_0_Blockout",
+      "tris": 40
+    },
+    {
+      "name": "SHP_Sunny_MizzenSail_1_Blockout",
+      "tris": 40
+    },
+    {
+      "name": "SHP_Sunny_MizzenSail_2_Blockout",
+      "tris": 40
+    },
+    {
+      "name": "SHP_Sunny_MizzenSail_3_Blockout",
+      "tris": 40
+    },
+    {
+      "name": "SHP_Sunny_MizzenSail_4_Blockout",
+      "tris": 40
+    },
+    {
+      "name": "SHP_Sunny_MizzenSail_5_Blockout",
+      "tris": 40
+    },
+    {
+      "name": "SHP_Sunny_MizzenSail_6_Blockout",
+      "tris": 40
+    },
+    {
+      "name": "SHP_Sunny_ForeStay_Blockout",
+      "tris": 36
+    },
+    {
+      "name": "SHP_Sunny_BackStay_Blockout",
+      "tris": 36
+    },
+    {
+      "name": "SHP_Sunny_Shroud_P_8_Blockout",
+      "tris": 36
+    },
+    {
+      "name": "SHP_Sunny_Shroud_P_20_Blockout",
+      "tris": 36
+    },
+    {
+      "name": "SHP_Sunny_Shroud_P_32_Blockout",
+      "tris": 36
+    },
+    {
+      "name": "SHP_Sunny_Shroud_S_8_Blockout",
+      "tris": 36
+    },
+    {
+      "name": "SHP_Sunny_Shroud_S_20_Blockout",
+      "tris": 36
+    },
+    {
+      "name": "SHP_Sunny_Shroud_S_32_Blockout",
+      "tris": 36
+    },
+    {
+      "name": "SHP_Sunny_SternCabin_Blockout",
+      "tris": 12
+    },
+    {
+      "name": "SHP_Sunny_SternCabinUpper_Blockout",
+      "tris": 12
+    },
+    {
+      "name": "SHP_Sunny_Turret_Blockout",
+      "tris": 124
+    },
+    {
+      "name": "SHP_Sunny_TurretDome_0_Blockout",
+      "tris": 7
+    },
+    {
+      "name": "SHP_Sunny_TurretDome_1_Blockout",
+      "tris": 6
+    },
+    {
+      "name": "SHP_Sunny_TurretDome_2_Blockout",
+      "tris": 6
+    },
+    {
+      "name": "SHP_Sunny_TurretDome_3_Blockout",
+      "tris": 6
+    },
+    {
+      "name": "SHP_Sunny_TurretDome_4_Blockout",
+      "tris": 6
+    },
+    {
+      "name": "SHP_Sunny_TurretDome_5_Blockout",
+      "tris": 6
+    },
+    {
+      "name": "SHP_Sunny_TurretDome_6_Blockout",
+      "tris": 6
+    },
+    {
+      "name": "SHP_Sunny_TurretDome_7_Blockout",
+      "tris": 0
+    },
+    {
+      "name": "SHP_Sunny_TurretTrim_Blockout",
+      "tris": 1152
+    },
+    {
+      "name": "SHP_Sunny_CabinWindow_0_Blockout",
+      "tris": 12
+    },
+    {
+      "name": "SHP_Sunny_CabinWindow_1_Blockout",
+      "tris": 12
+    },
+    {
+      "name": "SHP_Sunny_CabinWindow_2_Blockout",
+      "tris": 12
+    },
+    {
+      "name": "SHP_Sunny_CabinWindow_3_Blockout",
+      "tris": 12
+    },
+    {
+      "name": "SHP_Sunny_Hatch_P_Blockout",
+      "tris": 1152
+    },
+    {
+      "name": "SHP_Sunny_HatchDoor_P_Blockout",
+      "tris": 124
+    },
+    {
+      "name": "SHP_Sunny_Hatch_S_Blockout",
+      "tris": 1152
+    },
+    {
+      "name": "SHP_Sunny_HatchDoor_S_Blockout",
+      "tris": 124
+    }
+  ],
+  "problems": [
+    "SHP_Sunny_TurretDome_7_Blockout: 3 non-manifold edges"
+  ]
+}

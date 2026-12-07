@@ -1,0 +1,87 @@
+{
+  "label": "ISL_Elbaf",
+  "total_tris": 128570,
+  "objects": [
+    {
+      "name": "ISL_Elbaf_Base",
+      "tris": 898
+    },
+    {
+      "name": "ISL_Elbaf_Static_Grass",
+      "tris": 5056
+    },
+    {
+      "name": "ISL_Elbaf_Static_Sand",
+      "tris": 5056
+    },
+    {
+      "name": "ISL_Elbaf_Static_RockLimestone",
+      "tris": 9810
+    },
+    {
+      "name": "ISL_Elbaf_Static_Plaster",
+      "tris": 14572
+    },
+    {
+      "name": "ISL_Elbaf_RingFall_2",
+      "tris": 360
+    },
+    {
+      "name": "ISL_Elbaf_RingPool_2",
+      "tris": 40
+    },
+    {
+      "name": "ISL_Elbaf_RingFall_6",
+      "tris": 360
+    },
+    {
+      "name": "ISL_Elbaf_RingPool_6",
+      "tris": 40
+    },
+    {
+      "name": "ISL_Elbaf_RingFall_11",
+      "tris": 360
+    },
+    {
+      "name": "ISL_Elbaf_RingPool_11",
+      "tris": 40
+    },
+    {
+      "name": "ISL_Elbaf_RingFall_15",
+      "tris": 360
+    },
+    {
+      "name": "ISL_Elbaf_RingPool_15",
+      "tris": 40
+    },
+    {
+      "name": "ISL_Elbaf_WorldCore",
+      "tris": 356
+    },
+    {
+      "name": "ISL_Elbaf_Static_Bark",
+      "tris": 43080
+    },
+    {
+      "name": "ISL_Elbaf_Static_Leaves",
+      "tris": 32160
+    },
+    {
+      "name": "ISL_Elbaf_Static_WoodTrim",
+      "tris": 864
+    },
+    {
+      "name": "ISL_Elbaf_Static_Gold",
+      "tris": 272
+    },
+    {
+      "name": "ISL_Elbaf_VolcanoLava",
+      "tris": 2074
+    },
+    {
+      "name": "ISL_Elbaf_CloudBanks",
+      "tris": 12772
+    }
+  ],
+  "problems": []
+}

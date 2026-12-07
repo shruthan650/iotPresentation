@@ -1,0 +1,71 @@
+{
+  "label": "ENV_Rocks",
+  "total_tris": 40800,
+  "objects": [
+    {
+      "name": "ENV_Rock_Limestone_A_LOD0",
+      "tris": 4200
+    },
+    {
+      "name": "ENV_Rock_Limestone_A_LOD1",
+      "tris": 900
+    },
+    {
+      "name": "ENV_Rock_Limestone_B_LOD0",
+      "tris": 4200
+    },
+    {
+      "name": "ENV_Rock_Limestone_B_LOD1",
+      "tris": 900
+    },
+    {
+      "name": "ENV_Rock_Strata_A_LOD0",
+      "tris": 4200
+    },
+    {
+      "name": "ENV_Rock_Strata_A_LOD1",
+      "tris": 900
+    },
+    {
+      "name": "ENV_Rock_Strata_B_LOD0",
+      "tris": 4200
+    },
+    {
+      "name": "ENV_Rock_Strata_B_LOD1",
+      "tris": 900
+    },
+    {
+      "name": "ENV_Rock_Mossy_A_LOD0",
+      "tris": 4200
+    },
+    {
+      "name": "ENV_Rock_Mossy_A_LOD1",
+      "tris": 900
+    },
+    {
+      "name": "ENV_Rock_Mossy_B_LOD0",
+      "tris": 4200
+    },
+    {
+      "name": "ENV_Rock_Mossy_B_LOD1",
+      "tris": 900
+    },
+    {
+      "name": "ENV_Rock_Coral_A_LOD0",
+      "tris": 4200
+    },
+    {
+      "name": "ENV_Rock_Coral_A_LOD1",
+      "tris": 900
+    },
+    {
+      "name": "ENV_Rock_Coral_B_LOD0",
+      "tris": 4200
+    },
+    {
+      "name": "ENV_Rock_Coral_B_LOD1",
+      "tris": 900
+    }
+  ],
+  "problems": []
+}

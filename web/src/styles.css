@@ -1,0 +1,111 @@
+@import '@fontsource/pirata-one/400.css';
+@import '@fontsource/eb-garamond/500.css';
+@import '@fontsource/eb-garamond/700.css';
+@import '@fontsource/eb-garamond/500-italic.css';
+
+:root {
+  --gold: #e9c46a;
+  --gold-deep: #b8862f;
+  --ink: #1b120a;
+  --parch: #f1dfb6;
+  --night: #050811;
+  --navy: #0c1a33;
+  --t-fade: 0.9s;
+}
+* { box-sizing: border-box; }
+html, body { cursor: url('/cursors/cutlass.svg') 2 2, auto; }
+a, button, [role="button"], .pirate-btn, .music-btn, input, select, label, summary { cursor: url('/cursors/hook.svg') 3 3, pointer; }
+html, body { margin: 0; height: 100%; overflow: hidden; background: var(--night); color: var(--parch); font-family: 'EB Garamond', Georgia, serif; }
+#stage, #stage canvas { position: fixed; inset: 0; width: 100%; height: 100%; display: block; }
+
+.layer { position: fixed; inset: 0; opacity: 0; pointer-events: none; transition: opacity var(--t-fade) ease; }
+.layer.show { opacity: 1; pointer-events: auto; }
+
+/* ---------------- landing ---------------- */
+#landing { background: radial-gradient(ellipse at 50% 60%, #12223f 0%, #070c18 55%, #020306 100%); display: grid; place-items: center; z-index: 30; }
+#landing::after { content: ''; position: absolute; inset: 0; background: radial-gradient(ellipse at center, transparent 45%, rgba(0,0,0,.75) 100%); pointer-events: none; }
+#embers { position: absolute; inset: 0; width: 100%; height: 100%; }
+.title {
+  position: relative; z-index: 1; margin: 0; font-family: 'Pirata One', 'EB Garamond', serif; font-weight: 400;
+  font-size: clamp(64px, 11vw, 200px); letter-spacing: .04em; line-height: 1;
+  color: var(--gold);
+  background: linear-gradient(180deg, #fff1c4 0%, #e9c46a 45%, #9c6a1e 100%);
+  -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent;
+  filter: drop-shadow(0 6px 0 rgba(0,0,0,.6)) drop-shadow(0 0 40px rgba(233,196,106,.25));
+  animation: breathe 6s ease-in-out infinite;
+}
+@keyframes breathe { 50% { filter: drop-shadow(0 6px 0 rgba(0,0,0,.6)) drop-shadow(0 0 70px rgba(233,196,106,.42)); } }
+.hint { position: absolute; bottom: 9vh; z-index: 1; margin: 0; font-size: clamp(16px, 1.6vw, 24px); letter-spacing: .2em; text-transform: uppercase; color: rgba(241,223,182,.55); animation: pulse 2.6s ease-in-out infinite; }
+.hint kbd { font-family: inherit; border: 1px solid rgba(233,196,106,.45); border-radius: 4px; padding: 0 .4em; color: var(--gold); }
+@keyframes pulse { 50% { opacity: .35; } }
+
+/* ---------------- intro video ---------------- */
+#video { background: #000; z-index: 25; }
+#video video { width: 100%; height: 100%; object-fit: contain; display: block; background: #000; }
+#video .fallback { position: absolute; inset: 0; display: none; place-content: center; text-align: center; }
+#video .fallback.show { display: grid; }
+#video .fallback h2 { font-family: 'Pirata One', serif; font-weight: 400; font-size: clamp(56px, 8vw, 140px); color: var(--gold); margin: 0; }
+#video .fallback p { color: rgba(241,223,182,.6); letter-spacing: .15em; text-transform: uppercase; }
+
+/* ---------------- overlays on the 3D world ---------------- */
+.loading { position: fixed; left: 50%; bottom: 8vh; transform: translateX(-50%); z-index: 20; width: min(520px, 70vw); text-align: center; opacity: 0; transition: opacity .6s; pointer-events: none; }
+.loading.show { opacity: 1; }
+.loading .bar { height: 6px; border: 1px solid rgba(233,196,106,.5); border-radius: 4px; overflow: hidden; margin-bottom: 12px; }
+.loading .bar i { display: block; height: 100%; width: 0; background: linear-gradient(90deg, var(--gold-deep), var(--gold)); transition: width .3s; }
+.loading span { letter-spacing: .25em; text-transform: uppercase; font-size: 15px; color: rgba(241,223,182,.75); }
+
+.labels { position: fixed; inset: 0; pointer-events: none; z-index: 8; opacity: 0; transition: opacity 1.2s; }
+.labels.show { opacity: 1; }
+.labels .lbl { position: absolute; transform: translate(-50%, -100%); white-space: nowrap; font-family: 'Pirata One', serif; font-size: clamp(18px, 1.7vw, 30px);
+  color: #fff4d6; text-shadow: 0 2px 6px rgba(0,0,0,.8); }
+.labels .lbl::after { content: ''; display: block; width: 2px; height: 34px; margin: 4px auto 0; background: linear-gradient(#fff4d6, transparent); }
+.labels .lbl small { display: block; font-family: 'EB Garamond', serif; font-size: .6em; letter-spacing: .14em; text-transform: uppercase; text-align: center; opacity: .85; }
+
+.card { position: fixed; inset: 0; display: grid; place-items: center; z-index: 12; pointer-events: none; opacity: 0; transition: opacity 1.1s ease; }
+.card.show { opacity: 1; }
+.card { background: linear-gradient(180deg, transparent 18%, rgba(4,6,12,.55) 32%, rgba(4,6,12,.62) 50%, rgba(4,6,12,.55) 68%, transparent 82%); }
+.card-inner { text-align: center; padding: 3vh 6vw; }
+.card-kicker { font-size: clamp(16px, 1.5vw, 26px); letter-spacing: .4em; text-transform: uppercase; color: var(--gold); text-shadow: 0 2px 8px #000; }
+.card-name { font-family: 'Pirata One', serif; font-size: clamp(72px, 10vw, 180px); line-height: 1.02; color: #fff3cf;
+  text-shadow: 0 6px 0 rgba(0,0,0,.55), 0 0 40px rgba(233,196,106,.35); transform: translateY(14px); transition: transform 1.4s ease; }
+.card.show .card-name { transform: none; }
+.card-rule { width: 0; height: 3px; margin: 1.6vh auto; background: linear-gradient(90deg, transparent, var(--gold), transparent); transition: width 1.4s ease .3s; }
+.card.show .card-rule { width: min(560px, 60vw); }
+.card-topic { font-size: clamp(26px, 2.6vw, 48px); font-weight: 700; color: #fff3cf; text-shadow: 0 2px 10px #000; max-width: 80vw; }
+.card-slides { margin-top: 1vh; font-size: clamp(16px, 1.4vw, 24px); font-style: italic; color: rgba(241,223,182,.85); text-shadow: 0 2px 8px #000; }
+
+.caption { position: fixed; left: 50%; top: 9vh; transform: translateX(-50%); z-index: 11; pointer-events: none; opacity: 0; transition: opacity 1s;
+  font-family: 'Pirata One', serif; font-size: clamp(40px, 5vw, 90px); color: #fff3cf; text-shadow: 0 4px 0 rgba(0,0,0,.5), 0 0 30px rgba(0,0,0,.6); }
+.caption.show { opacity: 1; }
+.caption small { display: block; text-align: center; font-family: 'EB Garamond', serif; font-size: .32em; letter-spacing: .3em; text-transform: uppercase; color: var(--gold); }
+
+/* ---------------- buttons ---------------- */
+.ui { position: fixed; inset: auto 0 5vh 0; display: flex; justify-content: center; align-items: center; gap: 18px; flex-wrap: wrap; padding: 0 16px; z-index: 15; pointer-events: none; }
+.ui > * { pointer-events: auto; }
+.pirate-btn {
+  font-family: 'Pirata One', serif; font-size: clamp(26px, 2.4vw, 40px); letter-spacing: .06em; color: var(--ink);
+  padding: .35em 1.4em .4em; border: 3px solid #5a3a18; border-radius: 10px 30px 10px 30px;
+  background: linear-gradient(180deg, #f7e3b0 0%, #e6c27a 55%, #c9973f 100%);
+  box-shadow: 0 6px 0 #5a3a18, 0 10px 30px rgba(0,0,0,.55), inset 0 2px 0 rgba(255,255,255,.6);
+  transition: transform .15s, box-shadow .15s, opacity .4s, filter .2s; animation: appear .7s ease both;
+}
+.ui > .pirate-btn:not(.small) { font-size: clamp(22px, 1.85vw, 34px); }
+.pirate-btn:hover { transform: translateY(-2px); filter: brightness(1.06); }
+.pirate-btn:active { transform: translateY(4px); box-shadow: 0 2px 0 #5a3a18, 0 6px 20px rgba(0,0,0,.5); }
+.pirate-btn:disabled { opacity: .45; cursor: url('/cursors/cutlass.svg') 2 2, default; transform: none; }
+.pirate-btn.small { font-size: clamp(18px, 1.5vw, 26px); padding: .25em 1em .3em; }
+.pirate-btn.ghost { background: rgba(20,12,6,.75); color: var(--parch); border-color: var(--gold-deep); box-shadow: 0 4px 0 #2b1a0a, 0 8px 20px rgba(0,0,0,.5); }
+.pirate-btn[hidden], .deck-bar[hidden] { display: none; }
+@keyframes appear { from { opacity: 0; transform: translateY(16px); } }
+.deck-bar { display: flex; gap: 16px; align-items: center; padding: 10px 16px; border-radius: 14px; background: rgba(8,6,4,.55); backdrop-filter: blur(3px); animation: appear .6s ease both; }
+.counter { min-width: 110px; text-align: center; font-family: 'Pirata One', serif; font-size: clamp(20px, 1.6vw, 30px); color: var(--gold); }
+
+.music-btn { position: fixed; top: 18px; right: 20px; z-index: 35; display: flex; align-items: center; gap: 8px;
+  font-family: 'Pirata One', serif; font-size: 22px; color: var(--gold); padding: 6px 16px 7px; border-radius: 999px;
+  background: rgba(10,7,4,.62); border: 2px solid var(--gold-deep); box-shadow: 0 4px 14px rgba(0,0,0,.5); transition: opacity .3s, filter .2s; }
+.music-btn:hover { filter: brightness(1.15); }
+.music-btn[hidden] { display: none; }
+.music-btn .ico { font-size: 24px; line-height: 1; }
+.music-btn[aria-pressed="false"] { color: rgba(241,223,182,.5); border-color: rgba(184,134,47,.45); }
+.music-btn[aria-pressed="false"] .ico { text-decoration: line-through; }
+.fade { position: fixed; inset: 0; background: #000; opacity: 0; pointer-events: none; z-index: 40; transition: opacity .5s ease; }

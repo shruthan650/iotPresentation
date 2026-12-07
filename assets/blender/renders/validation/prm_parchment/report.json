@@ -1,0 +1,142 @@
+{
+  "asset": "exports/web/parchment/prm_parchment.glb",
+  "info": {
+    "file": "/assets/exports/web/parchment/prm_parchment.glb",
+    "loadMs": 419,
+    "glRenderer": "ANGLE (Intel, Intel(R) UHD Graphics (0x000046A3) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "bbox": {
+      "min": [
+        -2.6,
+        -2.5,
+        -1.42
+      ],
+      "max": [
+        2.6,
+        3.48,
+        1.21
+      ],
+      "size": [
+        5.2,
+        5.98,
+        2.63
+      ]
+    },
+    "meshes": 10,
+    "instancedMeshes": 0,
+    "morphMeshes": 0,
+    "triangles": 31988,
+    "cameras": 0,
+    "drawCalls": 12,
+    "renderedTriangles": 32204,
+    "memory": {
+      "geometries": 14,
+      "textures": 12
+    },
+    "textures": {
+      "list": [
+        {
+          "name": "T_KIT_Wood_Mast_ORM",
+          "w": 2048,
+          "h": 2048,
+          "compressed": true,
+          "MB": 5.33
+        },
+        {
+          "name": "T_KIT_Wood_Mast_BC",
+          "w": 2048,
+          "h": 2048,
+          "compressed": true,
+          "MB": 5.33
+        },
+        {
+          "name": "T_KIT_Wood_Mast_N",
+          "w": 1024,
+          "h": 1024,
+          "compressed": true,
+          "MB": 1.33
+        },
+        {
+          "name": "T_PRM_Paper_BC",
+          "w": 2048,
+          "h": 2048,
+          "compressed": true,
+          "MB": 5.33
+        },
+        {
+          "name": "T_KIT_Paper_N",
+          "w": 1024,
+          "h": 1024,
+          "compressed": true,
+          "MB": 1.33
+        },
+        {
+          "name": "T_KIT_Paper_ORM",
+          "w": 1024,
+          "h": 1024,
+          "compressed": true,
+          "MB": 1.33
+        },
+        {
+          "name": "T_KIT_Paper_ORM",
+          "w": 1024,
+          "h": 1024,
+          "compressed": true,
+          "MB": 1.33
+        },
+        {
+          "name": "T_KIT_Paper_ORM",
+          "w": 1024,
+          "h": 1024,
+          "compressed": true,
+          "MB": 1.33
+        }
+      ],
+      "missing": [],
+      "gpuMB": 22.64
+    },
+    "clips": [
+      {
+        "name": "PRM_Idle_Flutter",
+        "duration": 4.033,
+        "tracks": 300,
+        "animates": true,
+        "unbound": []
+      },
+      {
+        "name": "PRM_Unroll",
+        "duration": 2.533,
+        "tracks": 300,
+        "animates": true,
+        "unbound": []
+      }
+    ],
+    "lods": [],
+    "runtimeMaterials": [
+      "PRM_Parchment_Sheet"
+    ],
+    "materials": [
+      "M_PRM_Accent|MeshStandardMaterial|2s",
+      "M_PRM_Brass|MeshStandardMaterial|1s",
+      "M_PRM_Wood|MeshStandardMaterial|1s",
+      "M_PRM_Paper_Content|MeshStandardMaterial|2s"
+    ],
+    "frameMs": 11.91,
+    "pageErrors": [
+      "warn: THREE.Clock: This module has been deprecated. Please use THREE.Timer instead."
+    ]
+  },
+  "consoleMsgs": [
+    "warning: THREE.Clock: This module has been deprecated. Please use THREE.Timer instead."
+  ],
+  "screenshots": [
+    "blender\\renders\\validation\\prm_parchment\\view_threequarter.png",
+    "blender\\renders\\validation\\prm_parchment\\view_front.png",
+    "blender\\renders\\validation\\prm_parchment\\view_side.png",
+    "blender\\renders\\validation\\prm_parchment\\view_top.png",
+    "blender\\renders\\validation\\prm_parchment\\clip_PRM_Idle_Flutter.png",
+    "blender\\renders\\validation\\prm_parchment\\clip_PRM_Unroll.png"
+  ],
+  "fails": [],
+  "pass": true,
+  "validatedAt": "2026-11-20T13:52:13.439Z"
+}

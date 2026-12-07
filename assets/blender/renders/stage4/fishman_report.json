@@ -1,0 +1,475 @@
+{
+  "label": "ISL_Fishman",
+  "total_tris": 187614,
+  "objects": [
+    {
+      "name": "ISL_Fishman_Seafloor",
+      "tris": 12800
+    },
+    {
+      "name": "ISL_Fishman_Static_RockLimestone",
+      "tris": 24798
+    },
+    {
+      "name": "ISL_Fishman_Static_Plaster",
+      "tris": 32706
+    },
+    {
+      "name": "ISL_Fishman_Bld0_000",
+      "tris": 530
+    },
+    {
+      "name": "ISL_Fishman_Bld0_001",
+      "tris": 530
+    },
+    {
+      "name": "ISL_Fishman_Bld0_002",
+      "tris": 530
+    },
+    {
+      "name": "ISL_Fishman_Bld0_003",
+      "tris": 530
+    },
+    {
+      "name": "ISL_Fishman_Bld0_004",
+      "tris": 530
+    },
+    {
+      "name": "ISL_Fishman_Bld0_005",
+      "tris": 530
+    },
+    {
+      "name": "ISL_Fishman_Bld0_006",
+      "tris": 530
+    },
+    {
+      "name": "ISL_Fishman_Bld0_007",
+      "tris": 530
+    },
+    {
+      "name": "ISL_Fishman_Bld0_008",
+      "tris": 530
+    },
+    {
+      "name": "ISL_Fishman_Bld1_000",
+      "tris": 556
+    },
+    {
+      "name": "ISL_Fishman_Bld2_000",
+      "tris": 770
+    },
+    {
+      "name": "ISL_Fishman_Bld2_001",
+      "tris": 770
+    },
+    {
+      "name": "ISL_Fishman_Bld2_002",
+      "tris": 770
+    },
+    {
+      "name": "ISL_Fishman_Bld2_003",
+      "tris": 770
+    },
+    {
+      "name": "ISL_Fishman_Bld2_004",
+      "tris": 770
+    },
+    {
+      "name": "ISL_Fishman_Bld2_005",
+      "tris": 770
+    },
+    {
+      "name": "ISL_Fishman_Bld2_006",
+      "tris": 770
+    },
+    {
+      "name": "ISL_Fishman_Bld2_007",
+      "tris": 770
+    },
+    {
+      "name": "ISL_Fishman_Bld2_008",
+      "tris": 770
+    },
+    {
+      "name": "ISL_Fishman_Bld2_009",
+      "tris": 770
+    },
+    {
+      "name": "ISL_Fishman_Bld2_010",
+      "tris": 770
+    },
+    {
+      "name": "ISL_Fishman_Bld2_011",
+      "tris": 770
+    },
+    {
+      "name": "ISL_Fishman_Bld2_012",
+      "tris": 770
+    },
+    {
+      "name": "ISL_Fishman_Bld2_013",
+      "tris": 770
+    },
+    {
+      "name": "ISL_Fishman_Bld2_014",
+      "tris": 770
+    },
+    {
+      "name": "ISL_Fishman_Bld2_015",
+      "tris": 770
+    },
+    {
+      "name": "ISL_Fishman_Bld2_016",
+      "tris": 770
+    },
+    {
+      "name": "ISL_Fishman_Bld2_017",
+      "tris": 770
+    },
+    {
+      "name": "ISL_Fishman_Bld2_018",
+      "tris": 770
+    },
+    {
+      "name": "ISL_Fishman_Bld3_000",
+      "tris": 536
+    },
+    {
+      "name": "ISL_Fishman_Bld3_001",
+      "tris": 536
+    },
+    {
+      "name": "ISL_Fishman_Bld3_002",
+      "tris": 536
+    },
+    {
+      "name": "ISL_Fishman_Bld3_003",
+      "tris": 536
+    },
+    {
+      "name": "ISL_Fishman_Bld3_004",
+      "tris": 536
+    },
+    {
+      "name": "ISL_Fishman_Bld4_000",
+      "tris": 1934
+    },
+    {
+      "name": "ISL_Fishman_Bld4_001",
+      "tris": 1934
+    },
+    {
+      "name": "ISL_Fishman_Bld5_000",
+      "tris": 530
+    },
+    {
+      "name": "ISL_Fishman_Bld5_001",
+      "tris": 530
+    },
+    {
+      "name": "ISL_Fishman_Bld5_002",
+      "tris": 530
+    },
+    {
+      "name": "ISL_Fishman_Bld5_003",
+      "tris": 530
+    },
+    {
+      "name": "ISL_Fishman_Bld5_004",
+      "tris": 530
+    },
+    {
+      "name": "ISL_Fishman_Bld5_005",
+      "tris": 530
+    },
+    {
+      "name": "ISL_Fishman_Bld5_006",
+      "tris": 530
+    },
+    {
+      "name": "ISL_Fishman_Bld5_007",
+      "tris": 530
+    },
+    {
+      "name": "ISL_Fishman_Bld5_008",
+      "tris": 530
+    },
+    {
+      "name": "ISL_Fishman_Bld5_009",
+      "tris": 530
+    },
+    {
+      "name": "ISL_Fishman_Bld5_010",
+      "tris": 530
+    },
+    {
+      "name": "ISL_Fishman_Bld5_011",
+      "tris": 530
+    },
+    {
+      "name": "ISL_Fishman_Bld5_012",
+      "tris": 530
+    },
+    {
+      "name": "ISL_Fishman_Bld5_013",
+      "tris": 530
+    },
+    {
+      "name": "ISL_Fishman_Bld5_014",
+      "tris": 530
+    },
+    {
+      "name": "ISL_Fishman_Bld5_015",
+      "tris": 530
+    },
+    {
+      "name": "ISL_Fishman_Bld5_016",
+      "tris": 530
+    },
+    {
+      "name": "ISL_Fishman_Bld5_017",
+      "tris": 530
+    },
+    {
+      "name": "ISL_Fishman_Bld5_018",
+      "tris": 530
+    },
+    {
+      "name": "ISL_Fishman_Bld5_019",
+      "tris": 530
+    },
+    {
+      "name": "ISL_Fishman_Bld7_000",
+      "tris": 774
+    },
+    {
+      "name": "ISL_Fishman_Bld7_001",
+      "tris": 774
+    },
+    {
+      "name": "ISL_Fishman_Bld7_002",
+      "tris": 774
+    },
+    {
+      "name": "ISL_Fishman_Bld7_003",
+      "tris": 774
+    },
+    {
+      "name": "ISL_Fishman_Bld7_004",
+      "tris": 774
+    },
+    {
+      "name": "ISL_Fishman_Bld7_005",
+      "tris": 774
+    },
+    {
+      "name": "ISL_Fishman_Bld7_006",
+      "tris": 774
+    },
+    {
+      "name": "ISL_Fishman_Bld7_007",
+      "tris": 774
+    },
+    {
+      "name": "ISL_Fishman_Bld7_008",
+      "tris": 774
+    },
+    {
+      "name": "ISL_Fishman_Bld7_009",
+      "tris": 774
+    },
+    {
+      "name": "ISL_Fishman_Bld7_010",
+      "tris": 774
+    },
+    {
+      "name": "ISL_Fishman_Bld7_011",
+      "tris": 774
+    },
+    {
+      "name": "ISL_Fishman_Bld7_012",
+      "tris": 774
+    },
+    {
+      "name": "ISL_Fishman_Bld7_013",
+      "tris": 774
+    },
+    {
+      "name": "ISL_Fishman_Bld7_014",
+      "tris": 774
+    },
+    {
+      "name": "ISL_Fishman_Bld7_015",
+      "tris": 774
+    },
+    {
+      "name": "ISL_Fishman_Bld7_016",
+      "tris": 774
+    },
+    {
+      "name": "ISL_Fishman_Bld7_017",
+      "tris": 774
+    },
+    {
+      "name": "ISL_Fishman_Bld7_018",
+      "tris": 774
+    },
+    {
+      "name": "ISL_Fishman_Bld7_019",
+      "tris": 774
+    },
+    {
+      "name": "ISL_Fishman_Bld7_020",
+      "tris": 774
+    },
+    {
+      "name": "ISL_Fishman_Bld8_000",
+      "tris": 536
+    },
+    {
+      "name": "ISL_Fishman_Bld8_001",
+      "tris": 536
+    },
+    {
+      "name": "ISL_Fishman_Bld8_002",
+      "tris": 536
+    },
+    {
+      "name": "ISL_Fishman_Bld8_003",
+      "tris": 536
+    },
+    {
+      "name": "ISL_Fishman_Bld8_004",
+      "tris": 536
+    },
+    {
+      "name": "ISL_Fishman_Bld10_000",
+      "tris": 546
+    },
+    {
+      "name": "ISL_Fishman_Bld10_001",
+      "tris": 546
+    },
+    {
+      "name": "ISL_Fishman_Bld10_002",
+      "tris": 546
+    },
+    {
+      "name": "ISL_Fishman_Bld10_003",
+      "tris": 546
+    },
+    {
+      "name": "ISL_Fishman_Bld10_004",
+      "tris": 546
+    },
+    {
+      "name": "ISL_Fishman_Bld10_005",
+      "tris": 546
+    },
+    {
+      "name": "ISL_Fishman_Bld10_006",
+      "tris": 546
+    },
+    {
+      "name": "ISL_Fishman_Bld10_007",
+      "tris": 546
+    },
+    {
+      "name": "ISL_Fishman_Bld10_008",
+      "tris": 546
+    },
+    {
+      "name": "ISL_Fishman_Bld10_009",
+      "tris": 546
+    },
+    {
+      "name": "ISL_Fishman_Bld10_010",
+      "tris": 546
+    },
+    {
+      "name": "ISL_Fishman_Bld10_011",
+      "tris": 546
+    },
+    {
+      "name": "ISL_Fishman_Bld10_012",
+      "tris": 546
+    },
+    {
+      "name": "ISL_Fishman_Bld10_013",
+      "tris": 546
+    },
+    {
+      "name": "ISL_Fishman_Bld10_014",
+      "tris": 546
+    },
+    {
+      "name": "ISL_Fishman_Bld10_015",
+      "tris": 546
+    },
+    {
+      "name": "ISL_Fishman_Bld10_016",
+      "tris": 546
+    },
+    {
+      "name": "ISL_Fishman_Bld10_017",
+      "tris": 546
+    },
+    {
+      "name": "ISL_Fishman_Bld10_018",
+      "tris": 546
+    },
+    {
+      "name": "ISL_Fishman_Bld10_019",
+      "tris": 546
+    },
+    {
+      "name": "ISL_Fishman_Bld10_020",
+      "tris": 546
+    },
+    {
+      "name": "ISL_Fishman_Bld11_000",
+      "tris": 566
+    },
+    {
+      "name": "ISL_Fishman_Bld11_001",
+      "tris": 566
+    },
+    {
+      "name": "ISL_Fishman_Bld11_002",
+      "tris": 566
+    },
+    {
+      "name": "ISL_Fishman_Static_WoodTrim",
+      "tris": 4968
+    },
+    {
+      "name": "ISL_Fishman_Static_RoofTile",
+      "tris": 17352
+    },
+    {
+      "name": "ISL_Fishman_Static_Gold",
+      "tris": 6228
+    },
+    {
+      "name": "ISL_Fishman_InnerBubble",
+      "tris": 3968
+    },
+    {
+      "name": "ISL_Fishman_Dome",
+      "tris": 4704
+    },
+    {
+      "name": "ISL_Fishman_SunTreeCore",
+      "tris": 284
+    },
+    {
+      "name": "ISL_Fishman_LightShaft",
+      "tris": 640
+    },
+    {
+      "name": "ISL_Fishman_Static_RockMossy",
+      "tris": 9964
+    }
+  ],
+  "problems": []
+}

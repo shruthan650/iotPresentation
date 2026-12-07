@@ -1,0 +1,11 @@
+{
+  "label": "SHP_SunnyBubble",
+  "total_tris": 5120,
+  "objects": [
+    {
+      "name": "SHP_SunnyBubble_Shell_LOD0",
+      "tris": 5120
+    }
+  ],
+  "problems": []
+}

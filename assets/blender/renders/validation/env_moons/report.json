@@ -1,0 +1,66 @@
+{
+  "asset": "exports/web/environment/env_moons.glb",
+  "info": {
+    "file": "/assets/exports/web/environment/env_moons.glb",
+    "loadMs": 217,
+    "glRenderer": "ANGLE (Intel, Intel(R) UHD Graphics (0x000046A3) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "bbox": {
+      "min": [
+        -1866.388,
+        48.7,
+        -2811.696
+      ],
+      "max": [
+        2446.344,
+        1569.018,
+        -1691.799
+      ],
+      "size": [
+        4312.732,
+        1520.317,
+        1119.897
+      ]
+    },
+    "meshes": 2,
+    "instancedMeshes": 0,
+    "morphMeshes": 0,
+    "triangles": 18048,
+    "cameras": 0,
+    "drawCalls": 4,
+    "renderedTriangles": 18264,
+    "memory": {
+      "geometries": 6,
+      "textures": 4
+    },
+    "textures": {
+      "list": [],
+      "missing": [],
+      "gpuMB": 0
+    },
+    "clips": [],
+    "lods": [],
+    "runtimeMaterials": [
+      "ENV_Moon_A",
+      "ENV_Moon_B"
+    ],
+    "materials": [
+      "M_ENV_Moon_Runtime|ShaderMaterial|1s"
+    ],
+    "frameMs": 6.89,
+    "pageErrors": [
+      "warn: THREE.Clock: This module has been deprecated. Please use THREE.Timer instead."
+    ]
+  },
+  "consoleMsgs": [
+    "warning: THREE.Clock: This module has been deprecated. Please use THREE.Timer instead."
+  ],
+  "screenshots": [
+    "blender\\renders\\validation\\env_moons\\view_threequarter.png",
+    "blender\\renders\\validation\\env_moons\\view_front.png",
+    "blender\\renders\\validation\\env_moons\\view_side.png",
+    "blender\\renders\\validation\\env_moons\\view_top.png"
+  ],
+  "fails": [],
+  "pass": true,
+  "validatedAt": "2026-11-20T12:56:35.676Z"
+}

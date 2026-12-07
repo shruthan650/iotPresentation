@@ -1,0 +1,83 @@
+{
+  "label": "ENV_Coral",
+  "total_tris": 53235,
+  "objects": [
+    {
+      "name": "ENV_Coral_Staghorn_A_LOD0",
+      "tris": 4965
+    },
+    {
+      "name": "ENV_Coral_Staghorn_A_LOD1",
+      "tris": 1499
+    },
+    {
+      "name": "ENV_Coral_Staghorn_B_LOD0",
+      "tris": 4965
+    },
+    {
+      "name": "ENV_Coral_Staghorn_B_LOD1",
+      "tris": 1498
+    },
+    {
+      "name": "ENV_Coral_Fan_A_LOD0",
+      "tris": 4816
+    },
+    {
+      "name": "ENV_Coral_Fan_A_LOD1",
+      "tris": 1498
+    },
+    {
+      "name": "ENV_Coral_Tube_A_LOD0",
+      "tris": 1134
+    },
+    {
+      "name": "ENV_Coral_Tube_A_LOD1",
+      "tris": 1134
+    },
+    {
+      "name": "ENV_Coral_Brain_A_LOD0",
+      "tris": 4894
+    },
+    {
+      "name": "ENV_Coral_Brain_A_LOD1",
+      "tris": 1500
+    },
+    {
+      "name": "ENV_Coral_Plate_A_LOD0",
+      "tris": 4992
+    },
+    {
+      "name": "ENV_Coral_Plate_A_LOD1",
+      "tris": 1500
+    },
+    {
+      "name": "ENV_Coral_Bulbs_A_LOD0",
+      "tris": 2116
+    },
+    {
+      "name": "ENV_Coral_Bulbs_A_LOD1",
+      "tris": 1500
+    },
+    {
+      "name": "ENV_Coral_Kelp_A_LOD0",
+      "tris": 224
+    },
+    {
+      "name": "ENV_Coral_Pillar_A_LOD0",
+      "tris": 6000
+    },
+    {
+      "name": "ENV_Coral_Pillar_A_LOD1",
+      "tris": 1500
+    },
+    {
+      "name": "ENV_Coral_Pillar_B_LOD0",
+      "tris": 6000
+    },
+    {
+      "name": "ENV_Coral_Pillar_B_LOD1",
+      "tris": 1500
+    }
+  ],
+  "problems": []
+}

@@ -1,0 +1,174 @@
+{
+  "asset": "exports/web/environment/env_trees.glb",
+  "info": {
+    "file": "/assets/exports/web/environment/env_trees.glb",
+    "loadMs": 411,
+    "glRenderer": "ANGLE (Intel, Intel(R) UHD Graphics (0x000046A3) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "bbox": {
+      "min": [
+        -31.543,
+        -1.019,
+        -5.644
+      ],
+      "max": [
+        32.039,
+        11.188,
+        5.644
+      ],
+      "size": [
+        63.583,
+        12.206,
+        11.288
+      ]
+    },
+    "meshes": 40,
+    "instancedMeshes": 0,
+    "morphMeshes": 0,
+    "triangles": 44898,
+    "cameras": 0,
+    "drawCalls": 18,
+    "renderedTriangles": 15102,
+    "memory": {
+      "geometries": 20,
+      "textures": 8
+    },
+    "textures": {
+      "list": [
+        {
+          "name": "T_KIT_Bark_BC",
+          "w": 2048,
+          "h": 2048,
+          "compressed": true,
+          "MB": 5.33
+        },
+        {
+          "name": "T_KIT_Bark_N",
+          "w": 1024,
+          "h": 1024,
+          "compressed": true,
+          "MB": 1.33
+        },
+        {
+          "name": "T_KIT_Bark_ORM",
+          "w": 1024,
+          "h": 1024,
+          "compressed": true,
+          "MB": 1.33
+        },
+        {
+          "name": "T_ENV_LeafAtlas_BC",
+          "w": 2048,
+          "h": 2048,
+          "compressed": true,
+          "MB": 5.33
+        },
+        {
+          "name": "T_ENV_TreeImpostors_BC",
+          "w": 2048,
+          "h": 1024,
+          "compressed": true,
+          "MB": 2.67
+        },
+        {
+          "name": "T_ENV_BlossomAtlas_BC",
+          "w": 1024,
+          "h": 1024,
+          "compressed": true,
+          "MB": 1.33
+        }
+      ],
+      "missing": [],
+      "gpuMB": 17.32
+    },
+    "clips": [],
+    "lods": [
+      {
+        "name": "ENV_Tree_Bonsai_A_LODGroup",
+        "levels": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "name": "ENV_Tree_Broadleaf_A_LODGroup",
+        "levels": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "name": "ENV_Tree_Broadleaf_B_LODGroup",
+        "levels": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "name": "ENV_Tree_Broadleaf_C_LODGroup",
+        "levels": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "name": "ENV_Tree_Cherry_A_LODGroup",
+        "levels": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "name": "ENV_Tree_Pine_A_LODGroup",
+        "levels": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "name": "ENV_Tree_RoundCrown_A_LODGroup",
+        "levels": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "name": "ENV_Tree_RoundCrown_B_LODGroup",
+        "levels": [
+          0,
+          1,
+          2
+        ]
+      }
+    ],
+    "runtimeMaterials": [],
+    "materials": [
+      "M_ENV_Bark|MeshStandardMaterial|1s",
+      "M_ENV_Leaves|MeshStandardMaterial|2s",
+      "M_ENV_TreeImpostor|MeshStandardMaterial|2s",
+      "M_ENV_Blossom|MeshStandardMaterial|2s"
+    ],
+    "frameMs": 6.91,
+    "pageErrors": [
+      "warn: THREE.Clock: This module has been deprecated. Please use THREE.Timer instead."
+    ]
+  },
+  "consoleMsgs": [
+    "warning: THREE.Clock: This module has been deprecated. Please use THREE.Timer instead."
+  ],
+  "screenshots": [
+    "blender\\renders\\validation\\env_trees\\view_threequarter.png",
+    "blender\\renders\\validation\\env_trees\\view_front.png",
+    "blender\\renders\\validation\\env_trees\\view_side.png",
+    "blender\\renders\\validation\\env_trees\\view_top.png"
+  ],
+  "fails": [],
+  "pass": true,
+  "validatedAt": "2026-11-20T12:57:59.765Z"
+}

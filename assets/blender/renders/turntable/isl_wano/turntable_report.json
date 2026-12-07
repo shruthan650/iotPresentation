@@ -1,0 +1,77 @@
+{
+  "asset": "exports/web/islands/isl_wano.glb",
+  "preset": "painterly",
+  "turntable": [
+    {
+      "az": 0,
+      "calls": 100,
+      "triangles": 1260814,
+      "file": "turn_000.png"
+    },
+    {
+      "az": 45,
+      "calls": 100,
+      "triangles": 1260814,
+      "file": "turn_045.png"
+    },
+    {
+      "az": 90,
+      "calls": 100,
+      "triangles": 1260814,
+      "file": "turn_090.png"
+    },
+    {
+      "az": 135,
+      "calls": 100,
+      "triangles": 1260814,
+      "file": "turn_135.png"
+    },
+    {
+      "az": 180,
+      "calls": 100,
+      "triangles": 1260814,
+      "file": "turn_180.png"
+    },
+    {
+      "az": 225,
+      "calls": 100,
+      "triangles": 1260814,
+      "file": "turn_225.png"
+    },
+    {
+      "az": 270,
+      "calls": 100,
+      "triangles": 1260814,
+      "file": "turn_270.png"
+    },
+    {
+      "az": 315,
+      "calls": 100,
+      "triangles": 1260814,
+      "file": "turn_315.png"
+    }
+  ],
+  "lod": [
+    {
+      "distance": 40,
+      "calls": 93,
+      "triangles": 1254750,
+      "file": "lod_40m.png"
+    },
+    {
+      "distance": 120,
+      "calls": 94,
+      "triangles": 1259934,
+      "file": "lod_120m.png"
+    },
+    {
+      "distance": 320,
+      "calls": 98,
+      "triangles": 1260094,
+      "file": "lod_320m.png"
+    }
+  ],
+  "errors": [],
+  "frameMs": 46.24,
+  "loadMs": 705
+}

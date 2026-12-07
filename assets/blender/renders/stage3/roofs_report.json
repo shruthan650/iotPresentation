@@ -1,0 +1,339 @@
+{
+  "label": "ENV_RoofsPreview",
+  "total_tris": 126456,
+  "objects": [
+    {
+      "name": "ENV_RoofPrev_Marineford_Wall0",
+      "tris": 108
+    },
+    {
+      "name": "ENV_RoofPrev_Marineford_Band0",
+      "tris": 108
+    },
+    {
+      "name": "ENV_RoofPrev_Marineford_Roof0",
+      "tris": 5756
+    },
+    {
+      "name": "ENV_RoofPrev_Marineford_Roof0Trim",
+      "tris": 1548
+    },
+    {
+      "name": "ENV_RoofPrev_Marineford_Roof0Ridge",
+      "tris": 28
+    },
+    {
+      "name": "ENV_RoofPrev_Marineford_Wall1",
+      "tris": 108
+    },
+    {
+      "name": "ENV_RoofPrev_Marineford_Band1",
+      "tris": 108
+    },
+    {
+      "name": "ENV_RoofPrev_Marineford_Roof1",
+      "tris": 5756
+    },
+    {
+      "name": "ENV_RoofPrev_Marineford_Roof1Trim",
+      "tris": 1548
+    },
+    {
+      "name": "ENV_RoofPrev_Marineford_Roof1Ridge",
+      "tris": 28
+    },
+    {
+      "name": "ENV_RoofPrev_Marineford_Wall2",
+      "tris": 108
+    },
+    {
+      "name": "ENV_RoofPrev_Marineford_Band2",
+      "tris": 108
+    },
+    {
+      "name": "ENV_RoofPrev_Marineford_Roof2",
+      "tris": 5756
+    },
+    {
+      "name": "ENV_RoofPrev_Marineford_Roof2Trim",
+      "tris": 1548
+    },
+    {
+      "name": "ENV_RoofPrev_Marineford_Roof2Ridge",
+      "tris": 28
+    },
+    {
+      "name": "ENV_RoofPrev_WanoCastle_Wall0",
+      "tris": 108
+    },
+    {
+      "name": "ENV_RoofPrev_WanoCastle_Band0",
+      "tris": 108
+    },
+    {
+      "name": "ENV_RoofPrev_WanoCastle_Roof0",
+      "tris": 5756
+    },
+    {
+      "name": "ENV_RoofPrev_WanoCastle_Roof0Trim",
+      "tris": 1548
+    },
+    {
+      "name": "ENV_RoofPrev_WanoCastle_Roof0Ridge",
+      "tris": 28
+    },
+    {
+      "name": "ENV_RoofPrev_WanoCastle_Wall1",
+      "tris": 108
+    },
+    {
+      "name": "ENV_RoofPrev_WanoCastle_Band1",
+      "tris": 108
+    },
+    {
+      "name": "ENV_RoofPrev_WanoCastle_Roof1",
+      "tris": 5756
+    },
+    {
+      "name": "ENV_RoofPrev_WanoCastle_Roof1Trim",
+      "tris": 1548
+    },
+    {
+      "name": "ENV_RoofPrev_WanoCastle_Roof1Ridge",
+      "tris": 28
+    },
+    {
+      "name": "ENV_RoofPrev_WanoCastle_Wall2",
+      "tris": 108
+    },
+    {
+      "name": "ENV_RoofPrev_WanoCastle_Band2",
+      "tris": 108
+    },
+    {
+      "name": "ENV_RoofPrev_WanoCastle_Roof2",
+      "tris": 5756
+    },
+    {
+      "name": "ENV_RoofPrev_WanoCastle_Roof2Trim",
+      "tris": 1548
+    },
+    {
+      "name": "ENV_RoofPrev_WanoCastle_Roof2Ridge",
+      "tris": 28
+    },
+    {
+      "name": "ENV_RoofPrev_WanoCastle_Orn2_L",
+      "tris": 220
+    },
+    {
+      "name": "ENV_RoofPrev_WanoCastle_Orn2_R",
+      "tris": 220
+    },
+    {
+      "name": "ENV_RoofPrev_WanoPagoda_Wall0",
+      "tris": 108
+    },
+    {
+      "name": "ENV_RoofPrev_WanoPagoda_Band0",
+      "tris": 108
+    },
+    {
+      "name": "ENV_RoofPrev_WanoPagoda_Roof0",
+      "tris": 5756
+    },
+    {
+      "name": "ENV_RoofPrev_WanoPagoda_Roof0Trim",
+      "tris": 1548
+    },
+    {
+      "name": "ENV_RoofPrev_WanoPagoda_Roof0Ridge",
+      "tris": 28
+    },
+    {
+      "name": "ENV_RoofPrev_WanoPagoda_Wall1",
+      "tris": 108
+    },
+    {
+      "name": "ENV_RoofPrev_WanoPagoda_Band1",
+      "tris": 108
+    },
+    {
+      "name": "ENV_RoofPrev_WanoPagoda_Roof1",
+      "tris": 5756
+    },
+    {
+      "name": "ENV_RoofPrev_WanoPagoda_Roof1Trim",
+      "tris": 1548
+    },
+    {
+      "name": "ENV_RoofPrev_WanoPagoda_Roof1Ridge",
+      "tris": 28
+    },
+    {
+      "name": "ENV_RoofPrev_WanoPagoda_Wall2",
+      "tris": 108
+    },
+    {
+      "name": "ENV_RoofPrev_WanoPagoda_Band2",
+      "tris": 108
+    },
+    {
+      "name": "ENV_RoofPrev_WanoPagoda_Roof2",
+      "tris": 5756
+    },
+    {
+      "name": "ENV_RoofPrev_WanoPagoda_Roof2Trim",
+      "tris": 1548
+    },
+    {
+      "name": "ENV_RoofPrev_WanoPagoda_Roof2Ridge",
+      "tris": 28
+    },
+    {
+      "name": "ENV_RoofPrev_WanoPagoda_Wall3",
+      "tris": 108
+    },
+    {
+      "name": "ENV_RoofPrev_WanoPagoda_Band3",
+      "tris": 108
+    },
+    {
+      "name": "ENV_RoofPrev_WanoPagoda_Roof3",
+      "tris": 5756
+    },
+    {
+      "name": "ENV_RoofPrev_WanoPagoda_Roof3Trim",
+      "tris": 1548
+    },
+    {
+      "name": "ENV_RoofPrev_WanoPagoda_Roof3Ridge",
+      "tris": 28
+    },
+    {
+      "name": "ENV_RoofPrev_WanoPagoda_Wall4",
+      "tris": 108
+    },
+    {
+      "name": "ENV_RoofPrev_WanoPagoda_Band4",
+      "tris": 108
+    },
+    {
+      "name": "ENV_RoofPrev_WanoPagoda_Roof4",
+      "tris": 5756
+    },
+    {
+      "name": "ENV_RoofPrev_WanoPagoda_Roof4Trim",
+      "tris": 1548
+    },
+    {
+      "name": "ENV_RoofPrev_WanoPagoda_Roof4Ridge",
+      "tris": 28
+    },
+    {
+      "name": "ENV_RoofPrev_WanoPagoda_Spire",
+      "tris": 28
+    },
+    {
+      "name": "ENV_RoofPrev_WanoPagoda_SpireRing0",
+      "tris": 1152
+    },
+    {
+      "name": "ENV_RoofPrev_WanoPagoda_SpireRing1",
+      "tris": 1152
+    },
+    {
+      "name": "ENV_RoofPrev_WanoPagoda_SpireRing2",
+      "tris": 1152
+    },
+    {
+      "name": "ENV_RoofPrev_WanoPagoda_SpireRing3",
+      "tris": 1152
+    },
+    {
+      "name": "ENV_RoofPrev_WanoPagoda_SpireRing4",
+      "tris": 1152
+    },
+    {
+      "name": "ENV_RoofPrev_House0",
+      "tris": 108
+    },
+    {
+      "name": "ENV_RoofPrev_HouseRoof0",
+      "tris": 5756
+    },
+    {
+      "name": "ENV_RoofPrev_HouseRoof0Trim",
+      "tris": 1548
+    },
+    {
+      "name": "ENV_RoofPrev_HouseRoof0Ridge",
+      "tris": 28
+    },
+    {
+      "name": "ENV_RoofPrev_House1",
+      "tris": 108
+    },
+    {
+      "name": "ENV_RoofPrev_HouseRoof1",
+      "tris": 5756
+    },
+    {
+      "name": "ENV_RoofPrev_HouseRoof1Trim",
+      "tris": 1548
+    },
+    {
+      "name": "ENV_RoofPrev_HouseRoof1Ridge",
+      "tris": 28
+    },
+    {
+      "name": "ENV_RoofPrev_House2",
+      "tris": 108
+    },
+    {
+      "name": "ENV_RoofPrev_HouseRoof2",
+      "tris": 5756
+    },
+    {
+      "name": "ENV_RoofPrev_HouseRoof2Trim",
+      "tris": 1548
+    },
+    {
+      "name": "ENV_RoofPrev_HouseRoof2Ridge",
+      "tris": 28
+    },
+    {
+      "name": "ENV_RoofPrev_House3",
+      "tris": 108
+    },
+    {
+      "name": "ENV_RoofPrev_HouseRoof3",
+      "tris": 5756
+    },
+    {
+      "name": "ENV_RoofPrev_HouseRoof3Trim",
+      "tris": 1548
+    },
+    {
+      "name": "ENV_RoofPrev_HouseRoof3Ridge",
+      "tris": 28
+    },
+    {
+      "name": "ENV_RoofPrev_SkyHouse",
+      "tris": 108
+    },
+    {
+      "name": "ENV_RoofPrev_SkyRoof",
+      "tris": 5756
+    },
+    {
+      "name": "ENV_RoofPrev_SkyRoofTrim",
+      "tris": 1548
+    },
+    {
+      "name": "ENV_RoofPrev_SkyRoofRidge",
+      "tris": 28
+    }
+  ],
+  "problems": []
+}

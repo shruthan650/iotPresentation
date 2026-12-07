@@ -1,0 +1,291 @@
+{
+ "duration": 243.26,
+ "fps": 12,
+ "size": [
+  960,
+  540
+ ],
+ "loadSeconds": 6.425,
+ "info": {
+  "islands": {
+   "marineford": {
+    "spawns": 36,
+    "missing": []
+   },
+   "skypiea": {
+    "spawns": 182,
+    "missing": []
+   },
+   "fishman": {
+    "spawns": 489,
+    "missing": []
+   },
+   "wano": {
+    "spawns": 125,
+    "missing": []
+   },
+   "elbaf": {
+    "spawns": 260,
+    "missing": []
+   }
+  },
+  "cameras": 20,
+  "clips": 20,
+  "duration": 243.26
+ },
+ "shots": [
+  {
+   "i": 0,
+   "name": "sky_descent",
+   "cam": "CAM_01_SkyDescent",
+   "t": 7.8,
+   "file": "00_sky_descent.jpg",
+   "underwater": false
+  },
+  {
+   "i": 1,
+   "name": "cloud_reveal",
+   "cam": "CAM_02_CloudReveal",
+   "t": 15.9,
+   "file": "01_cloud_reveal.jpg",
+   "underwater": false
+  },
+  {
+   "i": 2,
+   "name": "ship_reveal",
+   "cam": "CAM_03_ShipReveal",
+   "t": 23.2,
+   "file": "02_ship_reveal.jpg",
+   "underwater": false
+  },
+  {
+   "i": 3,
+   "name": "leg_marineford",
+   "cam": "follow",
+   "t": 31.2,
+   "file": "03_leg_marineford.jpg",
+   "underwater": false
+  },
+  {
+   "i": 4,
+   "name": "approach_marineford",
+   "cam": "CAM_05_IslandApproach_1",
+   "t": 40.5,
+   "file": "04_approach_marineford.jpg",
+   "underwater": false
+  },
+  {
+   "i": 5,
+   "name": "intro_marineford",
+   "cam": "CAM_06_PresenterIntro_1",
+   "t": 49.2,
+   "file": "05_intro_marineford.jpg",
+   "underwater": false
+  },
+  {
+   "i": 6,
+   "name": "arrival_marineford",
+   "cam": "CAM_07_IslandArrival_1",
+   "t": 55.25,
+   "file": "06_arrival_marineford.jpg",
+   "underwater": false
+  },
+  {
+   "i": 7,
+   "name": "present_marineford",
+   "cam": "present",
+   "t": 59.6,
+   "file": "07_present_marineford.jpg",
+   "underwater": false
+  },
+  {
+   "i": 8,
+   "name": "leg_skypiea",
+   "cam": "follow",
+   "t": 67.12,
+   "file": "08_leg_skypiea.jpg",
+   "underwater": false
+  },
+  {
+   "i": 9,
+   "name": "approach_skypiea",
+   "cam": "CAM_05_IslandApproach_2",
+   "t": 76.92,
+   "file": "09_approach_skypiea.jpg",
+   "underwater": false
+  },
+  {
+   "i": 10,
+   "name": "intro_skypiea",
+   "cam": "CAM_06_PresenterIntro_2",
+   "t": 85.62,
+   "file": "10_intro_skypiea.jpg",
+   "underwater": false
+  },
+  {
+   "i": 11,
+   "name": "arrival_skypiea",
+   "cam": "CAM_07_IslandArrival_2",
+   "t": 91.67,
+   "file": "11_arrival_skypiea.jpg",
+   "underwater": false
+  },
+  {
+   "i": 12,
+   "name": "present_skypiea",
+   "cam": "present",
+   "t": 96.02,
+   "file": "12_present_skypiea.jpg",
+   "underwater": false
+  },
+  {
+   "i": 13,
+   "name": "leg_fishman",
+   "cam": "follow",
+   "t": 102.92,
+   "file": "13_leg_fishman.jpg",
+   "underwater": false
+  },
+  {
+   "i": 14,
+   "name": "approach_fishman",
+   "cam": "CAM_05_IslandApproach_3",
+   "t": 112.38,
+   "file": "14_approach_fishman.jpg",
+   "underwater": false
+  },
+  {
+   "i": 15,
+   "name": "fishman_dive",
+   "cam": "CAM_08_FishmanDive",
+   "t": 124.98,
+   "file": "15_fishman_dive.jpg",
+   "underwater": true
+  },
+  {
+   "i": 16,
+   "name": "intro_fishman",
+   "cam": "CAM_06_PresenterIntro_3",
+   "t": 135.08,
+   "file": "16_intro_fishman.jpg",
+   "underwater": true
+  },
+  {
+   "i": 17,
+   "name": "arrival_fishman",
+   "cam": "CAM_07_IslandArrival_3",
+   "t": 141.13,
+   "file": "17_arrival_fishman.jpg",
+   "underwater": true
+  },
+  {
+   "i": 18,
+   "name": "present_fishman",
+   "cam": "present",
+   "t": 145.48,
+   "file": "18_present_fishman.jpg",
+   "underwater": true
+  },
+  {
+   "i": 19,
+   "name": "fishman_resurface",
+   "cam": "follow",
+   "t": 150.78,
+   "file": "19_fishman_resurface.jpg",
+   "underwater": false
+  },
+  {
+   "i": 20,
+   "name": "leg_wano",
+   "cam": "follow",
+   "t": 158.33,
+   "file": "20_leg_wano.jpg",
+   "underwater": false
+  },
+  {
+   "i": 21,
+   "name": "approach_wano",
+   "cam": "CAM_05_IslandApproach_4",
+   "t": 167.76,
+   "file": "21_approach_wano.jpg",
+   "underwater": false
+  },
+  {
+   "i": 22,
+   "name": "intro_wano",
+   "cam": "CAM_06_PresenterIntro_4",
+   "t": 176.46,
+   "file": "22_intro_wano.jpg",
+   "underwater": false
+  },
+  {
+   "i": 23,
+   "name": "arrival_wano",
+   "cam": "CAM_07_IslandArrival_4",
+   "t": 182.51,
+   "file": "23_arrival_wano.jpg",
+   "underwater": false
+  },
+  {
+   "i": 24,
+   "name": "present_wano",
+   "cam": "present",
+   "t": 186.86,
+   "file": "24_present_wano.jpg",
+   "underwater": false
+  },
+  {
+   "i": 25,
+   "name": "leg_elbaf",
+   "cam": "follow",
+   "t": 197.36,
+   "file": "25_leg_elbaf.jpg",
+   "underwater": false
+  },
+  {
+   "i": 26,
+   "name": "approach_elbaf",
+   "cam": "CAM_05_IslandApproach_5",
+   "t": 208.76,
+   "file": "26_approach_elbaf.jpg",
+   "underwater": false
+  },
+  {
+   "i": 27,
+   "name": "intro_elbaf",
+   "cam": "CAM_06_PresenterIntro_5",
+   "t": 217.46,
+   "file": "27_intro_elbaf.jpg",
+   "underwater": false
+  },
+  {
+   "i": 28,
+   "name": "arrival_elbaf",
+   "cam": "CAM_07_IslandArrival_5",
+   "t": 223.51,
+   "file": "28_arrival_elbaf.jpg",
+   "underwater": false
+  },
+  {
+   "i": 29,
+   "name": "present_elbaf",
+   "cam": "present",
+   "t": 227.86,
+   "file": "29_present_elbaf.jpg",
+   "underwater": false
+  },
+  {
+   "i": 30,
+   "name": "final_ascent",
+   "cam": "CAM_09_FinalAscent",
+   "t": 238.36,
+   "file": "30_final_ascent.jpg",
+   "underwater": false
+  }
+ ],
+ "frames": 2919,
+ "aviMB": 174.44,
+ "captureSeconds": 187.855,
+ "pageErrors": [],
+ "consoleMsgs": []
+}

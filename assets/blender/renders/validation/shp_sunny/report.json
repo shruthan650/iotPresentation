@@ -1,0 +1,247 @@
+{
+  "asset": "exports/web/ship/shp_sunny.glb",
+  "info": {
+    "file": "/assets/exports/web/ship/shp_sunny.glb",
+    "loadMs": 1002,
+    "glRenderer": "ANGLE (Intel, Intel(R) UHD Graphics (0x000046A3) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "bbox": {
+      "min": [
+        -7.363,
+        -2.298,
+        -13.362
+      ],
+      "max": [
+        7.363,
+        23.28,
+        9.912
+      ],
+      "size": [
+        14.726,
+        25.578,
+        23.274
+      ]
+    },
+    "meshes": 11,
+    "instancedMeshes": 0,
+    "morphMeshes": 2,
+    "triangles": 325369,
+    "cameras": 0,
+    "drawCalls": 8,
+    "renderedTriangles": 198456,
+    "memory": {
+      "geometries": 10,
+      "textures": 20
+    },
+    "textures": {
+      "list": [
+        {
+          "name": "T_SHP_Sunny_Flag_BC",
+          "w": 1024,
+          "h": 1024,
+          "compressed": true,
+          "MB": 1.33
+        },
+        {
+          "name": "T_SHP_Sunny_Flag_N",
+          "w": 512,
+          "h": 512,
+          "compressed": true,
+          "MB": 0.33
+        },
+        {
+          "name": "T_SHP_Sunny_Flag_ORM",
+          "w": 512,
+          "h": 512,
+          "compressed": true,
+          "MB": 0.33
+        },
+        {
+          "name": "T_SHP_Sunny_MainSail_BC",
+          "w": 2048,
+          "h": 2048,
+          "compressed": true,
+          "MB": 5.33
+        },
+        {
+          "name": "T_SHP_Sunny_MainSail_N",
+          "w": 512,
+          "h": 512,
+          "compressed": true,
+          "MB": 0.33
+        },
+        {
+          "name": "T_SHP_Sunny_MainSail_ORM",
+          "w": 512,
+          "h": 512,
+          "compressed": true,
+          "MB": 0.33
+        },
+        {
+          "name": "T_SHP_Sunny_MizzenSail_BC",
+          "w": 1024,
+          "h": 1024,
+          "compressed": true,
+          "MB": 1.33
+        },
+        {
+          "name": "T_SHP_Sunny_MizzenSail_N",
+          "w": 512,
+          "h": 512,
+          "compressed": true,
+          "MB": 0.33
+        },
+        {
+          "name": "T_SHP_Sunny_MizzenSail_ORM",
+          "w": 512,
+          "h": 512,
+          "compressed": true,
+          "MB": 0.33
+        },
+        {
+          "name": "T_SHP_Sunny_BodyA_BC",
+          "w": 4096,
+          "h": 4096,
+          "compressed": true,
+          "MB": 21.33
+        },
+        {
+          "name": "T_SHP_Sunny_BodyA_N",
+          "w": 2048,
+          "h": 2048,
+          "compressed": true,
+          "MB": 5.33
+        },
+        {
+          "name": "T_SHP_Sunny_BodyA_ORM",
+          "w": 2048,
+          "h": 2048,
+          "compressed": true,
+          "MB": 5.33
+        },
+        {
+          "name": "T_SHP_Sunny_BodyB_BC",
+          "w": 4096,
+          "h": 4096,
+          "compressed": true,
+          "MB": 21.33
+        },
+        {
+          "name": "T_SHP_Sunny_BodyB_N",
+          "w": 2048,
+          "h": 2048,
+          "compressed": true,
+          "MB": 5.33
+        },
+        {
+          "name": "T_SHP_Sunny_BodyB_ORM",
+          "w": 2048,
+          "h": 2048,
+          "compressed": true,
+          "MB": 5.33
+        }
+      ],
+      "missing": [],
+      "gpuMB": 73.95
+    },
+    "clips": [
+      {
+        "name": "SHP_MainSail_Full",
+        "duration": 1.533,
+        "tracks": 1,
+        "animates": true,
+        "unbound": []
+      },
+      {
+        "name": "SHP_MainSail_Furl",
+        "duration": 3.033,
+        "tracks": 1,
+        "animates": true,
+        "unbound": []
+      },
+      {
+        "name": "SHP_MainSail_Idle",
+        "duration": 4.033,
+        "tracks": 1,
+        "animates": true,
+        "unbound": []
+      },
+      {
+        "name": "SHP_MizzenSail_Full",
+        "duration": 1.533,
+        "tracks": 1,
+        "animates": true,
+        "unbound": []
+      },
+      {
+        "name": "SHP_MizzenSail_Furl",
+        "duration": 3.033,
+        "tracks": 1,
+        "animates": true,
+        "unbound": []
+      },
+      {
+        "name": "SHP_MizzenSail_Idle",
+        "duration": 4.033,
+        "tracks": 1,
+        "animates": true,
+        "unbound": []
+      }
+    ],
+    "lods": [
+      {
+        "name": "SHP_Sunny_BodyA_LODGroup",
+        "levels": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "name": "SHP_Sunny_BodyB_LODGroup",
+        "levels": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "name": "SHP_Sunny_Glass_LODGroup",
+        "levels": [
+          0,
+          1
+        ]
+      }
+    ],
+    "runtimeMaterials": [],
+    "materials": [
+      "M_SHP_Sunny_Flag|MeshStandardMaterial|2s",
+      "M_SHP_Sunny_MainSail|MeshStandardMaterial|2s",
+      "M_SHP_Sunny_MizzenSail|MeshStandardMaterial|2s",
+      "M_SHP_Sunny_BodyA|MeshStandardMaterial|1s",
+      "M_SHP_Sunny_BodyB|MeshStandardMaterial|1s",
+      "M_SHP_Glass|MeshStandardMaterial|2s"
+    ],
+    "frameMs": 13.46,
+    "pageErrors": [
+      "warn: THREE.Clock: This module has been deprecated. Please use THREE.Timer instead."
+    ]
+  },
+  "consoleMsgs": [
+    "warning: THREE.Clock: This module has been deprecated. Please use THREE.Timer instead."
+  ],
+  "screenshots": [
+    "blender\\renders\\validation\\shp_sunny\\view_threequarter.png",
+    "blender\\renders\\validation\\shp_sunny\\view_front.png",
+    "blender\\renders\\validation\\shp_sunny\\view_side.png",
+    "blender\\renders\\validation\\shp_sunny\\view_top.png",
+    "blender\\renders\\validation\\shp_sunny\\clip_SHP_MainSail_Full.png",
+    "blender\\renders\\validation\\shp_sunny\\clip_SHP_MainSail_Furl.png",
+    "blender\\renders\\validation\\shp_sunny\\clip_SHP_MainSail_Idle.png",
+    "blender\\renders\\validation\\shp_sunny\\clip_SHP_MizzenSail_Full.png",
+    "blender\\renders\\validation\\shp_sunny\\clip_SHP_MizzenSail_Furl.png",
+    "blender\\renders\\validation\\shp_sunny\\clip_SHP_MizzenSail_Idle.png"
+  ],
+  "fails": [],
+  "pass": true,
+  "validatedAt": "2026-11-20T14:40:15.331Z"
+}

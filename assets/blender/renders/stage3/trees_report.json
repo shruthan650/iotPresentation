@@ -1,0 +1,103 @@
+{
+  "label": "ENV_Trees",
+  "total_tris": 44898,
+  "objects": [
+    {
+      "name": "ENV_Tree_Broadleaf_A_LOD0",
+      "tris": 1636
+    },
+    {
+      "name": "ENV_Tree_Broadleaf_A_LOD1",
+      "tris": 808
+    },
+    {
+      "name": "ENV_Tree_Broadleaf_B_LOD0",
+      "tris": 3898
+    },
+    {
+      "name": "ENV_Tree_Broadleaf_B_LOD1",
+      "tris": 1922
+    },
+    {
+      "name": "ENV_Tree_Broadleaf_C_LOD0",
+      "tris": 2004
+    },
+    {
+      "name": "ENV_Tree_Broadleaf_C_LOD1",
+      "tris": 1002
+    },
+    {
+      "name": "ENV_Tree_RoundCrown_A_LOD0",
+      "tris": 5012
+    },
+    {
+      "name": "ENV_Tree_RoundCrown_A_LOD1",
+      "tris": 2506
+    },
+    {
+      "name": "ENV_Tree_RoundCrown_B_LOD0",
+      "tris": 6672
+    },
+    {
+      "name": "ENV_Tree_RoundCrown_B_LOD1",
+      "tris": 3288
+    },
+    {
+      "name": "ENV_Tree_Pine_A_LOD0",
+      "tris": 6148
+    },
+    {
+      "name": "ENV_Tree_Pine_A_LOD1",
+      "tris": 3074
+    },
+    {
+      "name": "ENV_Tree_Bonsai_A_LOD0",
+      "tris": 1540
+    },
+    {
+      "name": "ENV_Tree_Bonsai_A_LOD1",
+      "tris": 770
+    },
+    {
+      "name": "ENV_Tree_Cherry_A_LOD0",
+      "tris": 3070
+    },
+    {
+      "name": "ENV_Tree_Cherry_A_LOD1",
+      "tris": 1516
+    },
+    {
+      "name": "ENV_Tree_Broadleaf_A_LOD2",
+      "tris": 4
+    },
+    {
+      "name": "ENV_Tree_Broadleaf_B_LOD2",
+      "tris": 4
+    },
+    {
+      "name": "ENV_Tree_Broadleaf_C_LOD2",
+      "tris": 4
+    },
+    {
+      "name": "ENV_Tree_RoundCrown_A_LOD2",
+      "tris": 4
+    },
+    {
+      "name": "ENV_Tree_RoundCrown_B_LOD2",
+      "tris": 4
+    },
+    {
+      "name": "ENV_Tree_Pine_A_LOD2",
+      "tris": 4
+    },
+    {
+      "name": "ENV_Tree_Bonsai_A_LOD2",
+      "tris": 4
+    },
+    {
+      "name": "ENV_Tree_Cherry_A_LOD2",
+      "tris": 4
+    }
+  ],
+  "problems": []
+}

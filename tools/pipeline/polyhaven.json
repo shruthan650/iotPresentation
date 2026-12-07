@@ -1,0 +1,30 @@
+{
+  "$comment": "CC0 source assets from polyhaven.com (no attribution required; credited in docs/CREDITS.md). Fetch: node pipeline/fetch_polyhaven.mjs",
+  "textures": {
+    "res": "2k",
+    "maps": ["Diffuse", "nor_gl", "arm", "Displacement"],
+    "format": "jpg",
+    "assets": {
+      "weathered_brown_planks": "ship hull planks, decks",
+      "rough_wood": "masts, spars, rough timber",
+      "fine_grained_wood": "trim, cabins, frames",
+      "wood_peeling_paint_weathered": "paint chipping / wear masks",
+      "rough_linen": "sail canvas, flags (photo is dyed blue; only luminance/normal used)",
+      "cliff_side": "island cliffs: limestone (tinted pale) + Elbaf strata",
+      "mossy_rock": "mossy rock family (Wano, Skypiea)",
+      "coast_sand_01": "beaches",
+      "leafy_grass": "terrain grass / lawn deck",
+      "painted_plaster_wall": "Marineford / Skypiea walls",
+      "bark_willow": "tree trunks"
+    }
+  },
+  "hdris": {
+    "res": ["1k", "2k"],
+    "format": "hdr",
+    "assets": {
+      "kloofendal_48d_partly_cloudy_puresky": "preset day (Marineford, Wano)",
+      "kloofendal_43d_clear_puresky": "preset haze (Skypiea)",
+      "qwantani_dusk_2_puresky": "preset twilight (Elbaf)"
+    }
+  }
+}

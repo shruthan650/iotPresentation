@@ -1,0 +1,26 @@
+{
+  "T_KIT_PaintChip_MASK": {
+    "seam_x": 1.06,
+    "seam_y": 1.15
+  },
+  "T_KIT_PaintChip_N": {
+    "seam_x": 1.18,
+    "seam_y": 0.93
+  },
+  "T_KIT_PaintChip_ORM": {
+    "seam_x": 1.03,
+    "seam_y": 1.17
+  },
+  "T_KIT_Masonry_BC": {
+    "seam_x": 1.43,
+    "seam_y": 0.11
+  },
+  "T_KIT_Masonry_N": {
+    "seam_x": 1.17,
+    "seam_y": 0.39
+  },
+  "T_KIT_Masonry_ORM": {
+    "seam_x": 1.36,
+    "seam_y": 0.32
+  }
+}

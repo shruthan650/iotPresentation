@@ -1,0 +1,29 @@
+{
+  "name": "roger-pirates-asset-tools",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Asset pipeline tooling: GLB optimization, budget checks, Three.js validation viewer.",
+  "scripts": {
+    "viewer": "vite viewer --port 5174",
+    "optimize": "node pipeline/optimize.mjs",
+    "budget": "node pipeline/budget.mjs",
+    "validate": "node pipeline/validate.mjs",
+    "build": "node pipeline/build.mjs",
+    "build:all": "node pipeline/build.mjs --all",
+    "animatic": "node pipeline/animatic.mjs --fps 12",
+    "animatic:shots": "node pipeline/animatic.mjs --shots-only",
+    "perf": "node pipeline/animatic.mjs --perf --skip-shots",
+    "inventory": "node pipeline/inventory.mjs"
+  },
+  "devDependencies": {
+    "@gltf-transform/cli": "^4.5.1",
+    "@gltf-transform/core": "^4.5.1",
+    "@gltf-transform/extensions": "^4.5.1",
+    "@gltf-transform/functions": "^4.5.1",
+    "meshoptimizer": "^1.3.0",
+    "playwright-core": "^1.65.1",
+    "three": "^0.187.0",
+    "vite": "^8.3.8"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "label": "ENV_WaterfallDemo",
+  "total_tris": 3872,
+  "objects": [
+    {
+      "name": "ENV_WaterfallDemo_Cliff",
+      "tris": 3072
+    },
+    {
+      "name": "ENV_WaterfallDemo_FallA",
+      "tris": 360
+    },
+    {
+      "name": "ENV_WaterfallDemo_FallB",
+      "tris": 360
+    },
+    {
+      "name": "ENV_WaterfallDemo_PoolA",
+      "tris": 40
+    },
+    {
+      "name": "ENV_WaterfallDemo_PoolB",
+      "tris": 40
+    }
+  ],
+  "problems": []
+}

@@ -1,0 +1,59 @@
+{
+  "label": "TST_Pipeline",
+  "total_tris": 3888,
+  "objects": [
+    {
+      "name": "TST_Pipeline_Cube_LOD0",
+      "tris": 1200
+    },
+    {
+      "name": "TST_Pipeline_Stud_00",
+      "tris": 224
+    },
+    {
+      "name": "TST_Pipeline_Stud_01",
+      "tris": 224
+    },
+    {
+      "name": "TST_Pipeline_Stud_02",
+      "tris": 224
+    },
+    {
+      "name": "TST_Pipeline_Stud_03",
+      "tris": 224
+    },
+    {
+      "name": "TST_Pipeline_Stud_04",
+      "tris": 224
+    },
+    {
+      "name": "TST_Pipeline_Stud_05",
+      "tris": 224
+    },
+    {
+      "name": "TST_Pipeline_Stud_06",
+      "tris": 224
+    },
+    {
+      "name": "TST_Pipeline_Stud_07",
+      "tris": 224
+    },
+    {
+      "name": "TST_Pipeline_Stud_08",
+      "tris": 224
+    },
+    {
+      "name": "TST_Pipeline_Stud_09",
+      "tris": 224
+    },
+    {
+      "name": "TST_Pipeline_Stud_10",
+      "tris": 224
+    },
+    {
+      "name": "TST_Pipeline_Stud_11",
+      "tris": 224
+    }
+  ],
+  "problems": []
+}

@@ -1,0 +1,74 @@
+{
+  "asset": "exports/web/ship/shp_sunny_bubble.glb",
+  "info": {
+    "file": "/assets/exports/web/ship/shp_sunny_bubble.glb",
+    "loadMs": 38,
+    "glRenderer": "ANGLE (Intel, Intel(R) UHD Graphics (0x000046A3) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "bbox": {
+      "min": [
+        -10.499,
+        -4.8,
+        -16.7
+      ],
+      "max": [
+        10.499,
+        25.6,
+        13.3
+      ],
+      "size": [
+        20.999,
+        30.4,
+        29.999
+      ]
+    },
+    "meshes": 1,
+    "instancedMeshes": 0,
+    "morphMeshes": 0,
+    "triangles": 5120,
+    "cameras": 0,
+    "drawCalls": 3,
+    "renderedTriangles": 5336,
+    "memory": {
+      "geometries": 5,
+      "textures": 3
+    },
+    "textures": {
+      "list": [],
+      "missing": [],
+      "gpuMB": 0
+    },
+    "clips": [
+      {
+        "name": "SHP_Bubble_Form",
+        "duration": 2,
+        "tracks": 1,
+        "animates": true,
+        "unbound": []
+      }
+    ],
+    "lods": [],
+    "runtimeMaterials": [
+      "SHP_SunnyBubble_Shell_LOD0_Mesh"
+    ],
+    "materials": [
+      "M_ENV_Bubble_Runtime|ShaderMaterial|2s"
+    ],
+    "frameMs": 9.37,
+    "pageErrors": [
+      "warn: THREE.Clock: This module has been deprecated. Please use THREE.Timer instead."
+    ]
+  },
+  "consoleMsgs": [
+    "warning: THREE.Clock: This module has been deprecated. Please use THREE.Timer instead."
+  ],
+  "screenshots": [
+    "blender\\renders\\validation\\shp_sunny_bubble\\view_threequarter.png",
+    "blender\\renders\\validation\\shp_sunny_bubble\\view_front.png",
+    "blender\\renders\\validation\\shp_sunny_bubble\\view_side.png",
+    "blender\\renders\\validation\\shp_sunny_bubble\\view_top.png",
+    "blender\\renders\\validation\\shp_sunny_bubble\\clip_SHP_Bubble_Form.png"
+  ],
+  "fails": [],
+  "pass": true,
+  "validatedAt": "2026-11-20T12:53:15.734Z"
+}

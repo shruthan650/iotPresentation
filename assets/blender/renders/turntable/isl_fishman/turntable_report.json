@@ -1,0 +1,77 @@
+{
+  "asset": "exports/web/islands/isl_fishman.glb",
+  "preset": "underwater",
+  "turntable": [
+    {
+      "az": 0,
+      "calls": 54,
+      "triangles": 459754,
+      "file": "turn_000.png"
+    },
+    {
+      "az": 45,
+      "calls": 54,
+      "triangles": 459754,
+      "file": "turn_045.png"
+    },
+    {
+      "az": 90,
+      "calls": 54,
+      "triangles": 459754,
+      "file": "turn_090.png"
+    },
+    {
+      "az": 135,
+      "calls": 54,
+      "triangles": 459754,
+      "file": "turn_135.png"
+    },
+    {
+      "az": 180,
+      "calls": 54,
+      "triangles": 459754,
+      "file": "turn_180.png"
+    },
+    {
+      "az": 225,
+      "calls": 54,
+      "triangles": 459754,
+      "file": "turn_225.png"
+    },
+    {
+      "az": 270,
+      "calls": 54,
+      "triangles": 459754,
+      "file": "turn_270.png"
+    },
+    {
+      "az": 315,
+      "calls": 54,
+      "triangles": 459754,
+      "file": "turn_315.png"
+    }
+  ],
+  "lod": [
+    {
+      "distance": 40,
+      "calls": 49,
+      "triangles": 420958,
+      "file": "lod_40m.png"
+    },
+    {
+      "distance": 120,
+      "calls": 51,
+      "triangles": 443278,
+      "file": "lod_120m.png"
+    },
+    {
+      "distance": 320,
+      "calls": 54,
+      "triangles": 459754,
+      "file": "lod_320m.png"
+    }
+  ],
+  "errors": [],
+  "frameMs": 43.45,
+  "loadMs": 666
+}

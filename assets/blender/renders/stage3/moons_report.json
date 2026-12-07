@@ -1,0 +1,15 @@
+{
+  "label": "ENV_Moons",
+  "total_tris": 18048,
+  "objects": [
+    {
+      "name": "ENV_Moon_A",
+      "tris": 9024
+    },
+    {
+      "name": "ENV_Moon_B",
+      "tris": 9024
+    }
+  ],
+  "problems": []
+}

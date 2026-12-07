@@ -1,0 +1,1871 @@
+{
+  "label": "ISL_Marineford_Blockout",
+  "total_tris": 137528,
+  "objects": [
+    {
+      "name": "ISL_Marineford_Base",
+      "tris": 380
+    },
+    {
+      "name": "ISL_Marineford_Terrace1",
+      "tris": 380
+    },
+    {
+      "name": "ISL_Marineford_Terrace2",
+      "tris": 380
+    },
+    {
+      "name": "ISL_Marineford_Citadel_0",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_Merlon_0_00",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_Merlon_0_01",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_Merlon_0_02",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_Merlon_0_03",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_Merlon_0_04",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_Merlon_0_05",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_Merlon_0_06",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_Merlon_0_07",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_Merlon_0_08",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_Merlon_0_09",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_Merlon_0_10",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_Merlon_0_11",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_Merlon_0_12",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_Merlon_0_13",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_Merlon_0_14",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_Merlon_0_15",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_Merlon_0_16",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_Merlon_0_17",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_Merlon_0_18",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_Merlon_0_19",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_Merlon_0_20",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_Merlon_0_21",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_Merlon_0_22",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_Merlon_0_23",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_Merlon_0_24",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_Merlon_0_25",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_Merlon_0_26",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_Merlon_0_27",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_Merlon_0_28",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_Merlon_0_29",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_Merlon_0_30",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_Merlon_0_31",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_Merlon_0_32",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_Merlon_0_33",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_Merlon_0_34",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_Band_0",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_Citadel_1",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_Merlon_1_00",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_Merlon_1_01",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_Merlon_1_02",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_Merlon_1_03",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_Merlon_1_04",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_Merlon_1_05",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_Merlon_1_06",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_Merlon_1_07",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_Merlon_1_08",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_Merlon_1_09",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_Merlon_1_10",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_Merlon_1_11",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_Merlon_1_12",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_Merlon_1_13",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_Merlon_1_14",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_Merlon_1_15",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_Merlon_1_16",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_Merlon_1_17",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_Merlon_1_18",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_Merlon_1_19",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_Merlon_1_20",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_Merlon_1_21",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_Merlon_1_22",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_Merlon_1_23",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_Merlon_1_24",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_Merlon_1_25",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_Merlon_1_26",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_Band_1",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_Citadel_2",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_Merlon_2_00",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_Merlon_2_01",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_Merlon_2_02",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_Merlon_2_03",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_Merlon_2_04",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_Merlon_2_05",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_Merlon_2_06",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_Merlon_2_07",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_Merlon_2_08",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_Merlon_2_09",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_Merlon_2_10",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_Merlon_2_11",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_Merlon_2_12",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_Merlon_2_13",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_Merlon_2_14",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_Merlon_2_15",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_Merlon_2_16",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_Merlon_2_17",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_Merlon_2_18",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_Merlon_2_19",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_Band_2",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_Kanji",
+      "tris": 1120
+    },
+    {
+      "name": "ISL_Marineford_Crown_Wall0",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_Crown_Band0",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_Crown_Roof0",
+      "tris": 5756
+    },
+    {
+      "name": "ISL_Marineford_Crown_Roof0Trim",
+      "tris": 1548
+    },
+    {
+      "name": "ISL_Marineford_Crown_Roof0Ridge",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Marineford_Crown_Wall1",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_Crown_Band1",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_Crown_Roof1",
+      "tris": 5756
+    },
+    {
+      "name": "ISL_Marineford_Crown_Roof1Trim",
+      "tris": 1548
+    },
+    {
+      "name": "ISL_Marineford_Crown_Roof1Ridge",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Marineford_Crown_Wall2",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_Crown_Band2",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_Crown_Roof2",
+      "tris": 5756
+    },
+    {
+      "name": "ISL_Marineford_Crown_Roof2Trim",
+      "tris": 1548
+    },
+    {
+      "name": "ISL_Marineford_Crown_Roof2Ridge",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Marineford_Turret_L",
+      "tris": 124
+    },
+    {
+      "name": "ISL_Marineford_TurretRoof_L",
+      "tris": 124
+    },
+    {
+      "name": "ISL_Marineford_Turret_R",
+      "tris": 124
+    },
+    {
+      "name": "ISL_Marineford_TurretRoof_R",
+      "tris": 124
+    },
+    {
+      "name": "ISL_Marineford_House_000",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_HouseRoof_000",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_House_001",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_HouseRoof_001",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_House_002",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_HouseRoof_002",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_House_003",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_HouseRoof_003",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_House_004",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_HouseRoof_004",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_House_005",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_HouseRoof_005",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_House_006",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_HouseRoof_006",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_House_007",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_HouseRoof_007",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_House_008",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_HouseRoof_008",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_House_009",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_HouseRoof_009",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_House_010",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_HouseRoof_010",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_House_011",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_HouseRoof_011",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_House_012",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_HouseRoof_012",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_House_013",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_HouseRoof_013",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_House_014",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_HouseRoof_014",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_House_015",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_HouseRoof_015",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_House_016",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_HouseRoof_016",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_House_017",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_HouseRoof_017",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_House_018",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_HouseRoof_018",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_House_019",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_HouseRoof_019",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_House_020",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_HouseRoof_020",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_House_021",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_HouseRoof_021",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_House_022",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_HouseRoof_022",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_House_023",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_HouseRoof_023",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_House_024",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_HouseRoof_024",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_House_025",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_HouseRoof_025",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_House_026",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_HouseRoof_026",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_House_027",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_HouseRoof_027",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_House_028",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_HouseRoof_028",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_House_029",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_HouseRoof_029",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_House_030",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_HouseRoof_030",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_House_031",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_HouseRoof_031",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_House_032",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_HouseRoof_032",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_House_033",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_HouseRoof_033",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_House_034",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_HouseRoof_034",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_House_035",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_HouseRoof_035",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_House_036",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_HouseRoof_036",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_House_037",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_HouseRoof_037",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_House_038",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_HouseRoof_038",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_House_039",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_HouseRoof_039",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_House_040",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_HouseRoof_040",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_House_041",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_HouseRoof_041",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_House_042",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_HouseRoof_042",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_House_043",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_HouseRoof_043",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_House_044",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_HouseRoof_044",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_House_045",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_HouseRoof_045",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_House_046",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_HouseRoof_046",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_House_047",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_HouseRoof_047",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_House_048",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_HouseRoof_048",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_House_049",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_HouseRoof_049",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_House_050",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_HouseRoof_050",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_House_051",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_HouseRoof_051",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_House_052",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_HouseRoof_052",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_House_053",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_HouseRoof_053",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_House_054",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_HouseRoof_054",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_House_055",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_HouseRoof_055",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_House_056",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_HouseRoof_056",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_House_057",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_HouseRoof_057",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_House_058",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_HouseRoof_058",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_House_059",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_HouseRoof_059",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_House_060",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_HouseRoof_060",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_House_061",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_HouseRoof_061",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_House_062",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_HouseRoof_062",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_House_063",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_HouseRoof_063",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_House_064",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_HouseRoof_064",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_House_065",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_HouseRoof_065",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_House_066",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_HouseRoof_066",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_House_067",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_HouseRoof_067",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_House_068",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_HouseRoof_068",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_House_069",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_HouseRoof_069",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_House_070",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_HouseRoof_070",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_House_071",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_HouseRoof_071",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_Stair_00",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_Stair_01",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_Stair_02",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_Stair_03",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_Stair_04",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_Stair_05",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_Stair_06",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_Stair_07",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_Stair_08",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_Stair_09",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_Stair_10",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_Stair_11",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_Drum_0",
+      "tris": 156
+    },
+    {
+      "name": "ISL_Marineford_DrumMerlon_0_00",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_DrumMerlon_0_01",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_DrumMerlon_0_02",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_DrumMerlon_0_03",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_DrumMerlon_0_04",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_DrumMerlon_0_05",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_DrumMerlon_0_06",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_DrumMerlon_0_07",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_DrumMerlon_0_08",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_DrumMerlon_0_09",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_DrumMerlon_0_10",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_DrumMerlon_0_11",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_Drum_1",
+      "tris": 156
+    },
+    {
+      "name": "ISL_Marineford_DrumMerlon_1_00",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_DrumMerlon_1_01",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_DrumMerlon_1_02",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_DrumMerlon_1_03",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_DrumMerlon_1_04",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_DrumMerlon_1_05",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_DrumMerlon_1_06",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_DrumMerlon_1_07",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_DrumMerlon_1_08",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_DrumMerlon_1_09",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_DrumMerlon_1_10",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_DrumMerlon_1_11",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_Drum_2",
+      "tris": 156
+    },
+    {
+      "name": "ISL_Marineford_DrumMerlon_2_00",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_DrumMerlon_2_01",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_DrumMerlon_2_02",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_DrumMerlon_2_03",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_DrumMerlon_2_04",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_DrumMerlon_2_05",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_DrumMerlon_2_06",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_DrumMerlon_2_07",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_DrumMerlon_2_08",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_DrumMerlon_2_09",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_DrumMerlon_2_10",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_DrumMerlon_2_11",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_Drum_3",
+      "tris": 156
+    },
+    {
+      "name": "ISL_Marineford_DrumMerlon_3_00",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_DrumMerlon_3_01",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_DrumMerlon_3_02",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_DrumMerlon_3_03",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_DrumMerlon_3_04",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_DrumMerlon_3_05",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_DrumMerlon_3_06",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_DrumMerlon_3_07",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_DrumMerlon_3_08",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_DrumMerlon_3_09",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_DrumMerlon_3_10",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_DrumMerlon_3_11",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_Spire_0",
+      "tris": 6000
+    },
+    {
+      "name": "ISL_Marineford_Watch_0_Wall0",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_Watch_0_Band0",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_Watch_0_Roof0",
+      "tris": 5756
+    },
+    {
+      "name": "ISL_Marineford_Watch_0_Roof0Trim",
+      "tris": 1548
+    },
+    {
+      "name": "ISL_Marineford_Watch_0_Roof0Ridge",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Marineford_Watch_0_Wall1",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_Watch_0_Band1",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_Watch_0_Roof1",
+      "tris": 5756
+    },
+    {
+      "name": "ISL_Marineford_Watch_0_Roof1Trim",
+      "tris": 1548
+    },
+    {
+      "name": "ISL_Marineford_Watch_0_Roof1Ridge",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Marineford_Flag_0Pole",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_Flag_0",
+      "tris": 2
+    },
+    {
+      "name": "ISL_Marineford_Spire_1",
+      "tris": 6000
+    },
+    {
+      "name": "ISL_Marineford_Watch_1_Wall0",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_Watch_1_Band0",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_Watch_1_Roof0",
+      "tris": 5756
+    },
+    {
+      "name": "ISL_Marineford_Watch_1_Roof0Trim",
+      "tris": 1548
+    },
+    {
+      "name": "ISL_Marineford_Watch_1_Roof0Ridge",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Marineford_Watch_1_Wall1",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_Watch_1_Band1",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_Watch_1_Roof1",
+      "tris": 5756
+    },
+    {
+      "name": "ISL_Marineford_Watch_1_Roof1Trim",
+      "tris": 1548
+    },
+    {
+      "name": "ISL_Marineford_Watch_1_Roof1Ridge",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Marineford_Flag_1Pole",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_Flag_1",
+      "tris": 2
+    },
+    {
+      "name": "ISL_Marineford_Spire_2",
+      "tris": 6000
+    },
+    {
+      "name": "ISL_Marineford_Watch_2_Wall0",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_Watch_2_Band0",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_Watch_2_Roof0",
+      "tris": 5756
+    },
+    {
+      "name": "ISL_Marineford_Watch_2_Roof0Trim",
+      "tris": 1548
+    },
+    {
+      "name": "ISL_Marineford_Watch_2_Roof0Ridge",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Marineford_Flag_2Pole",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_Flag_2",
+      "tris": 2
+    },
+    {
+      "name": "ISL_Marineford_Spire_3",
+      "tris": 6000
+    },
+    {
+      "name": "ISL_Marineford_Watch_3_Wall0",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_Watch_3_Band0",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_Watch_3_Roof0",
+      "tris": 5756
+    },
+    {
+      "name": "ISL_Marineford_Watch_3_Roof0Trim",
+      "tris": 1548
+    },
+    {
+      "name": "ISL_Marineford_Watch_3_Roof0Ridge",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Marineford_Flag_3Pole",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_Flag_3",
+      "tris": 2
+    },
+    {
+      "name": "ISL_Marineford_Spire_4",
+      "tris": 6000
+    },
+    {
+      "name": "ISL_Marineford_Warship0_Hull",
+      "tris": 188
+    },
+    {
+      "name": "ISL_Marineford_Warship0_Mast0",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_Warship0_Sail00",
+      "tris": 2
+    },
+    {
+      "name": "ISL_Marineford_Warship0_Sail01",
+      "tris": 2
+    },
+    {
+      "name": "ISL_Marineford_Warship0_Sail02",
+      "tris": 2
+    },
+    {
+      "name": "ISL_Marineford_Warship0_Mast1",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_Warship0_Sail10",
+      "tris": 2
+    },
+    {
+      "name": "ISL_Marineford_Warship0_Sail11",
+      "tris": 2
+    },
+    {
+      "name": "ISL_Marineford_Warship0_Sail12",
+      "tris": 2
+    },
+    {
+      "name": "ISL_Marineford_Warship0_Mast2",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_Warship0_Sail20",
+      "tris": 2
+    },
+    {
+      "name": "ISL_Marineford_Warship0_Sail21",
+      "tris": 2
+    },
+    {
+      "name": "ISL_Marineford_Warship0_Sail22",
+      "tris": 2
+    },
+    {
+      "name": "ISL_Marineford_Warship1_Hull",
+      "tris": 188
+    },
+    {
+      "name": "ISL_Marineford_Warship1_Mast0",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_Warship1_Sail00",
+      "tris": 2
+    },
+    {
+      "name": "ISL_Marineford_Warship1_Sail01",
+      "tris": 2
+    },
+    {
+      "name": "ISL_Marineford_Warship1_Sail02",
+      "tris": 2
+    },
+    {
+      "name": "ISL_Marineford_Warship1_Mast1",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_Warship1_Sail10",
+      "tris": 2
+    },
+    {
+      "name": "ISL_Marineford_Warship1_Sail11",
+      "tris": 2
+    },
+    {
+      "name": "ISL_Marineford_Warship1_Sail12",
+      "tris": 2
+    },
+    {
+      "name": "ISL_Marineford_Warship1_Mast2",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_Warship1_Sail20",
+      "tris": 2
+    },
+    {
+      "name": "ISL_Marineford_Warship1_Sail21",
+      "tris": 2
+    },
+    {
+      "name": "ISL_Marineford_Warship1_Sail22",
+      "tris": 2
+    },
+    {
+      "name": "ISL_Marineford_Warship2_Hull",
+      "tris": 188
+    },
+    {
+      "name": "ISL_Marineford_Warship2_Mast0",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_Warship2_Sail00",
+      "tris": 2
+    },
+    {
+      "name": "ISL_Marineford_Warship2_Sail01",
+      "tris": 2
+    },
+    {
+      "name": "ISL_Marineford_Warship2_Sail02",
+      "tris": 2
+    },
+    {
+      "name": "ISL_Marineford_Warship2_Mast1",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_Warship2_Sail10",
+      "tris": 2
+    },
+    {
+      "name": "ISL_Marineford_Warship2_Sail11",
+      "tris": 2
+    },
+    {
+      "name": "ISL_Marineford_Warship2_Sail12",
+      "tris": 2
+    },
+    {
+      "name": "ISL_Marineford_Warship2_Mast2",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_Warship2_Sail20",
+      "tris": 2
+    },
+    {
+      "name": "ISL_Marineford_Warship2_Sail21",
+      "tris": 2
+    },
+    {
+      "name": "ISL_Marineford_Warship2_Sail22",
+      "tris": 2
+    },
+    {
+      "name": "ISL_Marineford_Warship3_Hull",
+      "tris": 188
+    },
+    {
+      "name": "ISL_Marineford_Warship3_Mast0",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_Warship3_Sail00",
+      "tris": 2
+    },
+    {
+      "name": "ISL_Marineford_Warship3_Sail01",
+      "tris": 2
+    },
+    {
+      "name": "ISL_Marineford_Warship3_Sail02",
+      "tris": 2
+    },
+    {
+      "name": "ISL_Marineford_Warship3_Mast1",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_Warship3_Sail10",
+      "tris": 2
+    },
+    {
+      "name": "ISL_Marineford_Warship3_Sail11",
+      "tris": 2
+    },
+    {
+      "name": "ISL_Marineford_Warship3_Sail12",
+      "tris": 2
+    },
+    {
+      "name": "ISL_Marineford_Warship3_Mast2",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_Warship3_Sail20",
+      "tris": 2
+    },
+    {
+      "name": "ISL_Marineford_Warship3_Sail21",
+      "tris": 2
+    },
+    {
+      "name": "ISL_Marineford_Warship3_Sail22",
+      "tris": 2
+    },
+    {
+      "name": "ISL_Marineford_Warship4_Hull",
+      "tris": 188
+    },
+    {
+      "name": "ISL_Marineford_Warship4_Mast0",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_Warship4_Sail00",
+      "tris": 2
+    },
+    {
+      "name": "ISL_Marineford_Warship4_Sail01",
+      "tris": 2
+    },
+    {
+      "name": "ISL_Marineford_Warship4_Sail02",
+      "tris": 2
+    },
+    {
+      "name": "ISL_Marineford_Warship4_Mast1",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_Warship4_Sail10",
+      "tris": 2
+    },
+    {
+      "name": "ISL_Marineford_Warship4_Sail11",
+      "tris": 2
+    },
+    {
+      "name": "ISL_Marineford_Warship4_Sail12",
+      "tris": 2
+    },
+    {
+      "name": "ISL_Marineford_Warship4_Mast2",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_Warship4_Sail20",
+      "tris": 2
+    },
+    {
+      "name": "ISL_Marineford_Warship4_Sail21",
+      "tris": 2
+    },
+    {
+      "name": "ISL_Marineford_Warship4_Sail22",
+      "tris": 2
+    },
+    {
+      "name": "ISL_Marineford_Warship5_Hull",
+      "tris": 188
+    },
+    {
+      "name": "ISL_Marineford_Warship5_Mast0",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_Warship5_Sail00",
+      "tris": 2
+    },
+    {
+      "name": "ISL_Marineford_Warship5_Sail01",
+      "tris": 2
+    },
+    {
+      "name": "ISL_Marineford_Warship5_Sail02",
+      "tris": 2
+    },
+    {
+      "name": "ISL_Marineford_Warship5_Mast1",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_Warship5_Sail10",
+      "tris": 2
+    },
+    {
+      "name": "ISL_Marineford_Warship5_Sail11",
+      "tris": 2
+    },
+    {
+      "name": "ISL_Marineford_Warship5_Sail12",
+      "tris": 2
+    },
+    {
+      "name": "ISL_Marineford_Warship5_Mast2",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_Warship5_Sail20",
+      "tris": 2
+    },
+    {
+      "name": "ISL_Marineford_Warship5_Sail21",
+      "tris": 2
+    },
+    {
+      "name": "ISL_Marineford_Warship5_Sail22",
+      "tris": 2
+    },
+    {
+      "name": "ISL_Marineford_Warship6_Hull",
+      "tris": 188
+    },
+    {
+      "name": "ISL_Marineford_Warship6_Mast0",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_Warship6_Sail00",
+      "tris": 2
+    },
+    {
+      "name": "ISL_Marineford_Warship6_Sail01",
+      "tris": 2
+    },
+    {
+      "name": "ISL_Marineford_Warship6_Sail02",
+      "tris": 2
+    },
+    {
+      "name": "ISL_Marineford_Warship6_Mast1",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_Warship6_Sail10",
+      "tris": 2
+    },
+    {
+      "name": "ISL_Marineford_Warship6_Sail11",
+      "tris": 2
+    },
+    {
+      "name": "ISL_Marineford_Warship6_Sail12",
+      "tris": 2
+    },
+    {
+      "name": "ISL_Marineford_Warship6_Mast2",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_Warship6_Sail20",
+      "tris": 2
+    },
+    {
+      "name": "ISL_Marineford_Warship6_Sail21",
+      "tris": 2
+    },
+    {
+      "name": "ISL_Marineford_Warship6_Sail22",
+      "tris": 2
+    },
+    {
+      "name": "ISL_Marineford_Warship7_Hull",
+      "tris": 188
+    },
+    {
+      "name": "ISL_Marineford_Warship7_Mast0",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_Warship7_Sail00",
+      "tris": 2
+    },
+    {
+      "name": "ISL_Marineford_Warship7_Sail01",
+      "tris": 2
+    },
+    {
+      "name": "ISL_Marineford_Warship7_Sail02",
+      "tris": 2
+    },
+    {
+      "name": "ISL_Marineford_Warship7_Mast1",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_Warship7_Sail10",
+      "tris": 2
+    },
+    {
+      "name": "ISL_Marineford_Warship7_Sail11",
+      "tris": 2
+    },
+    {
+      "name": "ISL_Marineford_Warship7_Sail12",
+      "tris": 2
+    },
+    {
+      "name": "ISL_Marineford_Warship7_Mast2",
+      "tris": 108
+    },
+    {
+      "name": "ISL_Marineford_Warship7_Sail20",
+      "tris": 2
+    },
+    {
+      "name": "ISL_Marineford_Warship7_Sail21",
+      "tris": 2
+    },
+    {
+      "name": "ISL_Marineford_Warship7_Sail22",
+      "tris": 2
+    }
+  ],
+  "problems": []
+}

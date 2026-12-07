@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Roger Pirates</title>
+  <link rel="icon" href="data:," />
+</head>
+<body>
+  <div id="stage"></div>
+
+  <!-- landing -->
+  <section id="landing" class="layer show" aria-label="Roger Pirates">
+    <canvas id="embers"></canvas>
+    <h1 class="title">ROGER PIRATES</h1>
+    <p class="hint">press <kbd>Enter</kbd> or <kbd>↓</kbd> to set sail</p>
+  </section>
+
+  <!-- intro video -->
+  <section id="video" class="layer" aria-hidden="true">
+    <video id="introVideo" playsinline preload="auto"></video>
+    <div id="videoFallback" class="fallback"><h2>ROGER PIRATES</h2><p></p></div>
+  </section>
+
+  <!-- 3D overlays -->
+  <div id="loading" class="loading"><div class="bar"><i></i></div><span>Charting the seas…</span></div>
+  <div id="labels" class="labels"></div>
+  <div id="card" class="card" aria-live="polite">
+    <div class="card-inner">
+      <div class="card-kicker"></div>
+      <div class="card-name"></div>
+      <div class="card-rule"></div>
+      <div class="card-topic"></div>
+      <div class="card-slides"></div>
+    </div>
+  </div>
+  <div id="caption" class="caption"></div>
+
+  <div id="ui" class="ui">
+    <button class="pirate-btn small ghost" id="btnBack" data-action="back" hidden title="Return to the previous island and its scroll">🗺 Return to Port</button>
+    <button class="pirate-btn small ghost" id="btnSurvey" data-action="survey" hidden title="Watch this island's reveal again">🔭 Spyglass</button>
+    <button class="pirate-btn" id="btnView" data-action="view" hidden>📜 View Content</button>
+    <button class="pirate-btn" id="btnSail" data-action="sail" hidden>⚓ Set Sail</button>
+    <nav id="deckBar" class="deck-bar" hidden>
+      <button class="pirate-btn small" data-action="prev" aria-label="Previous slide">◀ Previous</button>
+      <span id="slideCounter" class="counter"></span>
+      <button class="pirate-btn small" data-action="next" aria-label="Next slide">Next ▶</button>
+      <button class="pirate-btn small ghost" data-action="close" aria-label="Close presentation">✕ Close</button>
+    </nav>
+  </div>
+
+  <button id="btnMusic" class="music-btn" data-action="music" aria-pressed="true" title="Toggle the ship's music" hidden>
+    <span class="ico">♫</span><span class="lbl">Music</span>
+  </button>
+  <div id="fade" class="fade"></div>
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>

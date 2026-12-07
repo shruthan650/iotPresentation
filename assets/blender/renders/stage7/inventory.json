@@ -1,0 +1,1040 @@
+{
+ "generated": "2026-11-20T14:44:48.475Z",
+ "totals": {
+  "glbMB": 40.3,
+  "sharedTexturesMB": 26.99,
+  "envTexturesMB": 1.96,
+  "hdriMB": 2.77,
+  "allPass": true,
+  "assets": 20
+ },
+ "rows": [
+  {
+   "id": "tst_pipeline",
+   "devOnly": true,
+   "file": "exports/web/tests/tst_pipeline.glb",
+   "sizeMB": 0.75,
+   "profile": "test",
+   "budget": {
+    "tris": 10000,
+    "mb": 2,
+    "tex": 1024,
+    "mats": 4,
+    "draws": 10
+   },
+   "budgetFails": [],
+   "tris": 3888,
+   "draws": 2,
+   "materials": 2,
+   "textures": [
+    "T_TST_Cube_N 1024x1024",
+    "T_TST_Cube_ORM 1024x1024",
+    "T_TST_Cube_BC 1024x1024"
+   ],
+   "texGpuMB": 3.99,
+   "clips": [
+    "TST_Spin 2.0s",
+    "TST_Squash 1.0s"
+   ],
+   "validation": {
+    "pass": true,
+    "fails": [],
+    "loadMs": 419,
+    "frameMs": 7.06,
+    "runtimeMaterials": [],
+    "validatedAt": "2026-11-20T11:25:41.781Z"
+   }
+  },
+  {
+   "id": "env_lookdev",
+   "devOnly": true,
+   "file": "exports/web/environment/env_lookdev.glb",
+   "sizeMB": 29.08,
+   "profile": "lookdev",
+   "budget": {
+    "tris": 200000,
+    "mb": 30,
+    "tex": 1024,
+    "mats": 20,
+    "draws": 25
+   },
+   "budgetFails": [],
+   "tris": 145080,
+   "draws": 18,
+   "materials": 18,
+   "textures": [
+    "T_ENV_Lookdev_Bark_N 1024x1024",
+    "T_ENV_Lookdev_Bark_ORM 1024x1024",
+    "T_ENV_Lookdev_Bark_BC 1024x1024",
+    "T_ENV_Lookdev_Canvas_N 1024x1024",
+    "T_ENV_Lookdev_Canvas_ORM 1024x1024",
+    "T_ENV_Lookdev_Canvas_BC 1024x1024",
+    "T_ENV_Lookdev_Gold_N 1024x1024",
+    "T_ENV_Lookdev_Gold_ORM 1024x1024",
+    "T_ENV_Lookdev_Gold_BC 1024x1024",
+    "T_ENV_Lookdev_Grass_N 1024x1024",
+    "T_ENV_Lookdev_Grass_ORM 1024x1024",
+    "T_ENV_Lookdev_Grass_BC 1024x1024",
+    "T_ENV_Lookdev_Iron_N 1024x1024",
+    "T_ENV_Lookdev_Iron_ORM 1024x1024",
+    "T_ENV_Lookdev_Iron_BC 1024x1024",
+    "T_ENV_Lookdev_Limestone_N 1024x1024",
+    "T_ENV_Lookdev_Limestone_ORM 1024x1024",
+    "T_ENV_Lookdev_Limestone_BC 1024x1024",
+    "T_ENV_Lookdev_MossyRock_N 1024x1024",
+    "T_ENV_Lookdev_MossyRock_ORM 1024x1024",
+    "T_ENV_Lookdev_MossyRock_BC 1024x1024",
+    "T_ENV_Lookdev_PaintCream_N 1024x1024",
+    "T_ENV_Lookdev_PaintCream_ORM 1024x1024",
+    "T_ENV_Lookdev_PaintCream_BC 1024x1024",
+    "T_ENV_Lookdev_PaintGold_N 1024x1024",
+    "T_ENV_Lookdev_PaintGold_ORM 1024x1024",
+    "T_ENV_Lookdev_PaintGold_BC 1024x1024",
+    "T_ENV_Lookdev_PaintRed_N 1024x1024",
+    "T_ENV_Lookdev_PaintRed_ORM 1024x1024",
+    "T_ENV_Lookdev_PaintRed_BC 1024x1024",
+    "T_ENV_Lookdev_Paper_N 1024x1024",
+    "T_ENV_Lookdev_Paper_ORM 1024x1024",
+    "T_ENV_Lookdev_Paper_BC 1024x1024",
+    "T_ENV_Lookdev_Plaster_N 1024x1024",
+    "T_ENV_Lookdev_Plaster_ORM 1024x1024",
+    "T_ENV_Lookdev_Plaster_BC 1024x1024",
+    "T_ENV_Lookdev_Rope_N 1024x1024",
+    "T_ENV_Lookdev_Rope_ORM 1024x1024",
+    "T_ENV_Lookdev_Rope_BC 1024x1024",
+    "T_ENV_Lookdev_Sand_N 1024x1024",
+    "T_ENV_Lookdev_Sand_ORM 1024x1024",
+    "T_ENV_Lookdev_Sand_BC 1024x1024",
+    "T_ENV_Lookdev_Strata_N 1024x1024",
+    "T_ENV_Lookdev_Strata_ORM 1024x1024",
+    "T_ENV_Lookdev_Strata_BC 1024x1024",
+    "T_ENV_Lookdev_WoodHull_N 1024x1024",
+    "T_ENV_Lookdev_WoodHull_ORM 1024x1024",
+    "T_ENV_Lookdev_WoodHull_BC 1024x1024",
+    "T_ENV_Lookdev_WoodMast_N 1024x1024",
+    "T_ENV_Lookdev_WoodMast_ORM 1024x1024",
+    "T_ENV_Lookdev_WoodMast_BC 1024x1024",
+    "T_ENV_Lookdev_WoodTrim_N 1024x1024",
+    "T_ENV_Lookdev_WoodTrim_ORM 1024x1024",
+    "T_ENV_Lookdev_WoodTrim_BC 1024x1024"
+   ],
+   "texGpuMB": 71.82,
+   "clips": [],
+   "validation": {
+    "pass": true,
+    "fails": [],
+    "loadMs": 1350,
+    "frameMs": 11.35,
+    "runtimeMaterials": [],
+    "validatedAt": "2026-11-19T15:59:39.098Z"
+   }
+  },
+  {
+   "id": "env_clouds",
+   "devOnly": false,
+   "file": "exports/web/environment/env_clouds.glb",
+   "sizeMB": 0.43,
+   "profile": "kit",
+   "budget": {
+    "tris": 300000,
+    "mb": 5,
+    "tex": 2048,
+    "mats": 12,
+    "draws": 80
+   },
+   "budgetFails": [],
+   "tris": 44000,
+   "draws": 16,
+   "materials": 1,
+   "textures": [],
+   "texGpuMB": 0,
+   "clips": [],
+   "validation": {
+    "pass": true,
+    "fails": [],
+    "loadMs": 72,
+    "frameMs": 6.93,
+    "runtimeMaterials": [],
+    "validatedAt": "2026-11-20T12:53:04.496Z"
+   }
+  },
+  {
+   "id": "shp_sunny",
+   "devOnly": false,
+   "file": "exports/web/ship/shp_sunny.glb",
+   "sizeMB": 17.87,
+   "profile": "hero_ship",
+   "budget": {
+    "tris": 400000,
+    "mb": 18,
+    "tex": 4096,
+    "mats": 10,
+    "draws": 60
+   },
+   "budgetFails": [],
+   "tris": 198240,
+   "draws": 11,
+   "materials": 6,
+   "textures": [
+    "T_SHP_Sunny_BodyA_N 2048x2048",
+    "T_SHP_Sunny_BodyA_ORM 2048x2048",
+    "T_SHP_Sunny_BodyA_BC 4096x4096",
+    "T_SHP_Sunny_BodyB_N 2048x2048",
+    "T_SHP_Sunny_BodyB_ORM 2048x2048",
+    "T_SHP_Sunny_BodyB_BC 4096x4096",
+    "T_SHP_Sunny_Flag_N 512x512",
+    "T_SHP_Sunny_Flag_ORM 512x512",
+    "T_SHP_Sunny_Flag_BC 1024x1024",
+    "T_SHP_Sunny_MainSail_N 512x512",
+    "T_SHP_Sunny_MainSail_ORM 512x512",
+    "T_SHP_Sunny_MainSail_BC 2048x2048",
+    "T_SHP_Sunny_MizzenSail_N 512x512",
+    "T_SHP_Sunny_MizzenSail_ORM 512x512",
+    "T_SHP_Sunny_MizzenSail_BC 1024x1024"
+   ],
+   "texGpuMB": 73.95,
+   "clips": [
+    "SHP_MainSail_Full 1.5s",
+    "SHP_MainSail_Furl 3.0s",
+    "SHP_MainSail_Idle 4.0s",
+    "SHP_MizzenSail_Full 1.5s",
+    "SHP_MizzenSail_Furl 3.0s",
+    "SHP_MizzenSail_Idle 4.0s"
+   ],
+   "validation": {
+    "pass": true,
+    "fails": [],
+    "loadMs": 1002,
+    "frameMs": 13.46,
+    "runtimeMaterials": [],
+    "validatedAt": "2026-11-20T14:40:15.331Z"
+   }
+  },
+  {
+   "id": "shp_sunny_bubble",
+   "devOnly": false,
+   "file": "exports/web/ship/shp_sunny_bubble.glb",
+   "sizeMB": 0.06,
+   "profile": "hero_ship",
+   "budget": {
+    "tris": 400000,
+    "mb": 18,
+    "tex": 4096,
+    "mats": 10,
+    "draws": 60
+   },
+   "budgetFails": [],
+   "tris": 5120,
+   "draws": 1,
+   "materials": 1,
+   "textures": [],
+   "texGpuMB": 0,
+   "clips": [
+    "SHP_Bubble_Form 2.0s"
+   ],
+   "validation": {
+    "pass": true,
+    "fails": [],
+    "loadMs": 38,
+    "frameMs": 9.37,
+    "runtimeMaterials": [
+     "M_ENV_Bubble_Runtime|ShaderMaterial|2s"
+    ],
+    "validatedAt": "2026-11-20T12:53:15.734Z"
+   }
+  },
+  {
+   "id": "env_rocks",
+   "devOnly": false,
+   "file": "exports/web/environment/env_rocks.glb",
+   "sizeMB": 0.91,
+   "profile": "kit",
+   "budget": {
+    "tris": 300000,
+    "mb": 5,
+    "tex": 2048,
+    "mats": 12,
+    "draws": 80
+   },
+   "budgetFails": [],
+   "tris": 33600,
+   "draws": 16,
+   "materials": 3,
+   "textures": [
+    "T_KIT_Rock_Limestone_N 1024x1024",
+    "T_KIT_Rock_Limestone_ORM 1024x1024",
+    "T_KIT_Rock_Limestone_BC 2048x2048",
+    "T_KIT_Rock_Mossy_N 1024x1024",
+    "T_KIT_Rock_Mossy_ORM 1024x1024",
+    "T_KIT_Rock_Mossy_BC 2048x2048",
+    "T_KIT_Rock_Strata_BC 2048x2048"
+   ],
+   "texGpuMB": 21.31,
+   "clips": [],
+   "validation": {
+    "pass": true,
+    "fails": [],
+    "loadMs": 528,
+    "frameMs": 6.9,
+    "runtimeMaterials": [],
+    "validatedAt": "2026-11-20T12:55:02.236Z"
+   }
+  },
+  {
+   "id": "env_trees",
+   "devOnly": false,
+   "file": "exports/web/environment/env_trees.glb",
+   "sizeMB": 1.4,
+   "profile": "kit",
+   "budget": {
+    "tris": 300000,
+    "mb": 5,
+    "tex": 2048,
+    "mats": 12,
+    "draws": 80
+   },
+   "budgetFails": [],
+   "tris": 29980,
+   "draws": 40,
+   "materials": 4,
+   "textures": [
+    "T_KIT_Bark_N 1024x1024",
+    "T_KIT_Bark_ORM 1024x1024",
+    "T_KIT_Bark_BC 2048x2048",
+    "T_ENV_LeafAtlas_BC 2048x2048",
+    "T_ENV_TreeImpostors_BC 2048x1024",
+    "T_ENV_BlossomAtlas_BC 1024x1024"
+   ],
+   "texGpuMB": 17.32,
+   "clips": [],
+   "validation": {
+    "pass": true,
+    "fails": [],
+    "loadMs": 411,
+    "frameMs": 6.91,
+    "runtimeMaterials": [],
+    "validatedAt": "2026-11-20T12:57:59.765Z"
+   }
+  },
+  {
+   "id": "env_waterfall_demo",
+   "devOnly": false,
+   "file": "exports/web/environment/env_waterfall_demo.glb",
+   "sizeMB": 0.05,
+   "profile": "kit",
+   "budget": {
+    "tris": 300000,
+    "mb": 5,
+    "tex": 2048,
+    "mats": 12,
+    "draws": 80
+   },
+   "budgetFails": [],
+   "tris": 3872,
+   "draws": 5,
+   "materials": 2,
+   "textures": [
+    "T_KIT_Rock_Limestone_N 1024x1024",
+    "T_KIT_Rock_Limestone_ORM 1024x1024",
+    "T_KIT_Rock_Limestone_BC 2048x2048"
+   ],
+   "texGpuMB": 7.99,
+   "clips": [],
+   "validation": {
+    "pass": true,
+    "fails": [],
+    "loadMs": 333,
+    "frameMs": 6.96,
+    "runtimeMaterials": [
+     "M_ENV_Waterfall_Runtime|ShaderMaterial|2s",
+     "M_ENV_WaterfallPool_Runtime|ShaderMaterial|1s"
+    ],
+    "validatedAt": "2026-11-20T12:55:44.451Z"
+   }
+  },
+  {
+   "id": "env_coral",
+   "devOnly": false,
+   "file": "exports/web/environment/env_coral.glb",
+   "sizeMB": 1.35,
+   "profile": "kit",
+   "budget": {
+    "tris": 300000,
+    "mb": 5,
+    "tex": 2048,
+    "mats": 12,
+    "draws": 80
+   },
+   "budgetFails": [],
+   "tris": 40105,
+   "draws": 19,
+   "materials": 2,
+   "textures": [
+    "T_KIT_Rock_Limestone_N 1024x1024",
+    "T_KIT_Rock_Limestone_ORM 1024x1024",
+    "T_KIT_Rock_Limestone_BC 2048x2048"
+   ],
+   "texGpuMB": 7.99,
+   "clips": [],
+   "validation": {
+    "pass": true,
+    "fails": [],
+    "loadMs": 469,
+    "frameMs": 6.9,
+    "runtimeMaterials": [
+     "M_ENV_Kelp_Sway|MeshStandardMaterial|2s"
+    ],
+    "validatedAt": "2026-11-20T12:59:03.534Z"
+   }
+  },
+  {
+   "id": "isl_marineford",
+   "devOnly": false,
+   "file": "exports/web/islands/isl_marineford.glb",
+   "sizeMB": 1.98,
+   "profile": "hero_island",
+   "budget": {
+    "tris": 800000,
+    "mb": 18,
+    "tex": 4096,
+    "mats": 14,
+    "draws": 150
+   },
+   "budgetFails": [],
+   "tris": 676913,
+   "draws": 37,
+   "materials": 9,
+   "textures": [
+    "T_KIT_Plaster_N 1024x1024",
+    "T_KIT_Plaster_ORM 1024x1024",
+    "T_KIT_Plaster_BC 2048x2048",
+    "T_KIT_Canvas_N 1024x1024",
+    "T_KIT_Canvas_ORM 1024x1024",
+    "T_KIT_Canvas_BC 2048x2048",
+    "T_KIT_RoofTile_N 1024x1024",
+    "T_KIT_RoofTile_ORM 1024x1024",
+    "T_KIT_RoofTile_BC 1024x1024",
+    "T_KIT_Wood_Trim_N 1024x1024",
+    "T_KIT_Wood_Trim_ORM 1024x1024",
+    "T_KIT_Wood_Trim_BC 2048x2048",
+    "T_KIT_Wood_Mast_ORM 2048x2048",
+    "T_KIT_Wood_Mast_ORM 2048x2048",
+    "T_KIT_Rock_Limestone_N 1024x1024",
+    "T_KIT_Rock_Limestone_ORM 1024x1024",
+    "T_KIT_Rock_Limestone_BC 2048x2048",
+    "T_KIT_Wood_Hull_N 1024x1024",
+    "T_KIT_Wood_Hull_ORM 1024x1024",
+    "T_KIT_Wood_Hull_BC 2048x2048"
+   ],
+   "texGpuMB": 54.6,
+   "clips": [],
+   "validation": {
+    "pass": true,
+    "fails": [],
+    "loadMs": 626,
+    "frameMs": 19.09,
+    "runtimeMaterials": [],
+    "validatedAt": "2026-11-20T13:04:37.531Z"
+   }
+  },
+  {
+   "id": "isl_marineford_far",
+   "devOnly": false,
+   "file": "exports/web/islands/isl_marineford_far.glb",
+   "sizeMB": 0.66,
+   "profile": "island_far",
+   "budget": {
+    "tris": 40000,
+    "mb": 3,
+    "tex": 2048,
+    "mats": 10,
+    "draws": 14
+   },
+   "budgetFails": [],
+   "tris": 29982,
+   "draws": 9,
+   "materials": 9,
+   "textures": [
+    "T_KIT_Rock_Limestone_N 1024x1024",
+    "T_KIT_Rock_Limestone_ORM 1024x1024",
+    "T_KIT_Rock_Limestone_BC 2048x2048",
+    "T_KIT_Plaster_N 1024x1024",
+    "T_KIT_Plaster_ORM 1024x1024",
+    "T_KIT_Plaster_BC 2048x2048",
+    "T_KIT_Wood_Trim_N 1024x1024",
+    "T_KIT_Wood_Trim_ORM 1024x1024",
+    "T_KIT_Wood_Trim_BC 2048x2048",
+    "T_KIT_RoofTile_N 1024x1024",
+    "T_KIT_RoofTile_ORM 1024x1024",
+    "T_KIT_RoofTile_BC 1024x1024",
+    "T_KIT_Wood_Mast_ORM 2048x2048",
+    "T_KIT_Wood_Mast_ORM 2048x2048",
+    "T_KIT_Wood_Hull_N 1024x1024",
+    "T_KIT_Wood_Hull_ORM 1024x1024",
+    "T_KIT_Wood_Hull_BC 2048x2048",
+    "T_KIT_Canvas_N 1024x1024",
+    "T_KIT_Canvas_ORM 1024x1024",
+    "T_KIT_Canvas_BC 2048x2048"
+   ],
+   "texGpuMB": 54.6,
+   "clips": [],
+   "validation": {
+    "pass": true,
+    "fails": [],
+    "loadMs": 619,
+    "frameMs": 7.26,
+    "runtimeMaterials": [],
+    "validatedAt": "2026-11-20T13:08:30.799Z"
+   }
+  },
+  {
+   "id": "isl_wano",
+   "devOnly": false,
+   "file": "exports/web/islands/isl_wano.glb",
+   "sizeMB": 2.91,
+   "profile": "hero_island",
+   "budget": {
+    "tris": 800000,
+    "mb": 18,
+    "tex": 4096,
+    "mats": 14,
+    "draws": 150
+   },
+   "budgetFails": [],
+   "tris": 630400,
+   "draws": 49,
+   "materials": 11,
+   "textures": [
+    "T_KIT_Plaster_N 1024x1024",
+    "T_KIT_Plaster_ORM 1024x1024",
+    "T_KIT_Plaster_BC 2048x2048",
+    "T_KIT_Wood_Trim_N 1024x1024",
+    "T_KIT_Wood_Trim_ORM 1024x1024",
+    "T_KIT_Wood_Trim_BC 2048x2048",
+    "T_KIT_RoofTile_N 1024x1024",
+    "T_KIT_RoofTile_ORM 1024x1024",
+    "T_KIT_RoofTile_BC 1024x1024",
+    "T_KIT_Wood_Hull_N 1024x1024",
+    "T_KIT_Wood_Hull_ORM 1024x1024",
+    "T_KIT_Wood_Hull_BC 2048x2048",
+    "T_KIT_Bark_N 1024x1024",
+    "T_KIT_Bark_ORM 1024x1024",
+    "T_KIT_Bark_BC 2048x2048",
+    "T_KIT_Wood_Mast_ORM 2048x2048",
+    "T_KIT_Wood_Mast_ORM 2048x2048",
+    "T_ENV_LeafAtlas_BC 2048x2048",
+    "T_KIT_Rock_Limestone_N 1024x1024",
+    "T_KIT_Rock_Limestone_ORM 1024x1024",
+    "T_KIT_Rock_Limestone_BC 2048x2048",
+    "T_KIT_Rock_Mossy_N 1024x1024",
+    "T_KIT_Rock_Mossy_ORM 1024x1024",
+    "T_KIT_Rock_Mossy_BC 2048x2048",
+    "T_KIT_Grass_N 1024x1024",
+    "T_KIT_Grass_ORM 1024x1024",
+    "T_KIT_Grass_BC 2048x2048"
+   ],
+   "texGpuMB": 75.91,
+   "clips": [],
+   "validation": {
+    "pass": true,
+    "fails": [],
+    "loadMs": 688,
+    "frameMs": 22.16,
+    "runtimeMaterials": [
+     "M_ENV_Waterfall_Runtime|ShaderMaterial|2s",
+     "M_ENV_WaterfallPool_Runtime|ShaderMaterial|1s"
+    ],
+    "validatedAt": "2026-11-20T13:14:58.131Z"
+   }
+  },
+  {
+   "id": "isl_wano_far",
+   "devOnly": false,
+   "file": "exports/web/islands/isl_wano_far.glb",
+   "sizeMB": 0.91,
+   "profile": "island_far",
+   "budget": {
+    "tris": 40000,
+    "mb": 3,
+    "tex": 2048,
+    "mats": 10,
+    "draws": 14
+   },
+   "budgetFails": [],
+   "tris": 28194,
+   "draws": 10,
+   "materials": 10,
+   "textures": [
+    "T_KIT_Rock_Mossy_N 1024x1024",
+    "T_KIT_Rock_Mossy_ORM 1024x1024",
+    "T_KIT_Rock_Mossy_BC 2048x2048",
+    "T_KIT_Grass_N 1024x1024",
+    "T_KIT_Grass_ORM 1024x1024",
+    "T_KIT_Grass_BC 2048x2048",
+    "T_KIT_Wood_Mast_ORM 2048x2048",
+    "T_KIT_Wood_Mast_ORM 2048x2048",
+    "T_KIT_Wood_Trim_N 1024x1024",
+    "T_KIT_Wood_Trim_ORM 1024x1024",
+    "T_KIT_Wood_Trim_BC 2048x2048",
+    "T_KIT_Plaster_N 1024x1024",
+    "T_KIT_Plaster_ORM 1024x1024",
+    "T_KIT_Plaster_BC 2048x2048",
+    "T_KIT_RoofTile_N 1024x1024",
+    "T_KIT_RoofTile_ORM 1024x1024",
+    "T_KIT_RoofTile_BC 1024x1024",
+    "T_KIT_Bark_N 1024x1024",
+    "T_KIT_Bark_ORM 1024x1024",
+    "T_KIT_Bark_BC 2048x2048",
+    "T_ENV_LeafAtlas_BC 2048x2048",
+    "T_KIT_Wood_Hull_N 1024x1024",
+    "T_KIT_Wood_Hull_ORM 1024x1024",
+    "T_KIT_Wood_Hull_BC 2048x2048",
+    "T_KIT_Rock_Limestone_N 1024x1024",
+    "T_KIT_Rock_Limestone_ORM 1024x1024",
+    "T_KIT_Rock_Limestone_BC 2048x2048"
+   ],
+   "texGpuMB": 75.91,
+   "clips": [],
+   "validation": {
+    "pass": true,
+    "fails": [],
+    "loadMs": 711,
+    "frameMs": 7.39,
+    "runtimeMaterials": [],
+    "validatedAt": "2026-11-20T13:18:54.064Z"
+   }
+  },
+  {
+   "id": "isl_skypiea",
+   "devOnly": false,
+   "file": "exports/web/islands/isl_skypiea.glb",
+   "sizeMB": 2.67,
+   "profile": "hero_island",
+   "budget": {
+    "tris": 800000,
+    "mb": 18,
+    "tex": 4096,
+    "mats": 14,
+    "draws": 150
+   },
+   "budgetFails": [],
+   "tris": 536894,
+   "draws": 31,
+   "materials": 9,
+   "textures": [
+    "T_KIT_Plaster_N 1024x1024",
+    "T_KIT_Plaster_ORM 1024x1024",
+    "T_KIT_Plaster_BC 2048x2048",
+    "T_KIT_Wood_Trim_N 1024x1024",
+    "T_KIT_Wood_Trim_ORM 1024x1024",
+    "T_KIT_Wood_Trim_BC 2048x2048",
+    "T_KIT_RoofTile_N 1024x1024",
+    "T_KIT_RoofTile_ORM 1024x1024",
+    "T_KIT_RoofTile_BC 1024x1024",
+    "T_KIT_Grass_N 1024x1024",
+    "T_KIT_Grass_ORM 1024x1024",
+    "T_KIT_Grass_BC 2048x2048",
+    "T_ENV_LeafAtlas_BC 2048x2048",
+    "T_KIT_Rock_Limestone_N 1024x1024",
+    "T_KIT_Rock_Limestone_ORM 1024x1024",
+    "T_KIT_Rock_Limestone_BC 2048x2048"
+   ],
+   "texGpuMB": 41.28,
+   "clips": [],
+   "validation": {
+    "pass": true,
+    "fails": [],
+    "loadMs": 574,
+    "frameMs": 22.37,
+    "runtimeMaterials": [
+     "M_ENV_Waterfall_Runtime|ShaderMaterial|2s",
+     "M_ISL_Rainbow_Runtime|ShaderMaterial|2s"
+    ],
+    "validatedAt": "2026-11-20T13:24:27.280Z"
+   }
+  },
+  {
+   "id": "isl_skypiea_far",
+   "devOnly": false,
+   "file": "exports/web/islands/isl_skypiea_far.glb",
+   "sizeMB": 1.04,
+   "profile": "island_far",
+   "budget": {
+    "tris": 40000,
+    "mb": 3,
+    "tex": 2048,
+    "mats": 10,
+    "draws": 14
+   },
+   "budgetFails": [],
+   "tris": 32855,
+   "draws": 7,
+   "materials": 7,
+   "textures": [
+    "T_KIT_Rock_Limestone_N 1024x1024",
+    "T_KIT_Rock_Limestone_ORM 1024x1024",
+    "T_KIT_Rock_Limestone_BC 2048x2048",
+    "T_KIT_Grass_N 1024x1024",
+    "T_KIT_Grass_ORM 1024x1024",
+    "T_KIT_Grass_BC 2048x2048",
+    "T_KIT_Plaster_N 1024x1024",
+    "T_KIT_Plaster_ORM 1024x1024",
+    "T_KIT_Plaster_BC 2048x2048",
+    "T_KIT_Wood_Trim_N 1024x1024",
+    "T_KIT_Wood_Trim_ORM 1024x1024",
+    "T_KIT_Wood_Trim_BC 2048x2048",
+    "T_KIT_RoofTile_N 1024x1024",
+    "T_KIT_RoofTile_ORM 1024x1024",
+    "T_KIT_RoofTile_BC 1024x1024",
+    "T_ENV_LeafAtlas_BC 2048x2048"
+   ],
+   "texGpuMB": 41.28,
+   "clips": [],
+   "validation": {
+    "pass": true,
+    "fails": [],
+    "loadMs": 833,
+    "frameMs": 7.02,
+    "runtimeMaterials": [],
+    "validatedAt": "2026-11-20T13:26:39.663Z"
+   }
+  },
+  {
+   "id": "env_moons",
+   "devOnly": false,
+   "file": "exports/web/environment/env_moons.glb",
+   "sizeMB": 0.33,
+   "profile": "kit",
+   "budget": {
+    "tris": 300000,
+    "mb": 5,
+    "tex": 2048,
+    "mats": 12,
+    "draws": 80
+   },
+   "budgetFails": [],
+   "tris": 18048,
+   "draws": 2,
+   "materials": 1,
+   "textures": [
+    "T_ENV_Moon_BC 2048x1024"
+   ],
+   "texGpuMB": 2.67,
+   "clips": [],
+   "validation": {
+    "pass": true,
+    "fails": [],
+    "loadMs": 217,
+    "frameMs": 6.89,
+    "runtimeMaterials": [
+     "M_ENV_Moon_Runtime|ShaderMaterial|1s"
+    ],
+    "validatedAt": "2026-11-20T12:56:35.676Z"
+   }
+  },
+  {
+   "id": "isl_elbaf",
+   "devOnly": false,
+   "file": "exports/web/islands/isl_elbaf.glb",
+   "sizeMB": 2.72,
+   "profile": "hero_island",
+   "budget": {
+    "tris": 800000,
+    "mb": 18,
+    "tex": 4096,
+    "mats": 14,
+    "draws": 150
+   },
+   "budgetFails": [],
+   "tris": 135478,
+   "draws": 20,
+   "materials": 13,
+   "textures": [
+    "T_KIT_Rock_Mossy_N 1024x1024",
+    "T_KIT_Rock_Mossy_ORM 1024x1024",
+    "T_KIT_Rock_Mossy_BC 2048x2048",
+    "T_KIT_Bark_N 1024x1024",
+    "T_KIT_Bark_ORM 1024x1024",
+    "T_KIT_Bark_BC 2048x2048",
+    "T_KIT_Wood_Mast_ORM 2048x2048",
+    "T_KIT_Wood_Mast_ORM 2048x2048",
+    "T_KIT_Grass_N 1024x1024",
+    "T_KIT_Grass_ORM 1024x1024",
+    "T_KIT_Grass_BC 2048x2048",
+    "T_ENV_LeafAtlas_BC 2048x2048",
+    "T_KIT_Plaster_N 1024x1024",
+    "T_KIT_Plaster_ORM 1024x1024",
+    "T_KIT_Plaster_BC 2048x2048",
+    "T_KIT_Rock_Limestone_N 1024x1024",
+    "T_KIT_Rock_Limestone_ORM 1024x1024",
+    "T_KIT_Rock_Limestone_BC 2048x2048",
+    "T_KIT_Sand_N 1024x1024",
+    "T_KIT_Sand_ORM 1024x1024",
+    "T_KIT_Sand_BC 2048x2048",
+    "T_KIT_Wood_Trim_N 1024x1024",
+    "T_KIT_Wood_Trim_ORM 1024x1024",
+    "T_KIT_Wood_Trim_BC 2048x2048"
+   ],
+   "texGpuMB": 71.92,
+   "clips": [],
+   "validation": {
+    "pass": true,
+    "fails": [],
+    "loadMs": 690,
+    "frameMs": 11.75,
+    "runtimeMaterials": [
+     "M_ENV_Waterfall_Runtime|ShaderMaterial|2s",
+     "M_ENV_WaterfallPool_Runtime|ShaderMaterial|1s",
+     "M_ISL_Lava_Runtime|ShaderMaterial|1s"
+    ],
+    "validatedAt": "2026-11-20T13:44:25.130Z"
+   }
+  },
+  {
+   "id": "isl_elbaf_far",
+   "devOnly": false,
+   "file": "exports/web/islands/isl_elbaf_far.glb",
+   "sizeMB": 1.09,
+   "profile": "island_far",
+   "budget": {
+    "tris": 40000,
+    "mb": 3,
+    "tex": 2048,
+    "mats": 10,
+    "draws": 14
+   },
+   "budgetFails": [],
+   "tris": 37771,
+   "draws": 9,
+   "materials": 9,
+   "textures": [
+    "T_KIT_Rock_Mossy_N 1024x1024",
+    "T_KIT_Rock_Mossy_ORM 1024x1024",
+    "T_KIT_Rock_Mossy_BC 2048x2048",
+    "T_KIT_Grass_N 1024x1024",
+    "T_KIT_Grass_ORM 1024x1024",
+    "T_KIT_Grass_BC 2048x2048",
+    "T_KIT_Sand_N 1024x1024",
+    "T_KIT_Sand_ORM 1024x1024",
+    "T_KIT_Sand_BC 2048x2048",
+    "T_KIT_Rock_Limestone_N 1024x1024",
+    "T_KIT_Rock_Limestone_ORM 1024x1024",
+    "T_KIT_Rock_Limestone_BC 2048x2048",
+    "T_KIT_Plaster_N 1024x1024",
+    "T_KIT_Plaster_ORM 1024x1024",
+    "T_KIT_Plaster_BC 2048x2048",
+    "T_KIT_Bark_N 1024x1024",
+    "T_KIT_Bark_ORM 1024x1024",
+    "T_KIT_Bark_BC 2048x2048",
+    "T_ENV_LeafAtlas_BC 2048x2048"
+   ],
+   "texGpuMB": 53.27,
+   "clips": [],
+   "validation": {
+    "pass": true,
+    "fails": [],
+    "loadMs": 616,
+    "frameMs": 7.93,
+    "runtimeMaterials": [],
+    "validatedAt": "2026-11-20T13:47:22.713Z"
+   }
+  },
+  {
+   "id": "isl_fishman",
+   "devOnly": false,
+   "file": "exports/web/islands/isl_fishman.glb",
+   "sizeMB": 2.1,
+   "profile": "hero_island",
+   "budget": {
+    "tris": 800000,
+    "mb": 18,
+    "tex": 4096,
+    "mats": 14,
+    "draws": 150
+   },
+   "budgetFails": [],
+   "tris": 221234,
+   "draws": 26,
+   "materials": 10,
+   "textures": [
+    "T_KIT_Plaster_N 1024x1024",
+    "T_KIT_Plaster_ORM 1024x1024",
+    "T_KIT_Plaster_BC 2048x2048",
+    "T_KIT_Wood_Mast_ORM 2048x2048",
+    "T_KIT_Wood_Mast_ORM 2048x2048",
+    "T_KIT_Sand_N 1024x1024",
+    "T_KIT_Sand_ORM 1024x1024",
+    "T_KIT_Sand_BC 2048x2048",
+    "T_KIT_Rock_Limestone_N 1024x1024",
+    "T_KIT_Rock_Limestone_ORM 1024x1024",
+    "T_KIT_Rock_Limestone_BC 2048x2048",
+    "T_KIT_Rock_Mossy_N 1024x1024",
+    "T_KIT_Rock_Mossy_ORM 1024x1024",
+    "T_KIT_Rock_Mossy_BC 2048x2048",
+    "T_KIT_RoofTile_N 1024x1024",
+    "T_KIT_RoofTile_ORM 1024x1024",
+    "T_KIT_RoofTile_BC 1024x1024",
+    "T_KIT_Wood_Trim_N 1024x1024",
+    "T_KIT_Wood_Trim_ORM 1024x1024",
+    "T_KIT_Wood_Trim_BC 2048x2048"
+   ],
+   "texGpuMB": 54.6,
+   "clips": [],
+   "validation": {
+    "pass": true,
+    "fails": [],
+    "loadMs": 638,
+    "frameMs": 12.75,
+    "runtimeMaterials": [
+     "M_ENV_Bubble_Runtime|ShaderMaterial|2s",
+     "M_ENV_LightShaft_Runtime|ShaderMaterial|2s"
+    ],
+    "validatedAt": "2026-11-20T13:33:53.758Z"
+   }
+  },
+  {
+   "id": "isl_fishman_far",
+   "devOnly": false,
+   "file": "exports/web/islands/isl_fishman_far.glb",
+   "sizeMB": 0.64,
+   "profile": "island_far",
+   "budget": {
+    "tris": 40000,
+    "mb": 3,
+    "tex": 2048,
+    "mats": 10,
+    "draws": 14
+   },
+   "budgetFails": [],
+   "tris": 34934,
+   "draws": 9,
+   "materials": 9,
+   "textures": [
+    "T_KIT_Sand_N 1024x1024",
+    "T_KIT_Sand_ORM 1024x1024",
+    "T_KIT_Sand_BC 2048x2048",
+    "T_KIT_Rock_Limestone_N 1024x1024",
+    "T_KIT_Rock_Limestone_ORM 1024x1024",
+    "T_KIT_Rock_Limestone_BC 2048x2048",
+    "T_KIT_Plaster_N 1024x1024",
+    "T_KIT_Plaster_ORM 1024x1024",
+    "T_KIT_Plaster_BC 2048x2048",
+    "T_KIT_Wood_Mast_ORM 2048x2048",
+    "T_KIT_Wood_Mast_ORM 2048x2048",
+    "T_KIT_Wood_Trim_N 1024x1024",
+    "T_KIT_Wood_Trim_ORM 1024x1024",
+    "T_KIT_Wood_Trim_BC 2048x2048",
+    "T_KIT_RoofTile_N 1024x1024",
+    "T_KIT_RoofTile_ORM 1024x1024",
+    "T_KIT_RoofTile_BC 1024x1024",
+    "T_KIT_Rock_Mossy_N 1024x1024",
+    "T_KIT_Rock_Mossy_ORM 1024x1024",
+    "T_KIT_Rock_Mossy_BC 2048x2048"
+   ],
+   "texGpuMB": 54.6,
+   "clips": [],
+   "validation": {
+    "pass": true,
+    "fails": [],
+    "loadMs": 617,
+    "frameMs": 7.89,
+    "runtimeMaterials": [
+     "M_ENV_Bubble_Runtime|ShaderMaterial|2s"
+    ],
+    "validatedAt": "2026-11-20T13:36:36.189Z"
+   }
+  },
+  {
+   "id": "prm_parchment",
+   "devOnly": false,
+   "file": "exports/web/parchment/prm_parchment.glb",
+   "sizeMB": 1.12,
+   "profile": "parchment",
+   "budget": {
+    "tris": 80000,
+    "mb": 3,
+    "tex": 2048,
+    "mats": 4,
+    "draws": 10
+   },
+   "budgetFails": [],
+   "tris": 31988,
+   "draws": 10,
+   "materials": 4,
+   "textures": [
+    "T_KIT_Wood_Mast_ORM 2048x2048",
+    "T_KIT_Wood_Mast_ORM 2048x2048",
+    "T_KIT_Wood_Mast_N 1024x1024",
+    "T_KIT_Wood_Mast_BC 2048x2048",
+    "T_KIT_Paper_N 1024x1024",
+    "T_KIT_Paper_ORM 1024x1024",
+    "T_PRM_Paper_BC 2048x2048"
+   ],
+   "texGpuMB": 25.31,
+   "clips": [
+    "PRM_Idle_Flutter 4.0s",
+    "PRM_Unroll 2.5s"
+   ],
+   "validation": {
+    "pass": true,
+    "fails": [],
+    "loadMs": 419,
+    "frameMs": 11.91,
+    "runtimeMaterials": [
+     "M_PRM_Paper_Content|MeshStandardMaterial|2s"
+    ],
+    "validatedAt": "2026-11-20T13:52:13.439Z"
+   }
+  },
+  {
+   "id": "cameras",
+   "devOnly": false,
+   "file": "exports/web/cameras/cameras.glb",
+   "sizeMB": 0.1,
+   "profile": "cameras",
+   "budget": {
+    "tris": 0,
+    "mb": 0.2,
+    "tex": 0,
+    "mats": 0,
+    "draws": 0
+   },
+   "budgetFails": [],
+   "tris": 0,
+   "draws": 0,
+   "materials": 0,
+   "textures": [],
+   "texGpuMB": 0,
+   "clips": [
+    "CAM_01_SkyDescent 12.0s",
+    "CAM_02_CloudReveal 6.0s",
+    "CAM_03_ShipReveal 8.0s",
+    "CAM_05_IslandApproach_1 10.0s",
+    "CAM_05_IslandApproach_2 10.0s",
+    "CAM_05_IslandApproach_3 10.0s",
+    "CAM_05_IslandApproach_4 10.0s",
+    "CAM_05_IslandApproach_5 10.0s",
+    "CAM_06_PresenterIntro_1 8.0s",
+    "CAM_06_PresenterIntro_2 8.0s",
+    "CAM_06_PresenterIntro_3 8.0s",
+    "CAM_06_PresenterIntro_4 8.0s",
+    "CAM_06_PresenterIntro_5 8.0s",
+    "CAM_07_IslandArrival_1 5.0s",
+    "CAM_07_IslandArrival_2 5.0s",
+    "CAM_07_IslandArrival_3 5.0s",
+    "CAM_07_IslandArrival_4 5.0s",
+    "CAM_07_IslandArrival_5 5.0s",
+    "CAM_08_FishmanDive 14.0s",
+    "CAM_09_FinalAscent 14.0s"
+   ],
+   "validation": {
+    "pass": true,
+    "fails": [],
+    "loadMs": 27,
+    "frameMs": 6.88,
+    "runtimeMaterials": [],
+    "validatedAt": "2026-11-20T13:52:30.604Z"
+   }
+  }
+ ]
+}

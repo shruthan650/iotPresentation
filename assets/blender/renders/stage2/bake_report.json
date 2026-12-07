@@ -1,0 +1,31 @@
+{
+  "label": "EXPORT_SHP_Sunny",
+  "total_tris": 198240,
+  "objects": [
+    {
+      "name": "SHP_Sunny_BodyA_LOD0",
+      "tris": 140456
+    },
+    {
+      "name": "SHP_Sunny_BodyB_LOD0",
+      "tris": 51189
+    },
+    {
+      "name": "SHP_Sunny_Glass_LOD0",
+      "tris": 643
+    },
+    {
+      "name": "SHP_Sunny_MainSail_LOD0",
+      "tris": 3840
+    },
+    {
+      "name": "SHP_Sunny_MizzenSail_LOD0",
+      "tris": 1344
+    },
+    {
+      "name": "SHP_Sunny_Flag_LOD0",
+      "tris": 768
+    }
+  ],
+  "problems": []
+}

@@ -1,0 +1,987 @@
+{
+  "label": "ISL_Skypiea",
+  "total_tris": 324944,
+  "objects": [
+    {
+      "name": "ISL_Skypiea_Static_Masonry",
+      "tris": 15734
+    },
+    {
+      "name": "ISL_Skypiea_Static_Grass",
+      "tris": 3592
+    },
+    {
+      "name": "ISL_Skypiea_Underside",
+      "tris": 2400
+    },
+    {
+      "name": "ISL_Skypiea_Static_Plaster",
+      "tris": 29154
+    },
+    {
+      "name": "ISL_Skypiea_House0_000",
+      "tris": 892
+    },
+    {
+      "name": "ISL_Skypiea_House0_001",
+      "tris": 892
+    },
+    {
+      "name": "ISL_Skypiea_House0_002",
+      "tris": 892
+    },
+    {
+      "name": "ISL_Skypiea_House0_003",
+      "tris": 892
+    },
+    {
+      "name": "ISL_Skypiea_House0_004",
+      "tris": 892
+    },
+    {
+      "name": "ISL_Skypiea_House0_005",
+      "tris": 892
+    },
+    {
+      "name": "ISL_Skypiea_House0_006",
+      "tris": 892
+    },
+    {
+      "name": "ISL_Skypiea_House0_007",
+      "tris": 892
+    },
+    {
+      "name": "ISL_Skypiea_House0_008",
+      "tris": 892
+    },
+    {
+      "name": "ISL_Skypiea_House0_009",
+      "tris": 892
+    },
+    {
+      "name": "ISL_Skypiea_House0_010",
+      "tris": 892
+    },
+    {
+      "name": "ISL_Skypiea_House0_011",
+      "tris": 892
+    },
+    {
+      "name": "ISL_Skypiea_House0_012",
+      "tris": 892
+    },
+    {
+      "name": "ISL_Skypiea_House0_013",
+      "tris": 892
+    },
+    {
+      "name": "ISL_Skypiea_House0_014",
+      "tris": 892
+    },
+    {
+      "name": "ISL_Skypiea_House0_015",
+      "tris": 892
+    },
+    {
+      "name": "ISL_Skypiea_House0_016",
+      "tris": 892
+    },
+    {
+      "name": "ISL_Skypiea_House0_017",
+      "tris": 892
+    },
+    {
+      "name": "ISL_Skypiea_House0_018",
+      "tris": 892
+    },
+    {
+      "name": "ISL_Skypiea_House0_019",
+      "tris": 892
+    },
+    {
+      "name": "ISL_Skypiea_House0_020",
+      "tris": 892
+    },
+    {
+      "name": "ISL_Skypiea_House0_021",
+      "tris": 892
+    },
+    {
+      "name": "ISL_Skypiea_House0_022",
+      "tris": 892
+    },
+    {
+      "name": "ISL_Skypiea_House0_023",
+      "tris": 892
+    },
+    {
+      "name": "ISL_Skypiea_House0_024",
+      "tris": 892
+    },
+    {
+      "name": "ISL_Skypiea_House0_025",
+      "tris": 892
+    },
+    {
+      "name": "ISL_Skypiea_House0_026",
+      "tris": 892
+    },
+    {
+      "name": "ISL_Skypiea_House0_027",
+      "tris": 892
+    },
+    {
+      "name": "ISL_Skypiea_House0_028",
+      "tris": 892
+    },
+    {
+      "name": "ISL_Skypiea_House0_029",
+      "tris": 892
+    },
+    {
+      "name": "ISL_Skypiea_House0_030",
+      "tris": 892
+    },
+    {
+      "name": "ISL_Skypiea_House0_031",
+      "tris": 892
+    },
+    {
+      "name": "ISL_Skypiea_House0_032",
+      "tris": 892
+    },
+    {
+      "name": "ISL_Skypiea_House0_033",
+      "tris": 892
+    },
+    {
+      "name": "ISL_Skypiea_House0_034",
+      "tris": 892
+    },
+    {
+      "name": "ISL_Skypiea_House0_035",
+      "tris": 892
+    },
+    {
+      "name": "ISL_Skypiea_House1_000",
+      "tris": 928
+    },
+    {
+      "name": "ISL_Skypiea_House1_001",
+      "tris": 928
+    },
+    {
+      "name": "ISL_Skypiea_House1_002",
+      "tris": 928
+    },
+    {
+      "name": "ISL_Skypiea_House1_003",
+      "tris": 928
+    },
+    {
+      "name": "ISL_Skypiea_House1_004",
+      "tris": 928
+    },
+    {
+      "name": "ISL_Skypiea_House1_005",
+      "tris": 928
+    },
+    {
+      "name": "ISL_Skypiea_House1_006",
+      "tris": 928
+    },
+    {
+      "name": "ISL_Skypiea_House1_007",
+      "tris": 928
+    },
+    {
+      "name": "ISL_Skypiea_House1_008",
+      "tris": 928
+    },
+    {
+      "name": "ISL_Skypiea_House1_009",
+      "tris": 928
+    },
+    {
+      "name": "ISL_Skypiea_House1_010",
+      "tris": 928
+    },
+    {
+      "name": "ISL_Skypiea_House1_011",
+      "tris": 928
+    },
+    {
+      "name": "ISL_Skypiea_House1_012",
+      "tris": 928
+    },
+    {
+      "name": "ISL_Skypiea_House1_013",
+      "tris": 928
+    },
+    {
+      "name": "ISL_Skypiea_House1_014",
+      "tris": 928
+    },
+    {
+      "name": "ISL_Skypiea_House1_015",
+      "tris": 928
+    },
+    {
+      "name": "ISL_Skypiea_House1_016",
+      "tris": 928
+    },
+    {
+      "name": "ISL_Skypiea_House1_017",
+      "tris": 928
+    },
+    {
+      "name": "ISL_Skypiea_House1_018",
+      "tris": 928
+    },
+    {
+      "name": "ISL_Skypiea_House1_019",
+      "tris": 928
+    },
+    {
+      "name": "ISL_Skypiea_House1_020",
+      "tris": 928
+    },
+    {
+      "name": "ISL_Skypiea_House1_021",
+      "tris": 928
+    },
+    {
+      "name": "ISL_Skypiea_House1_022",
+      "tris": 928
+    },
+    {
+      "name": "ISL_Skypiea_House1_023",
+      "tris": 928
+    },
+    {
+      "name": "ISL_Skypiea_House1_024",
+      "tris": 928
+    },
+    {
+      "name": "ISL_Skypiea_House1_025",
+      "tris": 928
+    },
+    {
+      "name": "ISL_Skypiea_House1_026",
+      "tris": 928
+    },
+    {
+      "name": "ISL_Skypiea_House1_027",
+      "tris": 928
+    },
+    {
+      "name": "ISL_Skypiea_House1_028",
+      "tris": 928
+    },
+    {
+      "name": "ISL_Skypiea_House1_029",
+      "tris": 928
+    },
+    {
+      "name": "ISL_Skypiea_House1_030",
+      "tris": 928
+    },
+    {
+      "name": "ISL_Skypiea_House1_031",
+      "tris": 928
+    },
+    {
+      "name": "ISL_Skypiea_House1_032",
+      "tris": 928
+    },
+    {
+      "name": "ISL_Skypiea_House1_033",
+      "tris": 928
+    },
+    {
+      "name": "ISL_Skypiea_House1_034",
+      "tris": 928
+    },
+    {
+      "name": "ISL_Skypiea_House1_035",
+      "tris": 928
+    },
+    {
+      "name": "ISL_Skypiea_House1_036",
+      "tris": 928
+    },
+    {
+      "name": "ISL_Skypiea_House1_037",
+      "tris": 928
+    },
+    {
+      "name": "ISL_Skypiea_House1_038",
+      "tris": 928
+    },
+    {
+      "name": "ISL_Skypiea_House1_039",
+      "tris": 928
+    },
+    {
+      "name": "ISL_Skypiea_House1_040",
+      "tris": 928
+    },
+    {
+      "name": "ISL_Skypiea_House1_041",
+      "tris": 928
+    },
+    {
+      "name": "ISL_Skypiea_House1_042",
+      "tris": 928
+    },
+    {
+      "name": "ISL_Skypiea_House1_043",
+      "tris": 928
+    },
+    {
+      "name": "ISL_Skypiea_House1_044",
+      "tris": 928
+    },
+    {
+      "name": "ISL_Skypiea_House1_045",
+      "tris": 928
+    },
+    {
+      "name": "ISL_Skypiea_House1_046",
+      "tris": 928
+    },
+    {
+      "name": "ISL_Skypiea_House1_047",
+      "tris": 928
+    },
+    {
+      "name": "ISL_Skypiea_House2_000",
+      "tris": 892
+    },
+    {
+      "name": "ISL_Skypiea_House2_001",
+      "tris": 892
+    },
+    {
+      "name": "ISL_Skypiea_House2_002",
+      "tris": 892
+    },
+    {
+      "name": "ISL_Skypiea_House2_003",
+      "tris": 892
+    },
+    {
+      "name": "ISL_Skypiea_House2_004",
+      "tris": 892
+    },
+    {
+      "name": "ISL_Skypiea_House2_005",
+      "tris": 892
+    },
+    {
+      "name": "ISL_Skypiea_House2_006",
+      "tris": 892
+    },
+    {
+      "name": "ISL_Skypiea_House2_007",
+      "tris": 892
+    },
+    {
+      "name": "ISL_Skypiea_House2_008",
+      "tris": 892
+    },
+    {
+      "name": "ISL_Skypiea_House2_009",
+      "tris": 892
+    },
+    {
+      "name": "ISL_Skypiea_House2_010",
+      "tris": 892
+    },
+    {
+      "name": "ISL_Skypiea_House2_011",
+      "tris": 892
+    },
+    {
+      "name": "ISL_Skypiea_House2_012",
+      "tris": 892
+    },
+    {
+      "name": "ISL_Skypiea_House2_013",
+      "tris": 892
+    },
+    {
+      "name": "ISL_Skypiea_House2_014",
+      "tris": 892
+    },
+    {
+      "name": "ISL_Skypiea_House2_015",
+      "tris": 892
+    },
+    {
+      "name": "ISL_Skypiea_House2_016",
+      "tris": 892
+    },
+    {
+      "name": "ISL_Skypiea_House2_017",
+      "tris": 892
+    },
+    {
+      "name": "ISL_Skypiea_House2_018",
+      "tris": 892
+    },
+    {
+      "name": "ISL_Skypiea_House2_019",
+      "tris": 892
+    },
+    {
+      "name": "ISL_Skypiea_House2_020",
+      "tris": 892
+    },
+    {
+      "name": "ISL_Skypiea_House2_021",
+      "tris": 892
+    },
+    {
+      "name": "ISL_Skypiea_House2_022",
+      "tris": 892
+    },
+    {
+      "name": "ISL_Skypiea_House2_023",
+      "tris": 892
+    },
+    {
+      "name": "ISL_Skypiea_House2_024",
+      "tris": 892
+    },
+    {
+      "name": "ISL_Skypiea_House2_025",
+      "tris": 892
+    },
+    {
+      "name": "ISL_Skypiea_House2_026",
+      "tris": 892
+    },
+    {
+      "name": "ISL_Skypiea_House2_027",
+      "tris": 892
+    },
+    {
+      "name": "ISL_Skypiea_House2_028",
+      "tris": 892
+    },
+    {
+      "name": "ISL_Skypiea_House2_029",
+      "tris": 892
+    },
+    {
+      "name": "ISL_Skypiea_House2_030",
+      "tris": 892
+    },
+    {
+      "name": "ISL_Skypiea_House2_031",
+      "tris": 892
+    },
+    {
+      "name": "ISL_Skypiea_House3_000",
+      "tris": 892
+    },
+    {
+      "name": "ISL_Skypiea_House3_001",
+      "tris": 892
+    },
+    {
+      "name": "ISL_Skypiea_House3_002",
+      "tris": 892
+    },
+    {
+      "name": "ISL_Skypiea_House3_003",
+      "tris": 892
+    },
+    {
+      "name": "ISL_Skypiea_House3_004",
+      "tris": 892
+    },
+    {
+      "name": "ISL_Skypiea_House3_005",
+      "tris": 892
+    },
+    {
+      "name": "ISL_Skypiea_House3_006",
+      "tris": 892
+    },
+    {
+      "name": "ISL_Skypiea_House3_007",
+      "tris": 892
+    },
+    {
+      "name": "ISL_Skypiea_House3_008",
+      "tris": 892
+    },
+    {
+      "name": "ISL_Skypiea_House3_009",
+      "tris": 892
+    },
+    {
+      "name": "ISL_Skypiea_House3_010",
+      "tris": 892
+    },
+    {
+      "name": "ISL_Skypiea_House3_011",
+      "tris": 892
+    },
+    {
+      "name": "ISL_Skypiea_House3_012",
+      "tris": 892
+    },
+    {
+      "name": "ISL_Skypiea_House3_013",
+      "tris": 892
+    },
+    {
+      "name": "ISL_Skypiea_House3_014",
+      "tris": 892
+    },
+    {
+      "name": "ISL_Skypiea_House3_015",
+      "tris": 892
+    },
+    {
+      "name": "ISL_Skypiea_House3_016",
+      "tris": 892
+    },
+    {
+      "name": "ISL_Skypiea_House3_017",
+      "tris": 892
+    },
+    {
+      "name": "ISL_Skypiea_House3_018",
+      "tris": 892
+    },
+    {
+      "name": "ISL_Skypiea_House3_019",
+      "tris": 892
+    },
+    {
+      "name": "ISL_Skypiea_House3_020",
+      "tris": 892
+    },
+    {
+      "name": "ISL_Skypiea_House3_021",
+      "tris": 892
+    },
+    {
+      "name": "ISL_Skypiea_House3_022",
+      "tris": 892
+    },
+    {
+      "name": "ISL_Skypiea_House3_023",
+      "tris": 892
+    },
+    {
+      "name": "ISL_Skypiea_House3_024",
+      "tris": 892
+    },
+    {
+      "name": "ISL_Skypiea_House3_025",
+      "tris": 892
+    },
+    {
+      "name": "ISL_Skypiea_House3_026",
+      "tris": 892
+    },
+    {
+      "name": "ISL_Skypiea_House3_027",
+      "tris": 892
+    },
+    {
+      "name": "ISL_Skypiea_House3_028",
+      "tris": 892
+    },
+    {
+      "name": "ISL_Skypiea_House3_029",
+      "tris": 892
+    },
+    {
+      "name": "ISL_Skypiea_House3_030",
+      "tris": 892
+    },
+    {
+      "name": "ISL_Skypiea_House3_031",
+      "tris": 892
+    },
+    {
+      "name": "ISL_Skypiea_House3_032",
+      "tris": 892
+    },
+    {
+      "name": "ISL_Skypiea_House3_033",
+      "tris": 892
+    },
+    {
+      "name": "ISL_Skypiea_House3_034",
+      "tris": 892
+    },
+    {
+      "name": "ISL_Skypiea_House4_000",
+      "tris": 868
+    },
+    {
+      "name": "ISL_Skypiea_House4_001",
+      "tris": 868
+    },
+    {
+      "name": "ISL_Skypiea_House4_002",
+      "tris": 868
+    },
+    {
+      "name": "ISL_Skypiea_House4_003",
+      "tris": 868
+    },
+    {
+      "name": "ISL_Skypiea_House4_004",
+      "tris": 868
+    },
+    {
+      "name": "ISL_Skypiea_House4_005",
+      "tris": 868
+    },
+    {
+      "name": "ISL_Skypiea_House4_006",
+      "tris": 868
+    },
+    {
+      "name": "ISL_Skypiea_House4_007",
+      "tris": 868
+    },
+    {
+      "name": "ISL_Skypiea_House4_008",
+      "tris": 868
+    },
+    {
+      "name": "ISL_Skypiea_House4_009",
+      "tris": 868
+    },
+    {
+      "name": "ISL_Skypiea_House4_010",
+      "tris": 868
+    },
+    {
+      "name": "ISL_Skypiea_House4_011",
+      "tris": 868
+    },
+    {
+      "name": "ISL_Skypiea_House4_012",
+      "tris": 868
+    },
+    {
+      "name": "ISL_Skypiea_House4_013",
+      "tris": 868
+    },
+    {
+      "name": "ISL_Skypiea_House4_014",
+      "tris": 868
+    },
+    {
+      "name": "ISL_Skypiea_House4_015",
+      "tris": 868
+    },
+    {
+      "name": "ISL_Skypiea_House4_016",
+      "tris": 868
+    },
+    {
+      "name": "ISL_Skypiea_House4_017",
+      "tris": 868
+    },
+    {
+      "name": "ISL_Skypiea_House4_018",
+      "tris": 868
+    },
+    {
+      "name": "ISL_Skypiea_House4_019",
+      "tris": 868
+    },
+    {
+      "name": "ISL_Skypiea_House4_020",
+      "tris": 868
+    },
+    {
+      "name": "ISL_Skypiea_House4_021",
+      "tris": 868
+    },
+    {
+      "name": "ISL_Skypiea_House4_022",
+      "tris": 868
+    },
+    {
+      "name": "ISL_Skypiea_House4_023",
+      "tris": 868
+    },
+    {
+      "name": "ISL_Skypiea_House4_024",
+      "tris": 868
+    },
+    {
+      "name": "ISL_Skypiea_House4_025",
+      "tris": 868
+    },
+    {
+      "name": "ISL_Skypiea_House4_026",
+      "tris": 868
+    },
+    {
+      "name": "ISL_Skypiea_House4_027",
+      "tris": 868
+    },
+    {
+      "name": "ISL_Skypiea_House4_028",
+      "tris": 868
+    },
+    {
+      "name": "ISL_Skypiea_House4_029",
+      "tris": 868
+    },
+    {
+      "name": "ISL_Skypiea_House4_030",
+      "tris": 868
+    },
+    {
+      "name": "ISL_Skypiea_House4_031",
+      "tris": 868
+    },
+    {
+      "name": "ISL_Skypiea_House4_032",
+      "tris": 868
+    },
+    {
+      "name": "ISL_Skypiea_House4_033",
+      "tris": 868
+    },
+    {
+      "name": "ISL_Skypiea_House4_034",
+      "tris": 868
+    },
+    {
+      "name": "ISL_Skypiea_House4_035",
+      "tris": 868
+    },
+    {
+      "name": "ISL_Skypiea_House5_000",
+      "tris": 892
+    },
+    {
+      "name": "ISL_Skypiea_House5_001",
+      "tris": 892
+    },
+    {
+      "name": "ISL_Skypiea_House5_002",
+      "tris": 892
+    },
+    {
+      "name": "ISL_Skypiea_House5_003",
+      "tris": 892
+    },
+    {
+      "name": "ISL_Skypiea_House5_004",
+      "tris": 892
+    },
+    {
+      "name": "ISL_Skypiea_House5_005",
+      "tris": 892
+    },
+    {
+      "name": "ISL_Skypiea_House5_006",
+      "tris": 892
+    },
+    {
+      "name": "ISL_Skypiea_House5_007",
+      "tris": 892
+    },
+    {
+      "name": "ISL_Skypiea_House5_008",
+      "tris": 892
+    },
+    {
+      "name": "ISL_Skypiea_House5_009",
+      "tris": 892
+    },
+    {
+      "name": "ISL_Skypiea_House5_010",
+      "tris": 892
+    },
+    {
+      "name": "ISL_Skypiea_House5_011",
+      "tris": 892
+    },
+    {
+      "name": "ISL_Skypiea_House5_012",
+      "tris": 892
+    },
+    {
+      "name": "ISL_Skypiea_House5_013",
+      "tris": 892
+    },
+    {
+      "name": "ISL_Skypiea_House5_014",
+      "tris": 892
+    },
+    {
+      "name": "ISL_Skypiea_House5_015",
+      "tris": 892
+    },
+    {
+      "name": "ISL_Skypiea_House5_016",
+      "tris": 892
+    },
+    {
+      "name": "ISL_Skypiea_House5_017",
+      "tris": 892
+    },
+    {
+      "name": "ISL_Skypiea_House5_018",
+      "tris": 892
+    },
+    {
+      "name": "ISL_Skypiea_House5_019",
+      "tris": 892
+    },
+    {
+      "name": "ISL_Skypiea_House5_020",
+      "tris": 892
+    },
+    {
+      "name": "ISL_Skypiea_House5_021",
+      "tris": 892
+    },
+    {
+      "name": "ISL_Skypiea_House5_022",
+      "tris": 892
+    },
+    {
+      "name": "ISL_Skypiea_House5_023",
+      "tris": 892
+    },
+    {
+      "name": "ISL_Skypiea_House5_024",
+      "tris": 892
+    },
+    {
+      "name": "ISL_Skypiea_House5_025",
+      "tris": 892
+    },
+    {
+      "name": "ISL_Skypiea_House5_026",
+      "tris": 892
+    },
+    {
+      "name": "ISL_Skypiea_House5_027",
+      "tris": 892
+    },
+    {
+      "name": "ISL_Skypiea_House5_028",
+      "tris": 892
+    },
+    {
+      "name": "ISL_Skypiea_House5_029",
+      "tris": 892
+    },
+    {
+      "name": "ISL_Skypiea_House5_030",
+      "tris": 892
+    },
+    {
+      "name": "ISL_Skypiea_House5_031",
+      "tris": 892
+    },
+    {
+      "name": "ISL_Skypiea_House5_032",
+      "tris": 892
+    },
+    {
+      "name": "ISL_Skypiea_House5_033",
+      "tris": 892
+    },
+    {
+      "name": "ISL_Skypiea_House5_034",
+      "tris": 892
+    },
+    {
+      "name": "ISL_Skypiea_House5_035",
+      "tris": 892
+    },
+    {
+      "name": "ISL_Skypiea_House5_036",
+      "tris": 892
+    },
+    {
+      "name": "ISL_Skypiea_House5_037",
+      "tris": 892
+    },
+    {
+      "name": "ISL_Skypiea_House5_038",
+      "tris": 892
+    },
+    {
+      "name": "ISL_Skypiea_House5_039",
+      "tris": 892
+    },
+    {
+      "name": "ISL_Skypiea_House5_040",
+      "tris": 892
+    },
+    {
+      "name": "ISL_Skypiea_House5_041",
+      "tris": 892
+    },
+    {
+      "name": "ISL_Skypiea_House5_042",
+      "tris": 892
+    },
+    {
+      "name": "ISL_Skypiea_Static_SkypieaWhaleEye",
+      "tris": 200
+    },
+    {
+      "name": "ISL_Skypiea_Static_Leaves",
+      "tris": 11230
+    },
+    {
+      "name": "ISL_Skypiea_Static_WoodTrim",
+      "tris": 12960
+    },
+    {
+      "name": "ISL_Skypiea_RuinFall_0",
+      "tris": 360
+    },
+    {
+      "name": "ISL_Skypiea_RuinFall_2",
+      "tris": 360
+    },
+    {
+      "name": "ISL_Skypiea_RuinFall_3",
+      "tris": 360
+    },
+    {
+      "name": "ISL_Skypiea_EdgeFall_0",
+      "tris": 360
+    },
+    {
+      "name": "ISL_Skypiea_EdgeFall_1",
+      "tris": 360
+    },
+    {
+      "name": "ISL_Skypiea_EdgeFall_2",
+      "tris": 360
+    },
+    {
+      "name": "ISL_Skypiea_CloudSea",
+      "tris": 40482
+    },
+    {
+      "name": "ISL_Skypiea_Rainbow",
+      "tris": 1008
+    }
+  ],
+  "problems": []
+}

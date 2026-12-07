@@ -1,0 +1,3251 @@
+{
+  "label": "ISL_Wano",
+  "total_tris": 397052,
+  "objects": [
+    {
+      "name": "ISL_Wano_Static_RockMossy",
+      "tris": 12058
+    },
+    {
+      "name": "ISL_Wano_Town",
+      "tris": 898
+    },
+    {
+      "name": "ISL_Wano_Static_Gold",
+      "tris": 16796
+    },
+    {
+      "name": "ISL_Wano_Static_WoodTrim",
+      "tris": 31336
+    },
+    {
+      "name": "ISL_Wano_Stud_000",
+      "tris": 122
+    },
+    {
+      "name": "ISL_Wano_Stud_001",
+      "tris": 122
+    },
+    {
+      "name": "ISL_Wano_Stud_002",
+      "tris": 122
+    },
+    {
+      "name": "ISL_Wano_Stud_003",
+      "tris": 122
+    },
+    {
+      "name": "ISL_Wano_Stud_004",
+      "tris": 122
+    },
+    {
+      "name": "ISL_Wano_Stud_005",
+      "tris": 122
+    },
+    {
+      "name": "ISL_Wano_Stud_006",
+      "tris": 122
+    },
+    {
+      "name": "ISL_Wano_Stud_007",
+      "tris": 122
+    },
+    {
+      "name": "ISL_Wano_Stud_008",
+      "tris": 122
+    },
+    {
+      "name": "ISL_Wano_Stud_009",
+      "tris": 122
+    },
+    {
+      "name": "ISL_Wano_Stud_010",
+      "tris": 122
+    },
+    {
+      "name": "ISL_Wano_Stud_011",
+      "tris": 122
+    },
+    {
+      "name": "ISL_Wano_Stud_012",
+      "tris": 122
+    },
+    {
+      "name": "ISL_Wano_Stud_013",
+      "tris": 122
+    },
+    {
+      "name": "ISL_Wano_Stud_014",
+      "tris": 122
+    },
+    {
+      "name": "ISL_Wano_Stud_015",
+      "tris": 122
+    },
+    {
+      "name": "ISL_Wano_Stud_016",
+      "tris": 122
+    },
+    {
+      "name": "ISL_Wano_Stud_017",
+      "tris": 122
+    },
+    {
+      "name": "ISL_Wano_Stud_018",
+      "tris": 122
+    },
+    {
+      "name": "ISL_Wano_Stud_019",
+      "tris": 122
+    },
+    {
+      "name": "ISL_Wano_Stud_020",
+      "tris": 122
+    },
+    {
+      "name": "ISL_Wano_Stud_021",
+      "tris": 122
+    },
+    {
+      "name": "ISL_Wano_Stud_022",
+      "tris": 122
+    },
+    {
+      "name": "ISL_Wano_Stud_023",
+      "tris": 122
+    },
+    {
+      "name": "ISL_Wano_CastleFall_0",
+      "tris": 720
+    },
+    {
+      "name": "ISL_Wano_CastlePool_0",
+      "tris": 40
+    },
+    {
+      "name": "ISL_Wano_CastleFall_1",
+      "tris": 720
+    },
+    {
+      "name": "ISL_Wano_CastlePool_1",
+      "tris": 40
+    },
+    {
+      "name": "ISL_Wano_CastleFall_2",
+      "tris": 720
+    },
+    {
+      "name": "ISL_Wano_CastlePool_2",
+      "tris": 40
+    },
+    {
+      "name": "ISL_Wano_CastleFall_3",
+      "tris": 720
+    },
+    {
+      "name": "ISL_Wano_CastlePool_3",
+      "tris": 40
+    },
+    {
+      "name": "ISL_Wano_RailPost_000",
+      "tris": 12
+    },
+    {
+      "name": "ISL_Wano_RailPost_001",
+      "tris": 12
+    },
+    {
+      "name": "ISL_Wano_RailPost_002",
+      "tris": 12
+    },
+    {
+      "name": "ISL_Wano_RailPost_003",
+      "tris": 12
+    },
+    {
+      "name": "ISL_Wano_RailPost_004",
+      "tris": 12
+    },
+    {
+      "name": "ISL_Wano_RailPost_005",
+      "tris": 12
+    },
+    {
+      "name": "ISL_Wano_RailPost_006",
+      "tris": 12
+    },
+    {
+      "name": "ISL_Wano_RailPost_007",
+      "tris": 12
+    },
+    {
+      "name": "ISL_Wano_RailPost_008",
+      "tris": 12
+    },
+    {
+      "name": "ISL_Wano_RailPost_009",
+      "tris": 12
+    },
+    {
+      "name": "ISL_Wano_RailPost_010",
+      "tris": 12
+    },
+    {
+      "name": "ISL_Wano_RailPost_011",
+      "tris": 12
+    },
+    {
+      "name": "ISL_Wano_RailPost_012",
+      "tris": 12
+    },
+    {
+      "name": "ISL_Wano_RailPost_013",
+      "tris": 12
+    },
+    {
+      "name": "ISL_Wano_RailPost_014",
+      "tris": 12
+    },
+    {
+      "name": "ISL_Wano_RailPost_015",
+      "tris": 12
+    },
+    {
+      "name": "ISL_Wano_RailPost_016",
+      "tris": 12
+    },
+    {
+      "name": "ISL_Wano_RailPost_017",
+      "tris": 12
+    },
+    {
+      "name": "ISL_Wano_RailPost_018",
+      "tris": 12
+    },
+    {
+      "name": "ISL_Wano_RailPost_019",
+      "tris": 12
+    },
+    {
+      "name": "ISL_Wano_RailPost_020",
+      "tris": 12
+    },
+    {
+      "name": "ISL_Wano_RailPost_021",
+      "tris": 12
+    },
+    {
+      "name": "ISL_Wano_RailPost_022",
+      "tris": 12
+    },
+    {
+      "name": "ISL_Wano_RailPost_023",
+      "tris": 12
+    },
+    {
+      "name": "ISL_Wano_RailPost_024",
+      "tris": 12
+    },
+    {
+      "name": "ISL_Wano_RailPost_025",
+      "tris": 12
+    },
+    {
+      "name": "ISL_Wano_RailPost_026",
+      "tris": 12
+    },
+    {
+      "name": "ISL_Wano_RailPost_027",
+      "tris": 12
+    },
+    {
+      "name": "ISL_Wano_RailPost_028",
+      "tris": 12
+    },
+    {
+      "name": "ISL_Wano_RailPost_029",
+      "tris": 12
+    },
+    {
+      "name": "ISL_Wano_RailPost_030",
+      "tris": 12
+    },
+    {
+      "name": "ISL_Wano_RailPost_031",
+      "tris": 12
+    },
+    {
+      "name": "ISL_Wano_RailPost_032",
+      "tris": 12
+    },
+    {
+      "name": "ISL_Wano_RailPost_033",
+      "tris": 12
+    },
+    {
+      "name": "ISL_Wano_RailPost_034",
+      "tris": 12
+    },
+    {
+      "name": "ISL_Wano_RailPost_035",
+      "tris": 12
+    },
+    {
+      "name": "ISL_Wano_RailPost_036",
+      "tris": 12
+    },
+    {
+      "name": "ISL_Wano_RailPost_037",
+      "tris": 12
+    },
+    {
+      "name": "ISL_Wano_RailPost_038",
+      "tris": 12
+    },
+    {
+      "name": "ISL_Wano_RailPost_039",
+      "tris": 12
+    },
+    {
+      "name": "ISL_Wano_RailPost_040",
+      "tris": 12
+    },
+    {
+      "name": "ISL_Wano_RailPost_041",
+      "tris": 12
+    },
+    {
+      "name": "ISL_Wano_RailPost_042",
+      "tris": 12
+    },
+    {
+      "name": "ISL_Wano_RailPost_043",
+      "tris": 12
+    },
+    {
+      "name": "ISL_Wano_RailPost_044",
+      "tris": 12
+    },
+    {
+      "name": "ISL_Wano_RailPost_045",
+      "tris": 12
+    },
+    {
+      "name": "ISL_Wano_RailPost_046",
+      "tris": 12
+    },
+    {
+      "name": "ISL_Wano_RailPost_047",
+      "tris": 12
+    },
+    {
+      "name": "ISL_Wano_RailPost_048",
+      "tris": 12
+    },
+    {
+      "name": "ISL_Wano_RailPost_049",
+      "tris": 12
+    },
+    {
+      "name": "ISL_Wano_RailPost_050",
+      "tris": 12
+    },
+    {
+      "name": "ISL_Wano_RailPost_051",
+      "tris": 12
+    },
+    {
+      "name": "ISL_Wano_RailPost_052",
+      "tris": 12
+    },
+    {
+      "name": "ISL_Wano_RailPost_053",
+      "tris": 12
+    },
+    {
+      "name": "ISL_Wano_RailPost_054",
+      "tris": 12
+    },
+    {
+      "name": "ISL_Wano_RailPost_055",
+      "tris": 12
+    },
+    {
+      "name": "ISL_Wano_RailPost_056",
+      "tris": 12
+    },
+    {
+      "name": "ISL_Wano_RailPost_057",
+      "tris": 12
+    },
+    {
+      "name": "ISL_Wano_RailPost_058",
+      "tris": 12
+    },
+    {
+      "name": "ISL_Wano_RailPost_059",
+      "tris": 12
+    },
+    {
+      "name": "ISL_Wano_RailPost_060",
+      "tris": 12
+    },
+    {
+      "name": "ISL_Wano_RailPost_061",
+      "tris": 12
+    },
+    {
+      "name": "ISL_Wano_Static_Plaster",
+      "tris": 11548
+    },
+    {
+      "name": "ISL_Wano_Static_RoofTile",
+      "tris": 31488
+    },
+    {
+      "name": "ISL_Wano_KeepWindow_000",
+      "tris": 12
+    },
+    {
+      "name": "ISL_Wano_KeepWindow_001",
+      "tris": 12
+    },
+    {
+      "name": "ISL_Wano_KeepWindow_002",
+      "tris": 12
+    },
+    {
+      "name": "ISL_Wano_KeepWindow_003",
+      "tris": 12
+    },
+    {
+      "name": "ISL_Wano_KeepWindow_004",
+      "tris": 12
+    },
+    {
+      "name": "ISL_Wano_KeepWindow_005",
+      "tris": 12
+    },
+    {
+      "name": "ISL_Wano_KeepWindow_006",
+      "tris": 12
+    },
+    {
+      "name": "ISL_Wano_KeepWindow_007",
+      "tris": 12
+    },
+    {
+      "name": "ISL_Wano_KeepWindow_008",
+      "tris": 12
+    },
+    {
+      "name": "ISL_Wano_KeepWindow_009",
+      "tris": 12
+    },
+    {
+      "name": "ISL_Wano_KeepWindow_010",
+      "tris": 12
+    },
+    {
+      "name": "ISL_Wano_KeepWindow_011",
+      "tris": 12
+    },
+    {
+      "name": "ISL_Wano_KeepWindow_012",
+      "tris": 12
+    },
+    {
+      "name": "ISL_Wano_KeepWindow_013",
+      "tris": 12
+    },
+    {
+      "name": "ISL_Wano_KeepWindow_014",
+      "tris": 12
+    },
+    {
+      "name": "ISL_Wano_KeepWindow_015",
+      "tris": 12
+    },
+    {
+      "name": "ISL_Wano_KeepWindow_016",
+      "tris": 12
+    },
+    {
+      "name": "ISL_Wano_KeepWindow_017",
+      "tris": 12
+    },
+    {
+      "name": "ISL_Wano_KeepWindow_018",
+      "tris": 12
+    },
+    {
+      "name": "ISL_Wano_KeepWindow_019",
+      "tris": 12
+    },
+    {
+      "name": "ISL_Wano_KeepWindow_020",
+      "tris": 12
+    },
+    {
+      "name": "ISL_Wano_KeepWindow_021",
+      "tris": 12
+    },
+    {
+      "name": "ISL_Wano_KeepWindow_022",
+      "tris": 12
+    },
+    {
+      "name": "ISL_Wano_KeepWindow_023",
+      "tris": 12
+    },
+    {
+      "name": "ISL_Wano_KeepWindow_024",
+      "tris": 12
+    },
+    {
+      "name": "ISL_Wano_KeepWindow_025",
+      "tris": 12
+    },
+    {
+      "name": "ISL_Wano_KeepWindow_026",
+      "tris": 12
+    },
+    {
+      "name": "ISL_Wano_KeepWindow_027",
+      "tris": 12
+    },
+    {
+      "name": "ISL_Wano_KeepWindow_028",
+      "tris": 12
+    },
+    {
+      "name": "ISL_Wano_KeepWindow_029",
+      "tris": 12
+    },
+    {
+      "name": "ISL_Wano_KeepWindow_030",
+      "tris": 12
+    },
+    {
+      "name": "ISL_Wano_KeepWindow_031",
+      "tris": 12
+    },
+    {
+      "name": "ISL_Wano_KeepWindow_032",
+      "tris": 12
+    },
+    {
+      "name": "ISL_Wano_KeepWindow_033",
+      "tris": 12
+    },
+    {
+      "name": "ISL_Wano_KeepWindow_034",
+      "tris": 12
+    },
+    {
+      "name": "ISL_Wano_KeepWindow_035",
+      "tris": 12
+    },
+    {
+      "name": "ISL_Wano_KeepWindow_036",
+      "tris": 12
+    },
+    {
+      "name": "ISL_Wano_KeepWindow_037",
+      "tris": 12
+    },
+    {
+      "name": "ISL_Wano_KeepWindow_038",
+      "tris": 12
+    },
+    {
+      "name": "ISL_Wano_KeepWindow_039",
+      "tris": 12
+    },
+    {
+      "name": "ISL_Wano_KeepWindow_040",
+      "tris": 12
+    },
+    {
+      "name": "ISL_Wano_KeepWindow_041",
+      "tris": 12
+    },
+    {
+      "name": "ISL_Wano_KeepWindow_042",
+      "tris": 12
+    },
+    {
+      "name": "ISL_Wano_KeepWindow_043",
+      "tris": 12
+    },
+    {
+      "name": "ISL_Wano_KeepWindow_044",
+      "tris": 12
+    },
+    {
+      "name": "ISL_Wano_KeepWindow_045",
+      "tris": 12
+    },
+    {
+      "name": "ISL_Wano_KeepWindow_046",
+      "tris": 12
+    },
+    {
+      "name": "ISL_Wano_KeepWindow_047",
+      "tris": 12
+    },
+    {
+      "name": "ISL_Wano_Static_Bark",
+      "tris": 4520
+    },
+    {
+      "name": "ISL_Wano_Static_Leaves",
+      "tris": 5930
+    },
+    {
+      "name": "ISL_Wano_Pile_000",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_001",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_002",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_003",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_004",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_005",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_006",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_007",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_008",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_009",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_010",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_011",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_012",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_013",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_014",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_015",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_016",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_017",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_018",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_019",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_020",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_021",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_022",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_023",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_024",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_025",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_026",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_027",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_028",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_029",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_030",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_031",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_032",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_033",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_034",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_035",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_036",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_037",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_038",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_039",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_040",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_041",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_042",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_043",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_044",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_045",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_046",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_047",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_048",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_049",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_050",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_051",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_052",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_053",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_054",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_055",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_056",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_057",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_058",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_059",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_060",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_061",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_062",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_063",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_064",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_065",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_066",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_067",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_068",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_069",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_070",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_071",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_072",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_073",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_074",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_075",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_076",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_077",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_078",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_079",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_080",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_081",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_082",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_083",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_084",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_085",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_086",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_087",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_088",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_089",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_090",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_091",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_092",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_093",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_094",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_095",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_096",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_097",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_098",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_099",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_100",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_101",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_102",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_103",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_104",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_105",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_106",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_107",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_108",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_109",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_110",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_111",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_112",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_113",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_114",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_115",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_116",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_117",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_118",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_119",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_120",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_121",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_122",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_123",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_124",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_125",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_126",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_127",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_128",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_129",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_130",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_131",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_132",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_133",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_134",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_135",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_136",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_137",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_138",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_139",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_140",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_141",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_142",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_143",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_144",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_145",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_146",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_147",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_148",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_149",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_150",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_151",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_152",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_153",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_154",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_155",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_156",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_157",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_158",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_159",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_160",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_161",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_162",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_163",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_164",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_165",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_166",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_167",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_168",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_169",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_170",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_171",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_172",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_173",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_174",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_175",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_176",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_177",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_178",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_179",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_180",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_181",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_182",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_183",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_184",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_185",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_186",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_187",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_188",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_189",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_190",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_191",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_192",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_193",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_194",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_195",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_196",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_197",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_198",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_199",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_200",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_201",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_202",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_203",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_204",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_205",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_206",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_207",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_208",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_209",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_210",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_211",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_212",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_213",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_214",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_215",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_216",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_217",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_218",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_219",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_220",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_221",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_222",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_223",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_224",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_225",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_226",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_227",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_228",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_229",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_230",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_231",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_232",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_233",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_234",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_235",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_236",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_237",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_238",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_239",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_240",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_241",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_242",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_243",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_244",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_245",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_246",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_247",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_248",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_249",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_250",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_251",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_252",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_253",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_254",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_255",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_256",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_257",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_258",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_259",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_260",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_261",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_262",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_263",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_264",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_265",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_266",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_267",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_268",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_269",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_270",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_271",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_272",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_273",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_274",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_275",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_276",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_277",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_278",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_279",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_280",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_281",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_282",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_283",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_284",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_285",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_286",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_287",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_288",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_289",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_290",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_291",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_292",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_293",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_294",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_295",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_296",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_297",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_298",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_299",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_300",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_301",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_302",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_303",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_304",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_305",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_306",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_307",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_308",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_309",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_310",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_311",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_312",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_313",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_314",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_315",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_316",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_317",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_318",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_319",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_320",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_321",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_322",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_323",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_324",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_325",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_326",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_327",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_328",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_329",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_330",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_331",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_332",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_333",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_334",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_335",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_336",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_337",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_338",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_339",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_340",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_341",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_342",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_343",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_344",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_345",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_346",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_347",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_348",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_349",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_350",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_351",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_352",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_353",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_354",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_355",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_356",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_357",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_358",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_359",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_360",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_361",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_362",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_363",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_364",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_365",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_366",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_367",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_368",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_369",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_370",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_371",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_372",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_373",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_374",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_375",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_376",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_377",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_378",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_379",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_380",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_381",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_382",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_383",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_384",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_385",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_386",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_387",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_388",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_389",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_390",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_391",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_392",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_393",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_394",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_395",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_396",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_397",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_398",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_399",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_400",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_401",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_402",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_403",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_404",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_405",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_406",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_407",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_408",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_409",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_410",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_411",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_412",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_413",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_414",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_415",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_416",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_417",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_418",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_419",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_420",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_421",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_422",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Pile_423",
+      "tris": 28
+    },
+    {
+      "name": "ISL_Wano_Lantern_000",
+      "tris": 216
+    },
+    {
+      "name": "ISL_Wano_Lantern_001",
+      "tris": 216
+    },
+    {
+      "name": "ISL_Wano_Lantern_002",
+      "tris": 216
+    },
+    {
+      "name": "ISL_Wano_Lantern_003",
+      "tris": 216
+    },
+    {
+      "name": "ISL_Wano_Lantern_004",
+      "tris": 216
+    },
+    {
+      "name": "ISL_Wano_Lantern_005",
+      "tris": 216
+    },
+    {
+      "name": "ISL_Wano_Lantern_006",
+      "tris": 216
+    },
+    {
+      "name": "ISL_Wano_Lantern_007",
+      "tris": 216
+    },
+    {
+      "name": "ISL_Wano_Lantern_008",
+      "tris": 216
+    },
+    {
+      "name": "ISL_Wano_Lantern_009",
+      "tris": 216
+    },
+    {
+      "name": "ISL_Wano_Lantern_010",
+      "tris": 216
+    },
+    {
+      "name": "ISL_Wano_Lantern_011",
+      "tris": 216
+    },
+    {
+      "name": "ISL_Wano_House0_000",
+      "tris": 1068
+    },
+    {
+      "name": "ISL_Wano_House0_001",
+      "tris": 1068
+    },
+    {
+      "name": "ISL_Wano_House0_002",
+      "tris": 1068
+    },
+    {
+      "name": "ISL_Wano_House0_003",
+      "tris": 1068
+    },
+    {
+      "name": "ISL_Wano_House0_004",
+      "tris": 1068
+    },
+    {
+      "name": "ISL_Wano_House0_005",
+      "tris": 1068
+    },
+    {
+      "name": "ISL_Wano_House0_006",
+      "tris": 1068
+    },
+    {
+      "name": "ISL_Wano_House0_007",
+      "tris": 1068
+    },
+    {
+      "name": "ISL_Wano_House0_008",
+      "tris": 1068
+    },
+    {
+      "name": "ISL_Wano_House0_009",
+      "tris": 1068
+    },
+    {
+      "name": "ISL_Wano_House0_010",
+      "tris": 1068
+    },
+    {
+      "name": "ISL_Wano_House0_011",
+      "tris": 1068
+    },
+    {
+      "name": "ISL_Wano_House0_012",
+      "tris": 1068
+    },
+    {
+      "name": "ISL_Wano_House0_013",
+      "tris": 1068
+    },
+    {
+      "name": "ISL_Wano_House0_014",
+      "tris": 1068
+    },
+    {
+      "name": "ISL_Wano_House0_015",
+      "tris": 1068
+    },
+    {
+      "name": "ISL_Wano_House0_016",
+      "tris": 1068
+    },
+    {
+      "name": "ISL_Wano_House0_017",
+      "tris": 1068
+    },
+    {
+      "name": "ISL_Wano_House0_018",
+      "tris": 1068
+    },
+    {
+      "name": "ISL_Wano_House0_019",
+      "tris": 1068
+    },
+    {
+      "name": "ISL_Wano_House0_020",
+      "tris": 1068
+    },
+    {
+      "name": "ISL_Wano_House0_021",
+      "tris": 1068
+    },
+    {
+      "name": "ISL_Wano_House0_022",
+      "tris": 1068
+    },
+    {
+      "name": "ISL_Wano_House0_023",
+      "tris": 1068
+    },
+    {
+      "name": "ISL_Wano_House0_024",
+      "tris": 1068
+    },
+    {
+      "name": "ISL_Wano_House0_025",
+      "tris": 1068
+    },
+    {
+      "name": "ISL_Wano_House0_026",
+      "tris": 1068
+    },
+    {
+      "name": "ISL_Wano_House0_027",
+      "tris": 1068
+    },
+    {
+      "name": "ISL_Wano_House0_028",
+      "tris": 1068
+    },
+    {
+      "name": "ISL_Wano_House1_000",
+      "tris": 1068
+    },
+    {
+      "name": "ISL_Wano_House1_001",
+      "tris": 1068
+    },
+    {
+      "name": "ISL_Wano_House1_002",
+      "tris": 1068
+    },
+    {
+      "name": "ISL_Wano_House1_003",
+      "tris": 1068
+    },
+    {
+      "name": "ISL_Wano_House1_004",
+      "tris": 1068
+    },
+    {
+      "name": "ISL_Wano_House1_005",
+      "tris": 1068
+    },
+    {
+      "name": "ISL_Wano_House1_006",
+      "tris": 1068
+    },
+    {
+      "name": "ISL_Wano_House1_007",
+      "tris": 1068
+    },
+    {
+      "name": "ISL_Wano_House1_008",
+      "tris": 1068
+    },
+    {
+      "name": "ISL_Wano_House1_009",
+      "tris": 1068
+    },
+    {
+      "name": "ISL_Wano_House1_010",
+      "tris": 1068
+    },
+    {
+      "name": "ISL_Wano_House1_011",
+      "tris": 1068
+    },
+    {
+      "name": "ISL_Wano_House1_012",
+      "tris": 1068
+    },
+    {
+      "name": "ISL_Wano_House1_013",
+      "tris": 1068
+    },
+    {
+      "name": "ISL_Wano_House1_014",
+      "tris": 1068
+    },
+    {
+      "name": "ISL_Wano_House1_015",
+      "tris": 1068
+    },
+    {
+      "name": "ISL_Wano_House1_016",
+      "tris": 1068
+    },
+    {
+      "name": "ISL_Wano_House1_017",
+      "tris": 1068
+    },
+    {
+      "name": "ISL_Wano_House1_018",
+      "tris": 1068
+    },
+    {
+      "name": "ISL_Wano_House1_019",
+      "tris": 1068
+    },
+    {
+      "name": "ISL_Wano_House1_020",
+      "tris": 1068
+    },
+    {
+      "name": "ISL_Wano_House1_021",
+      "tris": 1068
+    },
+    {
+      "name": "ISL_Wano_House1_022",
+      "tris": 1068
+    },
+    {
+      "name": "ISL_Wano_House1_023",
+      "tris": 1068
+    },
+    {
+      "name": "ISL_Wano_House1_024",
+      "tris": 1068
+    },
+    {
+      "name": "ISL_Wano_House1_025",
+      "tris": 1068
+    },
+    {
+      "name": "ISL_Wano_House1_026",
+      "tris": 1068
+    },
+    {
+      "name": "ISL_Wano_House1_027",
+      "tris": 1068
+    },
+    {
+      "name": "ISL_Wano_House1_028",
+      "tris": 1068
+    },
+    {
+      "name": "ISL_Wano_House1_029",
+      "tris": 1068
+    },
+    {
+      "name": "ISL_Wano_House1_030",
+      "tris": 1068
+    },
+    {
+      "name": "ISL_Wano_House2_000",
+      "tris": 1068
+    },
+    {
+      "name": "ISL_Wano_House2_001",
+      "tris": 1068
+    },
+    {
+      "name": "ISL_Wano_House2_002",
+      "tris": 1068
+    },
+    {
+      "name": "ISL_Wano_House2_003",
+      "tris": 1068
+    },
+    {
+      "name": "ISL_Wano_House2_004",
+      "tris": 1068
+    },
+    {
+      "name": "ISL_Wano_House2_005",
+      "tris": 1068
+    },
+    {
+      "name": "ISL_Wano_House2_006",
+      "tris": 1068
+    },
+    {
+      "name": "ISL_Wano_House2_007",
+      "tris": 1068
+    },
+    {
+      "name": "ISL_Wano_House2_008",
+      "tris": 1068
+    },
+    {
+      "name": "ISL_Wano_House2_009",
+      "tris": 1068
+    },
+    {
+      "name": "ISL_Wano_House2_010",
+      "tris": 1068
+    },
+    {
+      "name": "ISL_Wano_House2_011",
+      "tris": 1068
+    },
+    {
+      "name": "ISL_Wano_House2_012",
+      "tris": 1068
+    },
+    {
+      "name": "ISL_Wano_House2_013",
+      "tris": 1068
+    },
+    {
+      "name": "ISL_Wano_House2_014",
+      "tris": 1068
+    },
+    {
+      "name": "ISL_Wano_House2_015",
+      "tris": 1068
+    },
+    {
+      "name": "ISL_Wano_House2_016",
+      "tris": 1068
+    },
+    {
+      "name": "ISL_Wano_House2_017",
+      "tris": 1068
+    },
+    {
+      "name": "ISL_Wano_House2_018",
+      "tris": 1068
+    },
+    {
+      "name": "ISL_Wano_House2_019",
+      "tris": 1068
+    },
+    {
+      "name": "ISL_Wano_House2_020",
+      "tris": 1068
+    },
+    {
+      "name": "ISL_Wano_House2_021",
+      "tris": 1068
+    },
+    {
+      "name": "ISL_Wano_House2_022",
+      "tris": 1068
+    },
+    {
+      "name": "ISL_Wano_House2_023",
+      "tris": 1068
+    },
+    {
+      "name": "ISL_Wano_House2_024",
+      "tris": 1068
+    },
+    {
+      "name": "ISL_Wano_House3_000",
+      "tris": 1068
+    },
+    {
+      "name": "ISL_Wano_House3_001",
+      "tris": 1068
+    },
+    {
+      "name": "ISL_Wano_House3_002",
+      "tris": 1068
+    },
+    {
+      "name": "ISL_Wano_House3_003",
+      "tris": 1068
+    },
+    {
+      "name": "ISL_Wano_House3_004",
+      "tris": 1068
+    },
+    {
+      "name": "ISL_Wano_House3_005",
+      "tris": 1068
+    },
+    {
+      "name": "ISL_Wano_House3_006",
+      "tris": 1068
+    },
+    {
+      "name": "ISL_Wano_House3_007",
+      "tris": 1068
+    },
+    {
+      "name": "ISL_Wano_House3_008",
+      "tris": 1068
+    },
+    {
+      "name": "ISL_Wano_House3_009",
+      "tris": 1068
+    },
+    {
+      "name": "ISL_Wano_House3_010",
+      "tris": 1068
+    },
+    {
+      "name": "ISL_Wano_House3_011",
+      "tris": 1068
+    },
+    {
+      "name": "ISL_Wano_House3_012",
+      "tris": 1068
+    },
+    {
+      "name": "ISL_Wano_House3_013",
+      "tris": 1068
+    },
+    {
+      "name": "ISL_Wano_House3_014",
+      "tris": 1068
+    },
+    {
+      "name": "ISL_Wano_House3_015",
+      "tris": 1068
+    },
+    {
+      "name": "ISL_Wano_House3_016",
+      "tris": 1068
+    },
+    {
+      "name": "ISL_Wano_House3_017",
+      "tris": 1068
+    },
+    {
+      "name": "ISL_Wano_House3_018",
+      "tris": 1068
+    },
+    {
+      "name": "ISL_Wano_House3_019",
+      "tris": 1068
+    },
+    {
+      "name": "ISL_Wano_House3_020",
+      "tris": 1068
+    },
+    {
+      "name": "ISL_Wano_House3_021",
+      "tris": 1068
+    },
+    {
+      "name": "ISL_Wano_House3_022",
+      "tris": 1068
+    },
+    {
+      "name": "ISL_Wano_House3_023",
+      "tris": 1068
+    },
+    {
+      "name": "ISL_Wano_House3_024",
+      "tris": 1068
+    },
+    {
+      "name": "ISL_Wano_House3_025",
+      "tris": 1068
+    },
+    {
+      "name": "ISL_Wano_House3_026",
+      "tris": 1068
+    },
+    {
+      "name": "ISL_Wano_House4_000",
+      "tris": 1068
+    },
+    {
+      "name": "ISL_Wano_House4_001",
+      "tris": 1068
+    },
+    {
+      "name": "ISL_Wano_House4_002",
+      "tris": 1068
+    },
+    {
+      "name": "ISL_Wano_House4_003",
+      "tris": 1068
+    },
+    {
+      "name": "ISL_Wano_House4_004",
+      "tris": 1068
+    },
+    {
+      "name": "ISL_Wano_House4_005",
+      "tris": 1068
+    },
+    {
+      "name": "ISL_Wano_House4_006",
+      "tris": 1068
+    },
+    {
+      "name": "ISL_Wano_House4_007",
+      "tris": 1068
+    },
+    {
+      "name": "ISL_Wano_House4_008",
+      "tris": 1068
+    },
+    {
+      "name": "ISL_Wano_House4_009",
+      "tris": 1068
+    },
+    {
+      "name": "ISL_Wano_House4_010",
+      "tris": 1068
+    },
+    {
+      "name": "ISL_Wano_House4_011",
+      "tris": 1068
+    },
+    {
+      "name": "ISL_Wano_House4_012",
+      "tris": 1068
+    },
+    {
+      "name": "ISL_Wano_House4_013",
+      "tris": 1068
+    },
+    {
+      "name": "ISL_Wano_House4_014",
+      "tris": 1068
+    },
+    {
+      "name": "ISL_Wano_House4_015",
+      "tris": 1068
+    },
+    {
+      "name": "ISL_Wano_House4_016",
+      "tris": 1068
+    },
+    {
+      "name": "ISL_Wano_House4_017",
+      "tris": 1068
+    },
+    {
+      "name": "ISL_Wano_House4_018",
+      "tris": 1068
+    },
+    {
+      "name": "ISL_Wano_House4_019",
+      "tris": 1068
+    },
+    {
+      "name": "ISL_Wano_House4_020",
+      "tris": 1068
+    },
+    {
+      "name": "ISL_Wano_House4_021",
+      "tris": 1068
+    },
+    {
+      "name": "ISL_Wano_House4_022",
+      "tris": 1068
+    },
+    {
+      "name": "ISL_Wano_House4_023",
+      "tris": 1068
+    },
+    {
+      "name": "ISL_Wano_House4_024",
+      "tris": 1068
+    },
+    {
+      "name": "ISL_Wano_House4_025",
+      "tris": 1068
+    },
+    {
+      "name": "ISL_Wano_House4_026",
+      "tris": 1068
+    },
+    {
+      "name": "ISL_Wano_House4_027",
+      "tris": 1068
+    },
+    {
+      "name": "ISL_Wano_House4_028",
+      "tris": 1068
+    },
+    {
+      "name": "ISL_Wano_House5_000",
+      "tris": 1068
+    },
+    {
+      "name": "ISL_Wano_House5_001",
+      "tris": 1068
+    },
+    {
+      "name": "ISL_Wano_House5_002",
+      "tris": 1068
+    },
+    {
+      "name": "ISL_Wano_House5_003",
+      "tris": 1068
+    },
+    {
+      "name": "ISL_Wano_House5_004",
+      "tris": 1068
+    },
+    {
+      "name": "ISL_Wano_House5_005",
+      "tris": 1068
+    },
+    {
+      "name": "ISL_Wano_House5_006",
+      "tris": 1068
+    },
+    {
+      "name": "ISL_Wano_House5_007",
+      "tris": 1068
+    },
+    {
+      "name": "ISL_Wano_House5_008",
+      "tris": 1068
+    },
+    {
+      "name": "ISL_Wano_House5_009",
+      "tris": 1068
+    },
+    {
+      "name": "ISL_Wano_House5_010",
+      "tris": 1068
+    },
+    {
+      "name": "ISL_Wano_House5_011",
+      "tris": 1068
+    },
+    {
+      "name": "ISL_Wano_House5_012",
+      "tris": 1068
+    },
+    {
+      "name": "ISL_Wano_House5_013",
+      "tris": 1068
+    },
+    {
+      "name": "ISL_Wano_House5_014",
+      "tris": 1068
+    },
+    {
+      "name": "ISL_Wano_House5_015",
+      "tris": 1068
+    },
+    {
+      "name": "ISL_Wano_House5_016",
+      "tris": 1068
+    },
+    {
+      "name": "ISL_Wano_House5_017",
+      "tris": 1068
+    },
+    {
+      "name": "ISL_Wano_House5_018",
+      "tris": 1068
+    },
+    {
+      "name": "ISL_Wano_House5_019",
+      "tris": 1068
+    },
+    {
+      "name": "ISL_Wano_House5_020",
+      "tris": 1068
+    },
+    {
+      "name": "ISL_Wano_House5_021",
+      "tris": 1068
+    },
+    {
+      "name": "ISL_Wano_House5_022",
+      "tris": 1068
+    },
+    {
+      "name": "ISL_Wano_House5_023",
+      "tris": 1068
+    },
+    {
+      "name": "ISL_Wano_House5_024",
+      "tris": 1068
+    },
+    {
+      "name": "ISL_Wano_House5_025",
+      "tris": 1068
+    },
+    {
+      "name": "ISL_Wano_House6_000",
+      "tris": 1068
+    },
+    {
+      "name": "ISL_Wano_House6_001",
+      "tris": 1068
+    },
+    {
+      "name": "ISL_Wano_House6_002",
+      "tris": 1068
+    },
+    {
+      "name": "ISL_Wano_House6_003",
+      "tris": 1068
+    },
+    {
+      "name": "ISL_Wano_House6_004",
+      "tris": 1068
+    },
+    {
+      "name": "ISL_Wano_House6_005",
+      "tris": 1068
+    },
+    {
+      "name": "ISL_Wano_House6_006",
+      "tris": 1068
+    },
+    {
+      "name": "ISL_Wano_House6_007",
+      "tris": 1068
+    },
+    {
+      "name": "ISL_Wano_House6_008",
+      "tris": 1068
+    },
+    {
+      "name": "ISL_Wano_House6_009",
+      "tris": 1068
+    },
+    {
+      "name": "ISL_Wano_House6_010",
+      "tris": 1068
+    },
+    {
+      "name": "ISL_Wano_House6_011",
+      "tris": 1068
+    },
+    {
+      "name": "ISL_Wano_House6_012",
+      "tris": 1068
+    },
+    {
+      "name": "ISL_Wano_House6_013",
+      "tris": 1068
+    },
+    {
+      "name": "ISL_Wano_House6_014",
+      "tris": 1068
+    },
+    {
+      "name": "ISL_Wano_House6_015",
+      "tris": 1068
+    },
+    {
+      "name": "ISL_Wano_House6_016",
+      "tris": 1068
+    },
+    {
+      "name": "ISL_Wano_House6_017",
+      "tris": 1068
+    },
+    {
+      "name": "ISL_Wano_House6_018",
+      "tris": 1068
+    },
+    {
+      "name": "ISL_Wano_House6_019",
+      "tris": 1068
+    },
+    {
+      "name": "ISL_Wano_House6_020",
+      "tris": 1068
+    },
+    {
+      "name": "ISL_Wano_House6_021",
+      "tris": 1068
+    },
+    {
+      "name": "ISL_Wano_House6_022",
+      "tris": 1068
+    },
+    {
+      "name": "ISL_Wano_House6_023",
+      "tris": 1068
+    },
+    {
+      "name": "ISL_Wano_House6_024",
+      "tris": 1068
+    },
+    {
+      "name": "ISL_Wano_House6_025",
+      "tris": 1068
+    },
+    {
+      "name": "ISL_Wano_House7_000",
+      "tris": 1068
+    },
+    {
+      "name": "ISL_Wano_House7_001",
+      "tris": 1068
+    },
+    {
+      "name": "ISL_Wano_House7_002",
+      "tris": 1068
+    },
+    {
+      "name": "ISL_Wano_House7_003",
+      "tris": 1068
+    },
+    {
+      "name": "ISL_Wano_House7_004",
+      "tris": 1068
+    },
+    {
+      "name": "ISL_Wano_House7_005",
+      "tris": 1068
+    },
+    {
+      "name": "ISL_Wano_House7_006",
+      "tris": 1068
+    },
+    {
+      "name": "ISL_Wano_House7_007",
+      "tris": 1068
+    },
+    {
+      "name": "ISL_Wano_House7_008",
+      "tris": 1068
+    },
+    {
+      "name": "ISL_Wano_House7_009",
+      "tris": 1068
+    },
+    {
+      "name": "ISL_Wano_House7_010",
+      "tris": 1068
+    },
+    {
+      "name": "ISL_Wano_House7_011",
+      "tris": 1068
+    },
+    {
+      "name": "ISL_Wano_House7_012",
+      "tris": 1068
+    },
+    {
+      "name": "ISL_Wano_House7_013",
+      "tris": 1068
+    },
+    {
+      "name": "ISL_Wano_House7_014",
+      "tris": 1068
+    },
+    {
+      "name": "ISL_Wano_House7_015",
+      "tris": 1068
+    },
+    {
+      "name": "ISL_Wano_House7_016",
+      "tris": 1068
+    },
+    {
+      "name": "ISL_Wano_House7_017",
+      "tris": 1068
+    },
+    {
+      "name": "ISL_Wano_House7_018",
+      "tris": 1068
+    },
+    {
+      "name": "ISL_Wano_House7_019",
+      "tris": 1068
+    },
+    {
+      "name": "ISL_Wano_House7_020",
+      "tris": 1068
+    },
+    {
+      "name": "ISL_Wano_House7_021",
+      "tris": 1068
+    },
+    {
+      "name": "ISL_Wano_House7_022",
+      "tris": 1068
+    },
+    {
+      "name": "ISL_Wano_House7_023",
+      "tris": 1068
+    },
+    {
+      "name": "ISL_Wano_House7_024",
+      "tris": 1068
+    },
+    {
+      "name": "ISL_Wano_House7_025",
+      "tris": 1068
+    },
+    {
+      "name": "ISL_Wano_House7_026",
+      "tris": 1068
+    },
+    {
+      "name": "ISL_Wano_House7_027",
+      "tris": 1068
+    },
+    {
+      "name": "ISL_Wano_House7_028",
+      "tris": 1068
+    },
+    {
+      "name": "ISL_Wano_Static_RockLimestone",
+      "tris": 22670
+    },
+    {
+      "name": "ISL_Wano_NeedleFall_0",
+      "tris": 480
+    },
+    {
+      "name": "ISL_Wano_NeedleFall_2",
+      "tris": 480
+    }
+  ],
+  "problems": []
+}

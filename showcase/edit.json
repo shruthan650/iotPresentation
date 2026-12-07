@@ -1,0 +1,300 @@
+{
+ "fps": 30,
+ "title_sec": 5.0,
+ "end_sec": 6.0,
+ "seq_start": 151,
+ "seq_frames": 9965,
+ "total_frames": 10295,
+ "captions": [
+  {
+   "frame": 151,
+   "text": "The landing screen"
+  },
+  {
+   "frame": 286,
+   "text": "The intro film"
+  },
+  {
+   "frame": 485,
+   "text": "Opening cinematic  (2\u00d7 speed)"
+  },
+  {
+   "frame": 1417,
+   "text": "All five islands on one sea road"
+  },
+  {
+   "frame": 1962,
+   "text": "Set sail for Marineford  (4\u00d7 speed)"
+  },
+  {
+   "frame": 2233,
+   "text": "Presenter introduction"
+  },
+  {
+   "frame": 2805,
+   "text": "Island reveal \u2014 Marineford"
+  },
+  {
+   "frame": 3093,
+   "text": "Spyglass \u2014 replay any island  (4\u00d7)"
+  },
+  {
+   "frame": 3231,
+   "text": "Inchara's slides on the 3D parchment"
+  },
+  {
+   "frame": 3749,
+   "text": "Set sail for Skypiea  (4\u00d7 speed)"
+  },
+  {
+   "frame": 4399,
+   "text": "Island reveal \u2014 Skypiea"
+  },
+  {
+   "frame": 4687,
+   "text": "Diksha \u2014 slides"
+  },
+  {
+   "frame": 5004,
+   "text": "Set sail for Fishman Island \u2014 the bubble dive  (4\u00d7 speed)"
+  },
+  {
+   "frame": 5850,
+   "text": "Island reveal \u2014 Fishman Island"
+  },
+  {
+   "frame": 6138,
+   "text": "Shruthan \u2014 slides"
+  },
+  {
+   "frame": 6600,
+   "text": "Set sail for Wano  (4\u00d7 speed)"
+  },
+  {
+   "frame": 7323,
+   "text": "Island reveal \u2014 Wano"
+  },
+  {
+   "frame": 7611,
+   "text": "Prajwal \u2014 slides"
+  },
+  {
+   "frame": 7965,
+   "text": "Set sail for Elbaf  (4\u00d7 speed)"
+  },
+  {
+   "frame": 8684,
+   "text": "Island reveal \u2014 Elbaf"
+  },
+  {
+   "frame": 8971,
+   "text": "Manya \u2014 slides"
+  },
+  {
+   "frame": 9352,
+   "text": "The ending \u2014 rendered in Blender"
+  }
+ ],
+ "dips": [
+  485,
+  1962,
+  3093,
+  3231,
+  3749,
+  4687,
+  5004,
+  6138,
+  6600,
+  7611,
+  7965,
+  8971
+ ],
+ "segments": [
+  {
+   "a": 0.19,
+   "b": 4.67,
+   "rate": 1.0,
+   "caption": "The landing screen"
+  },
+  {
+   "a": 5.07,
+   "b": 11.67,
+   "rate": 1.0,
+   "caption": "The intro film"
+  },
+  {
+   "a": 15.4,
+   "b": 77.53,
+   "rate": 2.0,
+   "caption": "Opening cinematic  (2\u00d7 speed)"
+  },
+  {
+   "a": 77.53,
+   "b": 104.76,
+   "rate": 1.5,
+   "caption": "All five islands on one sea road"
+  },
+  {
+   "a": 105.46,
+   "b": 141.5,
+   "rate": 4.0,
+   "caption": "Set sail for Marineford  (4\u00d7 speed)"
+  },
+  {
+   "a": 141.5,
+   "b": 160.56,
+   "rate": 1.0,
+   "caption": "Presenter introduction"
+  },
+  {
+   "a": 160.56,
+   "b": 179.74,
+   "rate": 2.0,
+   "caption": "Island reveal \u2014 Marineford"
+  },
+  {
+   "a": 180.9,
+   "b": 199.21,
+   "rate": 4.0,
+   "caption": "Spyglass \u2014 replay any island  (4\u00d7)"
+  },
+  {
+   "a": 200.34,
+   "b": 212.68,
+   "rate": 1.0,
+   "caption": "Inchara's slides on the 3D parchment"
+  },
+  {
+   "a": 212.68,
+   "b": 227.28,
+   "rate": 3.0,
+   "caption": null
+  },
+  {
+   "a": 235.3,
+   "b": 274.16,
+   "rate": 4.0,
+   "caption": "Set sail for Skypiea  (4\u00d7 speed)"
+  },
+  {
+   "a": 274.16,
+   "b": 293.23,
+   "rate": 1.6,
+   "caption": null
+  },
+  {
+   "a": 293.23,
+   "b": 312.4,
+   "rate": 2.0,
+   "caption": "Island reveal \u2014 Skypiea"
+  },
+  {
+   "a": 313.54,
+   "b": 325.93,
+   "rate": 1.8,
+   "caption": "Diksha \u2014 slides"
+  },
+  {
+   "a": 325.93,
+   "b": 336.87,
+   "rate": 3.0,
+   "caption": null
+  },
+  {
+   "a": 345.17,
+   "b": 410.18,
+   "rate": 4.0,
+   "caption": "Set sail for Fishman Island \u2014 the bubble dive  (4\u00d7 speed)"
+  },
+  {
+   "a": 410.18,
+   "b": 429.26,
+   "rate": 1.6,
+   "caption": null
+  },
+  {
+   "a": 429.26,
+   "b": 448.44,
+   "rate": 2.0,
+   "caption": "Island reveal \u2014 Fishman Island"
+  },
+  {
+   "a": 449.62,
+   "b": 461.98,
+   "rate": 1.8,
+   "caption": "Shruthan \u2014 slides"
+  },
+  {
+   "a": 461.98,
+   "b": 487.51,
+   "rate": 3.0,
+   "caption": null
+  },
+  {
+   "a": 495.55,
+   "b": 544.34,
+   "rate": 4.0,
+   "caption": "Set sail for Wano  (4\u00d7 speed)"
+  },
+  {
+   "a": 544.34,
+   "b": 563.38,
+   "rate": 1.6,
+   "caption": null
+  },
+  {
+   "a": 563.38,
+   "b": 582.54,
+   "rate": 2.0,
+   "caption": "Island reveal \u2014 Wano"
+  },
+  {
+   "a": 583.67,
+   "b": 596.07,
+   "rate": 1.8,
+   "caption": "Prajwal \u2014 slides"
+  },
+  {
+   "a": 596.07,
+   "b": 610.74,
+   "rate": 3.0,
+   "caption": null
+  },
+  {
+   "a": 618.76,
+   "b": 666.75,
+   "rate": 4.0,
+   "caption": "Set sail for Elbaf  (4\u00d7 speed)"
+  },
+  {
+   "a": 666.75,
+   "b": 685.88,
+   "rate": 1.6,
+   "caption": null
+  },
+  {
+   "a": 685.88,
+   "b": 704.99,
+   "rate": 2.0,
+   "caption": "Island reveal \u2014 Elbaf"
+  },
+  {
+   "a": 706.09,
+   "b": 718.52,
+   "rate": 1.8,
+   "caption": "Manya \u2014 slides"
+  },
+  {
+   "a": 718.52,
+   "b": 735.8,
+   "rate": 3.0,
+   "caption": null
+  },
+  {
+   "a": 735.8,
+   "b": 761.24,
+   "rate": 1.0,
+   "caption": "The ending \u2014 rendered in Blender"
+  }
+ ]
+}

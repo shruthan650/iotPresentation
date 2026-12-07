@@ -1,0 +1,79 @@
+{
+  "label": "ENV_Lookdev",
+  "total_tris": 145080,
+  "objects": [
+    {
+      "name": "ENV_Lookdev_WoodHull",
+      "tris": 8060
+    },
+    {
+      "name": "ENV_Lookdev_WoodMast",
+      "tris": 8060
+    },
+    {
+      "name": "ENV_Lookdev_WoodTrim",
+      "tris": 8060
+    },
+    {
+      "name": "ENV_Lookdev_PaintRed",
+      "tris": 8060
+    },
+    {
+      "name": "ENV_Lookdev_PaintCream",
+      "tris": 8060
+    },
+    {
+      "name": "ENV_Lookdev_PaintGold",
+      "tris": 8060
+    },
+    {
+      "name": "ENV_Lookdev_Gold",
+      "tris": 8060
+    },
+    {
+      "name": "ENV_Lookdev_Iron",
+      "tris": 8060
+    },
+    {
+      "name": "ENV_Lookdev_Canvas",
+      "tris": 8060
+    },
+    {
+      "name": "ENV_Lookdev_Rope",
+      "tris": 8060
+    },
+    {
+      "name": "ENV_Lookdev_Limestone",
+      "tris": 8060
+    },
+    {
+      "name": "ENV_Lookdev_Strata",
+      "tris": 8060
+    },
+    {
+      "name": "ENV_Lookdev_MossyRock",
+      "tris": 8060
+    },
+    {
+      "name": "ENV_Lookdev_Sand",
+      "tris": 8060
+    },
+    {
+      "name": "ENV_Lookdev_Grass",
+      "tris": 8060
+    },
+    {
+      "name": "ENV_Lookdev_Plaster",
+      "tris": 8060
+    },
+    {
+      "name": "ENV_Lookdev_Bark",
+      "tris": 8060
+    },
+    {
+      "name": "ENV_Lookdev_Paper",
+      "tris": 8060
+    }
+  ],
+  "problems": []
+}

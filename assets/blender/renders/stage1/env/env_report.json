@@ -1,0 +1,18 @@
+[
+  {
+    "preset": "day",
+    "ok": true,
+    "info": {
+      "preset": "day",
+      "drawCalls": 23,
+      "triangles": 399504,
+      "maxSampleResidual_m": 0.01709,
+      "glRenderer": "ANGLE (Intel, Intel(R) UHD Graphics (0x000046A3) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "frameMs": 22.46
+    },
+    "errors": [],
+    "shots": {
+      "ship34": "ship_day_ship34.png"
+    }
+  }
+]

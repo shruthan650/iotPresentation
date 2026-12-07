@@ -1,0 +1,115 @@
+{
+  "label": "ENV_Clouds",
+  "total_tris": 67850,
+  "objects": [
+    {
+      "name": "ENV_Cloud_Cumulus_A_LOD0",
+      "tris": 6000
+    },
+    {
+      "name": "ENV_Cloud_Cumulus_A_LOD1",
+      "tris": 1700
+    },
+    {
+      "name": "ENV_Cloud_Cumulus_A_LOD2",
+      "tris": 400
+    },
+    {
+      "name": "ENV_Cloud_Cumulus_B_LOD0",
+      "tris": 6000
+    },
+    {
+      "name": "ENV_Cloud_Cumulus_B_LOD1",
+      "tris": 1700
+    },
+    {
+      "name": "ENV_Cloud_Cumulus_B_LOD2",
+      "tris": 400
+    },
+    {
+      "name": "ENV_Cloud_Cumulus_C_LOD0",
+      "tris": 6000
+    },
+    {
+      "name": "ENV_Cloud_Cumulus_C_LOD1",
+      "tris": 1700
+    },
+    {
+      "name": "ENV_Cloud_Cumulus_C_LOD2",
+      "tris": 400
+    },
+    {
+      "name": "ENV_Cloud_Cumulus_D_LOD0",
+      "tris": 6000
+    },
+    {
+      "name": "ENV_Cloud_Cumulus_D_LOD1",
+      "tris": 1700
+    },
+    {
+      "name": "ENV_Cloud_Cumulus_D_LOD2",
+      "tris": 400
+    },
+    {
+      "name": "ENV_Cloud_Congestus_A_LOD0",
+      "tris": 6000
+    },
+    {
+      "name": "ENV_Cloud_Congestus_A_LOD1",
+      "tris": 1700
+    },
+    {
+      "name": "ENV_Cloud_Congestus_A_LOD2",
+      "tris": 400
+    },
+    {
+      "name": "ENV_Cloud_Congestus_B_LOD0",
+      "tris": 6000
+    },
+    {
+      "name": "ENV_Cloud_Congestus_B_LOD1",
+      "tris": 1700
+    },
+    {
+      "name": "ENV_Cloud_Congestus_B_LOD2",
+      "tris": 400
+    },
+    {
+      "name": "ENV_Cloud_Puff_A_LOD0",
+      "tris": 2200
+    },
+    {
+      "name": "ENV_Cloud_Puff_A_LOD1",
+      "tris": 650
+    },
+    {
+      "name": "ENV_Cloud_Puff_A_LOD2",
+      "tris": 200
+    },
+    {
+      "name": "ENV_Cloud_Stratus_A_LOD0",
+      "tris": 6000
+    },
+    {
+      "name": "ENV_Cloud_Stratus_A_LOD1",
+      "tris": 1700
+    },
+    {
+      "name": "ENV_Cloud_Stratus_A_LOD2",
+      "tris": 400
+    },
+    {
+      "name": "ENV_Cloud_Stratus_B_LOD0",
+      "tris": 6000
+    },
+    {
+      "name": "ENV_Cloud_Stratus_B_LOD1",
+      "tris": 1700
+    },
+    {
+      "name": "ENV_Cloud_Stratus_B_LOD2",
+      "tris": 400
+    }
+  ],
+  "problems": []
+}

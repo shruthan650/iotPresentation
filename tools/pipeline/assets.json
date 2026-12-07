@@ -1,0 +1,388 @@
+{
+  "$comment": "Build manifest. Paths are relative to D:/RogerPirates/assets. Each entry: Blender generator -> .blend -> raw GLB -> web GLB.",
+  "tst_pipeline": {
+    "script": "blender/scripts/tests/make_pipeline_test.py",
+    "blend": "blender/source/tests/TST_Pipeline.blend",
+    "collection": "EXPORT_TST_Pipeline",
+    "raw": "exports/raw/tests/tst_pipeline.glb",
+    "web": "exports/web/tests/tst_pipeline.glb",
+    "hero": false
+  },
+  "env_lookdev": {
+    "script": "blender/scripts/env/make_lookdev.py",
+    "blend": "blender/source/environment/ENV_Lookdev.blend",
+    "collection": "EXPORT_ENV_Lookdev",
+    "raw": "exports/raw/environment/env_lookdev.glb",
+    "web": "exports/web/environment/env_lookdev.glb",
+    "hero": false,
+    "profile": "lookdev"
+  },
+  "env_clouds": {
+    "script": "blender/scripts/env/make_clouds.py",
+    "blend": "blender/source/environment/ENV_Clouds.blend",
+    "collection": "EXPORT_ENV_Clouds",
+    "raw": "exports/raw/environment/env_clouds.glb",
+    "web": "exports/web/environment/env_clouds.glb",
+    "hero": false,
+    "profile": "kit",
+    "meshopt": "high"
+  },
+  "shp_sunny": {
+    "script": "blender/scripts/ship/sunny_detail.py",
+    "post": [
+      "blender/scripts/ship/sunny_bake.py",
+      "blender/scripts/ship/sunny_anim.py",
+      "blender/scripts/ship/sunny_lod.py"
+    ],
+    "blend": "blender/source/ship/SHP_Sunny.blend",
+    "collection": "EXPORT_SHP_Sunny",
+    "raw": "exports/raw/ship/shp_sunny.glb",
+    "web": "exports/web/ship/shp_sunny.glb",
+    "hero": true,
+    "meshopt": "high",
+    "textures": {
+      "normalMax": 2048,
+      "ormMax": 2048,
+      "rdo": 2,
+      "rules": [
+        {
+          "match": "BodyB_BC",
+          "encode": "etc1s"
+        },
+        {
+          "match": "BodyA_BC",
+          "rdo": 3
+        },
+        {
+          "match": "(Flag|MizzenSail|MainSail)_(N|ORM)",
+          "max": 512
+        },
+        {
+          "match": "_ORM$",
+          "rdo": 4
+        }
+      ]
+    },
+    "profile": "hero_ship"
+  },
+  "shp_sunny_bubble": {
+    "script": "blender/scripts/ship/sunny_bubble.py",
+    "blend": "blender/source/ship/SHP_SunnyBubble.blend",
+    "collection": "EXPORT_SHP_SunnyBubble",
+    "raw": "exports/raw/ship/shp_sunny_bubble.glb",
+    "web": "exports/web/ship/shp_sunny_bubble.glb",
+    "hero": false,
+    "profile": "hero_ship"
+  },
+  "env_rocks": {
+    "script": "blender/scripts/env/make_rocks.py",
+    "blend": "blender/source/environment/ENV_Rocks.blend",
+    "collection": "EXPORT_ENV_Rocks",
+    "raw": "exports/raw/environment/env_rocks.glb",
+    "web": "exports/web/environment/env_rocks.glb",
+    "hero": false,
+    "profile": "kit",
+    "textures": {
+      "rdo": 2,
+      "normalMax": 1024,
+      "ormMax": 1024
+    },
+    "externalTextures": {
+      "match": "^T_KIT_|^T_ENV_(LeafAtlas|BlossomAtlas)",
+      "dir": "textures/kit"
+    }
+  },
+  "env_trees": {
+    "script": "blender/scripts/env/make_trees.py",
+    "blend": "blender/source/environment/ENV_Trees.blend",
+    "collection": "EXPORT_ENV_Trees",
+    "raw": "exports/raw/environment/env_trees.glb",
+    "web": "exports/web/environment/env_trees.glb",
+    "hero": false,
+    "profile": "kit",
+    "textures": {
+      "rdo": 2,
+      "normalMax": 1024,
+      "ormMax": 1024
+    },
+    "externalTextures": {
+      "match": "^T_KIT_|^T_ENV_(LeafAtlas|BlossomAtlas)",
+      "dir": "textures/kit"
+    }
+  },
+  "env_waterfall_demo": {
+    "script": "blender/scripts/env/make_waterfall_demo.py",
+    "blend": "blender/source/environment/ENV_WaterfallDemo.blend",
+    "collection": "EXPORT_ENV_WaterfallDemo",
+    "raw": "exports/raw/environment/env_waterfall_demo.glb",
+    "web": "exports/web/environment/env_waterfall_demo.glb",
+    "hero": false,
+    "profile": "kit",
+    "textures": {
+      "rdo": 2,
+      "normalMax": 1024,
+      "ormMax": 1024
+    },
+    "externalTextures": {
+      "match": "^T_KIT_|^T_ENV_(LeafAtlas|BlossomAtlas)",
+      "dir": "textures/kit"
+    }
+  },
+  "env_coral": {
+    "script": "blender/scripts/env/make_coral.py",
+    "blend": "blender/source/environment/ENV_Coral.blend",
+    "collection": "EXPORT_ENV_Coral",
+    "raw": "exports/raw/environment/env_coral.glb",
+    "web": "exports/web/environment/env_coral.glb",
+    "hero": false,
+    "profile": "kit",
+    "textures": {
+      "rdo": 2,
+      "normalMax": 1024,
+      "ormMax": 1024
+    },
+    "externalTextures": {
+      "match": "^T_KIT_|^T_ENV_(LeafAtlas|BlossomAtlas)",
+      "dir": "textures/kit"
+    }
+  },
+  "isl_marineford": {
+    "script": "blender/scripts/islands/marineford.py",
+    "blend": "blender/source/islands/ISL_Marineford.blend",
+    "collection": "EXPORT_ISL_Marineford",
+    "raw": "exports/raw/islands/isl_marineford.glb",
+    "web": "exports/web/islands/isl_marineford.glb",
+    "hero": false,
+    "profile": "hero_island",
+    "meshopt": "high",
+    "textures": {
+      "rdo": 2,
+      "normalMax": 1024,
+      "ormMax": 1024
+    },
+    "externalTextures": {
+      "match": "^T_KIT_|^T_ENV_(LeafAtlas|BlossomAtlas)",
+      "dir": "textures/kit"
+    }
+  },
+  "isl_marineford_far": {
+    "script": "blender/scripts/islands/marineford.py",
+    "blend": "blender/source/islands/ISL_Marineford.blend",
+    "collection": "EXPORT_ISL_MarinefordFar",
+    "raw": "exports/raw/islands/isl_marineford_far.glb",
+    "web": "exports/web/islands/isl_marineford_far.glb",
+    "hero": false,
+    "profile": "island_far",
+    "meshopt": "high",
+    "textures": {
+      "rdo": 2,
+      "normalMax": 1024,
+      "ormMax": 1024
+    },
+    "externalTextures": {
+      "match": "^T_KIT_|^T_ENV_(LeafAtlas|BlossomAtlas)",
+      "dir": "textures/kit"
+    }
+  },
+  "isl_wano": {
+    "script": "blender/scripts/islands/wano.py",
+    "blend": "blender/source/islands/ISL_Wano.blend",
+    "collection": "EXPORT_ISL_Wano",
+    "raw": "exports/raw/islands/isl_wano.glb",
+    "web": "exports/web/islands/isl_wano.glb",
+    "hero": false,
+    "profile": "hero_island",
+    "meshopt": "high",
+    "textures": {
+      "rdo": 2,
+      "normalMax": 1024,
+      "ormMax": 1024
+    },
+    "externalTextures": {
+      "match": "^T_KIT_|^T_ENV_(LeafAtlas|BlossomAtlas)",
+      "dir": "textures/kit"
+    }
+  },
+  "isl_wano_far": {
+    "script": "blender/scripts/islands/wano.py",
+    "blend": "blender/source/islands/ISL_Wano.blend",
+    "collection": "EXPORT_ISL_WanoFar",
+    "raw": "exports/raw/islands/isl_wano_far.glb",
+    "web": "exports/web/islands/isl_wano_far.glb",
+    "hero": false,
+    "profile": "island_far",
+    "meshopt": "high",
+    "textures": {
+      "rdo": 2,
+      "normalMax": 1024,
+      "ormMax": 1024
+    },
+    "externalTextures": {
+      "match": "^T_KIT_|^T_ENV_(LeafAtlas|BlossomAtlas)",
+      "dir": "textures/kit"
+    }
+  },
+  "isl_skypiea": {
+    "script": "blender/scripts/islands/skypiea.py",
+    "blend": "blender/source/islands/ISL_Skypiea.blend",
+    "collection": "EXPORT_ISL_Skypiea",
+    "raw": "exports/raw/islands/isl_skypiea.glb",
+    "web": "exports/web/islands/isl_skypiea.glb",
+    "hero": false,
+    "profile": "hero_island",
+    "meshopt": "high",
+    "textures": {
+      "rdo": 2,
+      "normalMax": 1024,
+      "ormMax": 1024
+    },
+    "externalTextures": {
+      "match": "^T_KIT_|^T_ENV_(LeafAtlas|BlossomAtlas)",
+      "dir": "textures/kit"
+    }
+  },
+  "isl_skypiea_far": {
+    "script": "blender/scripts/islands/skypiea.py",
+    "blend": "blender/source/islands/ISL_Skypiea.blend",
+    "collection": "EXPORT_ISL_SkypieaFar",
+    "raw": "exports/raw/islands/isl_skypiea_far.glb",
+    "web": "exports/web/islands/isl_skypiea_far.glb",
+    "hero": false,
+    "profile": "island_far",
+    "meshopt": "high",
+    "textures": {
+      "rdo": 2,
+      "normalMax": 1024,
+      "ormMax": 1024
+    },
+    "externalTextures": {
+      "match": "^T_KIT_|^T_ENV_(LeafAtlas|BlossomAtlas)",
+      "dir": "textures/kit"
+    }
+  },
+  "env_moons": {
+    "script": "blender/scripts/env/make_moons.py",
+    "blend": "blender/source/environment/ENV_Moons.blend",
+    "collection": "EXPORT_ENV_Moons",
+    "raw": "exports/raw/environment/env_moons.glb",
+    "web": "exports/web/environment/env_moons.glb",
+    "hero": false,
+    "profile": "kit",
+    "textures": {
+      "rdo": 1
+    }
+  },
+  "isl_elbaf": {
+    "script": "blender/scripts/islands/elbaf.py",
+    "blend": "blender/source/islands/ISL_Elbaf.blend",
+    "collection": "EXPORT_ISL_Elbaf",
+    "raw": "exports/raw/islands/isl_elbaf.glb",
+    "web": "exports/web/islands/isl_elbaf.glb",
+    "hero": false,
+    "profile": "hero_island",
+    "meshopt": "high",
+    "textures": {
+      "rdo": 2,
+      "normalMax": 1024,
+      "ormMax": 1024
+    },
+    "externalTextures": {
+      "match": "^T_KIT_|^T_ENV_(LeafAtlas|BlossomAtlas)",
+      "dir": "textures/kit"
+    },
+    "webQuant": {
+      "maxStep": 256,
+      "minStep": 64,
+      "dropTangents": true
+    }
+  },
+  "isl_elbaf_far": {
+    "script": "blender/scripts/islands/elbaf.py",
+    "blend": "blender/source/islands/ISL_Elbaf.blend",
+    "collection": "EXPORT_ISL_ElbafFar",
+    "raw": "exports/raw/islands/isl_elbaf_far.glb",
+    "web": "exports/web/islands/isl_elbaf_far.glb",
+    "hero": false,
+    "profile": "island_far",
+    "meshopt": "high",
+    "textures": {
+      "rdo": 2,
+      "normalMax": 1024,
+      "ormMax": 1024
+    },
+    "externalTextures": {
+      "match": "^T_KIT_|^T_ENV_(LeafAtlas|BlossomAtlas)",
+      "dir": "textures/kit"
+    },
+    "webQuant": {
+      "maxStep": 256,
+      "minStep": 64,
+      "dropTangents": true
+    }
+  },
+  "isl_fishman": {
+    "script": "blender/scripts/islands/fishman.py",
+    "blend": "blender/source/islands/ISL_Fishman.blend",
+    "collection": "EXPORT_ISL_Fishman",
+    "raw": "exports/raw/islands/isl_fishman.glb",
+    "web": "exports/web/islands/isl_fishman.glb",
+    "hero": false,
+    "profile": "hero_island",
+    "meshopt": "high",
+    "textures": {
+      "rdo": 2,
+      "normalMax": 1024,
+      "ormMax": 1024
+    },
+    "externalTextures": {
+      "match": "^T_KIT_|^T_ENV_(LeafAtlas|BlossomAtlas)",
+      "dir": "textures/kit"
+    }
+  },
+  "isl_fishman_far": {
+    "script": "blender/scripts/islands/fishman.py",
+    "blend": "blender/source/islands/ISL_Fishman.blend",
+    "collection": "EXPORT_ISL_FishmanFar",
+    "raw": "exports/raw/islands/isl_fishman_far.glb",
+    "web": "exports/web/islands/isl_fishman_far.glb",
+    "hero": false,
+    "profile": "island_far",
+    "meshopt": "high",
+    "textures": {
+      "rdo": 2,
+      "normalMax": 1024,
+      "ormMax": 1024
+    },
+    "externalTextures": {
+      "match": "^T_KIT_|^T_ENV_(LeafAtlas|BlossomAtlas)",
+      "dir": "textures/kit"
+    }
+  },
+  "prm_parchment": {
+    "script": "blender/scripts/parchment/make_parchment.py",
+    "blend": "blender/source/parchment/PRM_Parchment.blend",
+    "collection": "EXPORT_PRM_Parchment",
+    "raw": "exports/raw/parchment/prm_parchment.glb",
+    "web": "exports/web/parchment/prm_parchment.glb",
+    "hero": false,
+    "profile": "parchment",
+    "textures": {
+      "rdo": 1,
+      "normalMax": 1024,
+      "ormMax": 1024
+    },
+    "externalTextures": {
+      "match": "^T_KIT_",
+      "dir": "textures/kit"
+    }
+  },
+  "cameras": {
+    "script": "blender/scripts/world/make_world.py",
+    "blend": "blender/source/cameras/CAM_Shots.blend",
+    "collection": "EXPORT_CAM_Shots",
+    "raw": "exports/raw/cameras/cameras.glb",
+    "web": "exports/web/cameras/cameras.glb",
+    "hero": false,
+    "profile": "cameras"
+  }
+}

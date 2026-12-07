@@ -1,0 +1,145 @@
+{
+  "fetchedAt": "2026-11-19T13:56:27.091Z",
+  "license": "CC0 1.0 (polyhaven.com)",
+  "textures": {
+    "weathered_brown_planks": {
+      "use": "ship hull planks, decks",
+      "files": [
+        "polyhaven/weathered_brown_planks/weathered_brown_planks_Diffuse_2k.jpg",
+        "polyhaven/weathered_brown_planks/weathered_brown_planks_nor_gl_2k.jpg",
+        "polyhaven/weathered_brown_planks/weathered_brown_planks_arm_2k.jpg",
+        "polyhaven/weathered_brown_planks/weathered_brown_planks_Displacement_2k.jpg"
+      ]
+    },
+    "rough_wood": {
+      "use": "masts, spars, rough timber",
+      "files": [
+        "polyhaven/rough_wood/rough_wood_Diffuse_2k.jpg",
+        "polyhaven/rough_wood/rough_wood_nor_gl_2k.jpg",
+        "polyhaven/rough_wood/rough_wood_arm_2k.jpg",
+        "polyhaven/rough_wood/rough_wood_Displacement_2k.jpg"
+      ]
+    },
+    "fine_grained_wood": {
+      "use": "trim, cabins, frames",
+      "files": [
+        "polyhaven/fine_grained_wood/fine_grained_wood_Diffuse_2k.jpg",
+        "polyhaven/fine_grained_wood/fine_grained_wood_nor_gl_2k.jpg",
+        "polyhaven/fine_grained_wood/fine_grained_wood_arm_2k.jpg"
+      ]
+    },
+    "wood_peeling_paint_weathered": {
+      "use": "paint chipping / wear masks",
+      "files": [
+        "polyhaven/wood_peeling_paint_weathered/wood_peeling_paint_weathered_Diffuse_2k.jpg",
+        "polyhaven/wood_peeling_paint_weathered/wood_peeling_paint_weathered_nor_gl_2k.jpg",
+        "polyhaven/wood_peeling_paint_weathered/wood_peeling_paint_weathered_arm_2k.jpg",
+        "polyhaven/wood_peeling_paint_weathered/wood_peeling_paint_weathered_Displacement_2k.jpg"
+      ]
+    },
+    "rough_linen": {
+      "use": "sail canvas, flags",
+      "files": [
+        "polyhaven/rough_linen/rough_linen_Diffuse_2k.jpg",
+        "polyhaven/rough_linen/rough_linen_nor_gl_2k.jpg",
+        "polyhaven/rough_linen/rough_linen_arm_2k.jpg",
+        "polyhaven/rough_linen/rough_linen_Displacement_2k.jpg"
+      ]
+    },
+    "metal_plate": {
+      "use": "iron bands, fittings",
+      "files": [
+        "polyhaven/metal_plate/metal_plate_Diffuse_2k.jpg",
+        "polyhaven/metal_plate/metal_plate_nor_gl_2k.jpg",
+        "polyhaven/metal_plate/metal_plate_arm_2k.jpg",
+        "polyhaven/metal_plate/metal_plate_Displacement_2k.jpg"
+      ]
+    },
+    "cliff_side": {
+      "use": "island cliffs (limestone family)",
+      "files": [
+        "polyhaven/cliff_side/cliff_side_Diffuse_2k.jpg",
+        "polyhaven/cliff_side/cliff_side_nor_gl_2k.jpg",
+        "polyhaven/cliff_side/cliff_side_arm_2k.jpg",
+        "polyhaven/cliff_side/cliff_side_Displacement_2k.jpg"
+      ]
+    },
+    "mossy_rock": {
+      "use": "mossy rock family (Wano, Skypiea)",
+      "files": [
+        "polyhaven/mossy_rock/mossy_rock_Diffuse_2k.jpg",
+        "polyhaven/mossy_rock/mossy_rock_nor_gl_2k.jpg",
+        "polyhaven/mossy_rock/mossy_rock_arm_2k.jpg",
+        "polyhaven/mossy_rock/mossy_rock_Displacement_2k.jpg"
+      ]
+    },
+    "dark_rock": {
+      "use": "basalt family (Elbaf, volcano)",
+      "files": [
+        "polyhaven/dark_rock/dark_rock_Diffuse_2k.jpg",
+        "polyhaven/dark_rock/dark_rock_nor_gl_2k.jpg",
+        "polyhaven/dark_rock/dark_rock_arm_2k.jpg",
+        "polyhaven/dark_rock/dark_rock_Displacement_2k.jpg"
+      ]
+    },
+    "coast_sand_01": {
+      "use": "beaches",
+      "files": [
+        "polyhaven/coast_sand_01/coast_sand_01_Diffuse_2k.jpg",
+        "polyhaven/coast_sand_01/coast_sand_01_nor_gl_2k.jpg",
+        "polyhaven/coast_sand_01/coast_sand_01_arm_2k.jpg",
+        "polyhaven/coast_sand_01/coast_sand_01_Displacement_2k.jpg"
+      ]
+    },
+    "leafy_grass": {
+      "use": "terrain grass / lawn deck",
+      "files": [
+        "polyhaven/leafy_grass/leafy_grass_Diffuse_2k.jpg",
+        "polyhaven/leafy_grass/leafy_grass_nor_gl_2k.jpg",
+        "polyhaven/leafy_grass/leafy_grass_arm_2k.jpg",
+        "polyhaven/leafy_grass/leafy_grass_Displacement_2k.jpg"
+      ]
+    },
+    "painted_plaster_wall": {
+      "use": "Marineford / Skypiea walls",
+      "files": [
+        "polyhaven/painted_plaster_wall/painted_plaster_wall_Diffuse_2k.jpg",
+        "polyhaven/painted_plaster_wall/painted_plaster_wall_nor_gl_2k.jpg",
+        "polyhaven/painted_plaster_wall/painted_plaster_wall_arm_2k.jpg",
+        "polyhaven/painted_plaster_wall/painted_plaster_wall_Displacement_2k.jpg"
+      ]
+    },
+    "bark_willow": {
+      "use": "tree trunks",
+      "files": [
+        "polyhaven/bark_willow/bark_willow_Diffuse_2k.jpg",
+        "polyhaven/bark_willow/bark_willow_nor_gl_2k.jpg",
+        "polyhaven/bark_willow/bark_willow_arm_2k.jpg",
+        "polyhaven/bark_willow/bark_willow_Displacement_2k.jpg"
+      ]
+    }
+  },
+  "hdris": {
+    "kloofendal_48d_partly_cloudy_puresky": {
+      "use": "preset day (Marineford, Wano)",
+      "files": [
+        "hdri/kloofendal_48d_partly_cloudy_puresky_1k.hdr",
+        "hdri/kloofendal_48d_partly_cloudy_puresky_2k.hdr"
+      ]
+    },
+    "kloofendal_43d_clear_puresky": {
+      "use": "preset haze (Skypiea)",
+      "files": [
+        "hdri/kloofendal_43d_clear_puresky_1k.hdr",
+        "hdri/kloofendal_43d_clear_puresky_2k.hdr"
+      ]
+    },
+    "qwantani_dusk_2_puresky": {
+      "use": "preset twilight (Elbaf)",
+      "files": [
+        "hdri/qwantani_dusk_2_puresky_1k.hdr",
+        "hdri/qwantani_dusk_2_puresky_2k.hdr"
+      ]
+    }
+  }
+}

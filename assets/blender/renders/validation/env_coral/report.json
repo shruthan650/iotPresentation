@@ -1,0 +1,152 @@
+{
+  "asset": "exports/web/environment/env_coral.glb",
+  "info": {
+    "file": "/assets/exports/web/environment/env_coral.glb",
+    "loadMs": 469,
+    "glRenderer": "ANGLE (Intel, Intel(R) UHD Graphics (0x000046A3) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "bbox": {
+      "min": [
+        -18.199,
+        -0.002,
+        -13.345
+      ],
+      "max": [
+        21.599,
+        11.982,
+        1.023
+      ],
+      "size": [
+        39.798,
+        11.984,
+        14.369
+      ]
+    },
+    "meshes": 19,
+    "instancedMeshes": 0,
+    "morphMeshes": 0,
+    "triangles": 53182,
+    "cameras": 0,
+    "drawCalls": 12,
+    "renderedTriangles": 13517,
+    "memory": {
+      "geometries": 16,
+      "textures": 6
+    },
+    "textures": {
+      "list": [
+        {
+          "name": "T_KIT_Rock_Limestone_BC",
+          "w": 2048,
+          "h": 2048,
+          "compressed": true,
+          "MB": 5.33
+        },
+        {
+          "name": "T_KIT_Rock_Limestone_N",
+          "w": 1024,
+          "h": 1024,
+          "compressed": true,
+          "MB": 1.33
+        },
+        {
+          "name": "T_KIT_Rock_Limestone_ORM",
+          "w": 1024,
+          "h": 1024,
+          "compressed": true,
+          "MB": 1.33
+        }
+      ],
+      "missing": [],
+      "gpuMB": 7.99
+    },
+    "clips": [],
+    "lods": [
+      {
+        "name": "ENV_Coral_Brain_A_LODGroup",
+        "levels": [
+          0,
+          1
+        ]
+      },
+      {
+        "name": "ENV_Coral_Bulbs_A_LODGroup",
+        "levels": [
+          0,
+          1
+        ]
+      },
+      {
+        "name": "ENV_Coral_Fan_A_LODGroup",
+        "levels": [
+          0,
+          1
+        ]
+      },
+      {
+        "name": "ENV_Coral_Pillar_A_LODGroup",
+        "levels": [
+          0,
+          1
+        ]
+      },
+      {
+        "name": "ENV_Coral_Pillar_B_LODGroup",
+        "levels": [
+          0,
+          1
+        ]
+      },
+      {
+        "name": "ENV_Coral_Plate_A_LODGroup",
+        "levels": [
+          0,
+          1
+        ]
+      },
+      {
+        "name": "ENV_Coral_Staghorn_A_LODGroup",
+        "levels": [
+          0,
+          1
+        ]
+      },
+      {
+        "name": "ENV_Coral_Staghorn_B_LODGroup",
+        "levels": [
+          0,
+          1
+        ]
+      },
+      {
+        "name": "ENV_Coral_Tube_A_LODGroup",
+        "levels": [
+          0,
+          1
+        ]
+      }
+    ],
+    "runtimeMaterials": [
+      "ENV_Coral_Kelp_A_LOD0"
+    ],
+    "materials": [
+      "M_ENV_Kelp_Sway|MeshStandardMaterial|2s",
+      "M_ENV_Coral|MeshStandardMaterial|1s"
+    ],
+    "frameMs": 6.9,
+    "pageErrors": [
+      "warn: THREE.Clock: This module has been deprecated. Please use THREE.Timer instead."
+    ]
+  },
+  "consoleMsgs": [
+    "warning: THREE.Clock: This module has been deprecated. Please use THREE.Timer instead."
+  ],
+  "screenshots": [
+    "blender\\renders\\validation\\env_coral\\view_threequarter.png",
+    "blender\\renders\\validation\\env_coral\\view_front.png",
+    "blender\\renders\\validation\\env_coral\\view_side.png",
+    "blender\\renders\\validation\\env_coral\\view_top.png"
+  ],
+  "fails": [],
+  "pass": true,
+  "validatedAt": "2026-11-20T12:59:03.534Z"
+}

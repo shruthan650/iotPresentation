@@ -1,0 +1,215 @@
+{
+  "asset": "exports/web/islands/isl_skypiea.glb",
+  "info": {
+    "file": "/assets/exports/web/islands/isl_skypiea.glb",
+    "loadMs": 606,
+    "glRenderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 2050 (0x000025AD) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "bbox": {
+      "min": [
+        -493.819,
+        -7.983,
+        -457.658
+      ],
+      "max": [
+        497.503,
+        389.74,
+        469.042
+      ],
+      "size": [
+        991.321,
+        397.724,
+        926.699
+      ]
+    },
+    "meshes": 33,
+    "instancedMeshes": 18,
+    "morphMeshes": 0,
+    "triangles": 324944,
+    "cameras": 0,
+    "drawCalls": 35,
+    "renderedTriangles": 325160,
+    "memory": {
+      "geometries": 37,
+      "textures": 23
+    },
+    "textures": {
+      "list": [
+        {
+          "name": "T_KIT_Plaster_BC",
+          "w": 2048,
+          "h": 2048,
+          "compressed": true,
+          "MB": 5.33
+        },
+        {
+          "name": "T_KIT_Plaster_N",
+          "w": 1024,
+          "h": 1024,
+          "compressed": true,
+          "MB": 1.33
+        },
+        {
+          "name": "T_KIT_Plaster_ORM",
+          "w": 1024,
+          "h": 1024,
+          "compressed": true,
+          "MB": 1.33
+        },
+        {
+          "name": "T_KIT_Wood_Trim_BC",
+          "w": 2048,
+          "h": 2048,
+          "compressed": true,
+          "MB": 5.33
+        },
+        {
+          "name": "T_KIT_Wood_Trim_N",
+          "w": 1024,
+          "h": 1024,
+          "compressed": true,
+          "MB": 1.33
+        },
+        {
+          "name": "T_KIT_Wood_Trim_ORM",
+          "w": 1024,
+          "h": 1024,
+          "compressed": true,
+          "MB": 1.33
+        },
+        {
+          "name": "T_KIT_RoofTile_BC",
+          "w": 1024,
+          "h": 1024,
+          "compressed": true,
+          "MB": 1.33
+        },
+        {
+          "name": "T_KIT_RoofTile_N",
+          "w": 1024,
+          "h": 1024,
+          "compressed": true,
+          "MB": 1.33
+        },
+        {
+          "name": "T_KIT_RoofTile_ORM",
+          "w": 1024,
+          "h": 1024,
+          "compressed": true,
+          "MB": 1.33
+        },
+        {
+          "name": "T_KIT_Grass_BC",
+          "w": 2048,
+          "h": 2048,
+          "compressed": true,
+          "MB": 5.33
+        },
+        {
+          "name": "T_KIT_Grass_N",
+          "w": 1024,
+          "h": 1024,
+          "compressed": true,
+          "MB": 1.33
+        },
+        {
+          "name": "T_KIT_Grass_ORM",
+          "w": 1024,
+          "h": 1024,
+          "compressed": true,
+          "MB": 1.33
+        },
+        {
+          "name": "T_ENV_LeafAtlas_BC",
+          "w": 2048,
+          "h": 2048,
+          "compressed": true,
+          "MB": 5.33
+        },
+        {
+          "name": "T_KIT_Masonry_BC",
+          "w": 2048,
+          "h": 2048,
+          "compressed": true,
+          "MB": 5.33
+        },
+        {
+          "name": "T_KIT_Masonry_N",
+          "w": 1024,
+          "h": 1024,
+          "compressed": true,
+          "MB": 1.33
+        },
+        {
+          "name": "T_KIT_Masonry_ORM",
+          "w": 1024,
+          "h": 1024,
+          "compressed": true,
+          "MB": 1.33
+        },
+        {
+          "name": "T_KIT_Rock_Limestone_BC",
+          "w": 2048,
+          "h": 2048,
+          "compressed": true,
+          "MB": 5.33
+        },
+        {
+          "name": "T_KIT_Rock_Limestone_N",
+          "w": 1024,
+          "h": 1024,
+          "compressed": true,
+          "MB": 1.33
+        },
+        {
+          "name": "T_KIT_Rock_Limestone_ORM",
+          "w": 1024,
+          "h": 1024,
+          "compressed": true,
+          "MB": 1.33
+        }
+      ],
+      "missing": [],
+      "gpuMB": 49.27
+    },
+    "clips": [],
+    "lods": [],
+    "runtimeMaterials": [
+      "ISL_Skypiea_EdgeFall_0",
+      "ISL_Skypiea_EdgeFall_1",
+      "ISL_Skypiea_EdgeFall_2",
+      "ISL_Skypiea_RuinFall_0",
+      "ISL_Skypiea_RuinFall_2",
+      "ISL_Skypiea_RuinFall_3",
+      "ISL_Skypiea_Rainbow"
+    ],
+    "materials": [
+      "M_ENV_Cloud|MeshPhysicalMaterial|1s",
+      "M_ENV_Waterfall_Runtime|ShaderMaterial|2s",
+      "M_ENV_Plaster|MeshStandardMaterial|1s",
+      "M_ENV_WoodTrim|MeshStandardMaterial|1s",
+      "M_ENV_RoofTile|MeshStandardMaterial|1s",
+      "M_ISL_Rainbow_Runtime|ShaderMaterial|2s",
+      "M_ENV_Grass|MeshStandardMaterial|1s",
+      "M_ENV_Leaves|MeshStandardMaterial|2s",
+      "M_ENV_Masonry|MeshStandardMaterial|1s",
+      "M_ISL_SkypieaWhaleEye|MeshStandardMaterial|1s",
+      "M_ENV_RockLimestone|MeshStandardMaterial|1s"
+    ],
+    "frameMs": 6.96,
+    "pageErrors": [
+      "warn: THREE.Clock: This module has been deprecated. Please use THREE.Timer instead."
+    ]
+  },
+  "consoleMsgs": [
+    "warning: THREE.Clock: This module has been deprecated. Please use THREE.Timer instead."
+  ],
+  "screenshots": [
+    "blender\\renders\\validation\\isl_skypiea\\view_threequarter.png",
+    "blender\\renders\\validation\\isl_skypiea\\view_front.png",
+    "blender\\renders\\validation\\isl_skypiea\\view_side.png",
+    "blender\\renders\\validation\\isl_skypiea\\view_top.png"
+  ],
+  "fails": [],
+  "pass": true,
+  "validatedAt": "2026-11-21T10:04:19.138Z"
+}

@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>RP Route Animatic</title>
+  <link rel="icon" href="data:," />
+  <style>
+    html, body { margin: 0; height: 100%; overflow: hidden; background: #000; font: 13px/1.4 Georgia, serif; }
+    canvas { display: block; }
+    #label { position: fixed; left: 18px; bottom: 16px; color: #fff8e8; background: rgba(20, 12, 6, .62); padding: 6px 12px;
+             border-left: 4px solid #c9a24a; border-radius: 3px; pointer-events: none; text-shadow: 0 1px 2px #000; }
+    #label b { color: #ffd98a; }
+    #label.hidden { display: none; }
+    #controls { position: fixed; right: 12px; top: 10px; color: #fff; font: 12px ui-monospace, Consolas, monospace; }
+    #controls.hidden { display: none; }
+  </style>
+</head>
+<body>
+  <div id="label">loading…</div>
+  <div id="controls">space: play/pause · ←/→: shot · scrub: ?t=seconds</div>
+  <script type="module" src="./animatic.js"></script>
+</body>
+</html>

@@ -1,0 +1,35 @@
+{
+  "label": "PRM_Parchment",
+  "total_tris": 31988,
+  "objects": [
+    {
+      "name": "PRM_Parchment_Sheet",
+      "tris": 20416
+    },
+    {
+      "name": "PRM_Parchment_RodBottom",
+      "tris": 2440
+    },
+    {
+      "name": "PRM_Parchment_TopRod",
+      "tris": 2488
+    },
+    {
+      "name": "PRM_Parchment_Frame",
+      "tris": 4328
+    },
+    {
+      "name": "PRM_Parchment_Brass",
+      "tris": 720
+    },
+    {
+      "name": "PRM_Parchment_Accent",
+      "tris": 120
+    },
+    {
+      "name": "PRM_Parchment_Dock",
+      "tris": 1476
+    }
+  ],
+  "problems": []
+}

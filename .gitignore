@@ -1,0 +1,61 @@
+# Dependencies
+**/node_modules/
+
+# Build and tool output
+**/dist/
+**/build/
+**/.vite/
+**/.cache/
+coverage/
+**/coverage/
+playwright-report/
+test-results/
+
+# Environment and local configuration
+.env
+.env.*
+!.env.example
+.claude/settings.local.json
+
+# Logs and runtime output
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+*.pid
+*.seed
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+
+# Blender recovery files
+*.blend1
+*.blend2
+*.blend3
+*.blend4
+*.blend5
+
+# IDE and editor files
+.vscode/
+.idea/
+*.suo
+*.user
+*.swp
+*.swo
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Temporary files
+*.tmp
+*.temp
+*~

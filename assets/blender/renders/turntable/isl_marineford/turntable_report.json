@@ -1,0 +1,77 @@
+{
+  "asset": "exports/web/islands/isl_marineford.glb",
+  "preset": "day",
+  "turntable": [
+    {
+      "az": 0,
+      "calls": 76,
+      "triangles": 1353840,
+      "file": "turn_000.png"
+    },
+    {
+      "az": 45,
+      "calls": 76,
+      "triangles": 1353840,
+      "file": "turn_045.png"
+    },
+    {
+      "az": 90,
+      "calls": 76,
+      "triangles": 1353840,
+      "file": "turn_090.png"
+    },
+    {
+      "az": 135,
+      "calls": 76,
+      "triangles": 1353840,
+      "file": "turn_135.png"
+    },
+    {
+      "az": 180,
+      "calls": 76,
+      "triangles": 1353840,
+      "file": "turn_180.png"
+    },
+    {
+      "az": 225,
+      "calls": 76,
+      "triangles": 1353840,
+      "file": "turn_225.png"
+    },
+    {
+      "az": 270,
+      "calls": 76,
+      "triangles": 1353840,
+      "file": "turn_270.png"
+    },
+    {
+      "az": 315,
+      "calls": 76,
+      "triangles": 1353840,
+      "file": "turn_315.png"
+    }
+  ],
+  "lod": [
+    {
+      "distance": 40,
+      "calls": 70,
+      "triangles": 1347529,
+      "file": "lod_40m.png"
+    },
+    {
+      "distance": 120,
+      "calls": 71,
+      "triangles": 1347572,
+      "file": "lod_120m.png"
+    },
+    {
+      "distance": 320,
+      "calls": 75,
+      "triangles": 1353720,
+      "file": "lod_320m.png"
+    }
+  ],
+  "errors": [],
+  "frameMs": 43.04,
+  "loadMs": 738
+}

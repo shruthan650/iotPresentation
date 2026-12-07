@@ -1,0 +1,136 @@
+{
+  "asset": "exports/web/environment/env_clouds.glb",
+  "info": {
+    "file": "/assets/exports/web/environment/env_clouds.glb",
+    "loadMs": 59,
+    "glRenderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 2050 (0x000025AD) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "bbox": {
+      "min": [
+        -255.782,
+        -0.703,
+        -620.918
+      ],
+      "max": [
+        369.234,
+        93.416,
+        32.129
+      ],
+      "size": [
+        625.016,
+        94.119,
+        653.047
+      ]
+    },
+    "meshes": 27,
+    "instancedMeshes": 0,
+    "morphMeshes": 0,
+    "triangles": 67850,
+    "cameras": 0,
+    "drawCalls": 11,
+    "renderedTriangles": 14466,
+    "memory": {
+      "geometries": 13,
+      "textures": 3
+    },
+    "textures": {
+      "list": [],
+      "missing": [],
+      "gpuMB": 0
+    },
+    "clips": [],
+    "lods": [
+      {
+        "name": "ENV_Cloud_Congestus_A_LODGroup",
+        "levels": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "name": "ENV_Cloud_Congestus_B_LODGroup",
+        "levels": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "name": "ENV_Cloud_Cumulus_A_LODGroup",
+        "levels": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "name": "ENV_Cloud_Cumulus_B_LODGroup",
+        "levels": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "name": "ENV_Cloud_Cumulus_C_LODGroup",
+        "levels": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "name": "ENV_Cloud_Cumulus_D_LODGroup",
+        "levels": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "name": "ENV_Cloud_Puff_A_LODGroup",
+        "levels": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "name": "ENV_Cloud_Stratus_A_LODGroup",
+        "levels": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "name": "ENV_Cloud_Stratus_B_LODGroup",
+        "levels": [
+          0,
+          1,
+          2
+        ]
+      }
+    ],
+    "runtimeMaterials": [],
+    "materials": [
+      "M_ENV_Cloud|MeshPhysicalMaterial|1s"
+    ],
+    "frameMs": 6.92,
+    "pageErrors": [
+      "warn: THREE.Clock: This module has been deprecated. Please use THREE.Timer instead."
+    ]
+  },
+  "consoleMsgs": [
+    "warning: THREE.Clock: This module has been deprecated. Please use THREE.Timer instead."
+  ],
+  "screenshots": [
+    "blender\\renders\\validation\\env_clouds\\view_threequarter.png",
+    "blender\\renders\\validation\\env_clouds\\view_front.png",
+    "blender\\renders\\validation\\env_clouds\\view_side.png",
+    "blender\\renders\\validation\\env_clouds\\view_top.png"
+  ],
+  "fails": [],
+  "pass": true,
+  "validatedAt": "2026-11-21T12:45:46.682Z"
+}
